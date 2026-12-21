@@ -106,7 +106,8 @@ function titolo(lang, doc, i, maiuscolo) {
 function conIniziale(testo, lang) {
   return testo.replace(/([«“„"])(\s*)([^»”“"]+?)(\s*)([»”“"])/g,
     (_, a, sp1, dentro, sp2, c) =>
-      a + sp1 + dentro.charAt(0).toLocaleUpperCase(lang) + dentro.slice(1) + sp2 + c);
+      // «¿cómo está?» (spagnolo): la maiuscola e' sulla prima lettera, dopo ¿ o ¡
+      a + sp1 + dentro.replace(/^([¿¡\s]*)(\p{L})/u, (m, pre, ch) => pre + ch.toLocaleUpperCase(lang)) + sp2 + c);
 }
 
 const sezione = (id, n, tit, html) => `<h2 id="${id}">${n}. ${esc(tit)}</h2>\n${html}`;
