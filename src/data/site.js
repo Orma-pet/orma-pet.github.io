@@ -3328,6 +3328,11 @@ export const PET = {
     "locationNote": "Para proteger la privacidad, la posición que se muestra es la zona aproximada (difuminada unos 150 metros), no la dirección exacta.",
     "appBoxTitle": "¿Has visto a este animal?",
     "appBoxText": "Abre el aviso en Orma para escribir a quien lo ha publicado en el chat seguro y comunicar un avistamiento. Descárgala en Android o iPhone.",
+    "adozTipo": "En adopción",
+    "adozAvvertenza": "Un animal no es un juguete. Hacerse con uno es una decisión que cambia la vida. Es su deber garantizar la salud y el bienestar del animal y no abandonarlo",
+    "adozAnnuncioDi": "Anuncio de {nome}, no de Orma",
+    "adozAnnuncioPrivato": "Anuncio particular, no de Orma",
+    "segnala": "Denunciar este anuncio",
     "locale": "es-ES"
   },
   "fr": {
@@ -3344,6 +3349,11 @@ export const PET = {
     "locationNote": "Pour protéger la vie privée, la position affichée est la zone approximative (floutée d'environ 150 mètres), pas l'adresse exacte.",
     "appBoxTitle": "Vous avez vu cet animal ?",
     "appBoxText": "Ouvrez le signalement dans Orma pour écrire à la personne qui l'a publié, dans la messagerie sécurisée, et signaler une observation. Téléchargez-la sur Android ou iPhone.",
+    "adozTipo": "À adopter",
+    "adozAvvertenza": "Un animal n’est pas un jouet. Acquérir un animal est une décision qui change votre vie. Il est de votre devoir de veiller à la santé et au bien-être de l’animal et de ne pas l’abandonner.",
+    "adozAnnuncioDi": "Annonce de {nome}, et non d'Orma",
+    "adozAnnuncioPrivato": "Annonce entre particuliers, et non d'Orma",
+    "segnala": "Signaler cette annonce",
     "locale": "fr-FR"
   },
   "de": {
@@ -3360,6 +3370,11 @@ export const PET = {
     "locationNote": "Zum Schutz der Privatsphäre wird die ungefähre Gegend angezeigt (um etwa 150 Meter unscharf gemacht), nicht die genaue Adresse.",
     "appBoxTitle": "Hast du dieses Tier gesehen?",
     "appBoxText": "Öffne die Meldung in Orma, um der Person, die sie veröffentlicht hat, im sicheren Chat zu schreiben und eine Sichtung zu melden. Lade sie für Android oder iPhone herunter.",
+    "adozTipo": "Zur Adoption",
+    "adozAvvertenza": "Ein Tier ist kein Spielzeug. Die Anschaffung eines Tieres ist eine lebensverändernde Entscheidung. Es ist Ihre Pflicht, für die Gesundheit und das Wohlergehen des Tieres zu sorgen, und Sie dürfen es nicht aussetzen.",
+    "adozAnnuncioDi": "Anzeige von {nome}, nicht von Orma",
+    "adozAnnuncioPrivato": "Private Anzeige, nicht von Orma",
+    "segnala": "Diese Anzeige melden",
     "locale": "de-DE"
   },
   "pt": {
@@ -3376,6 +3391,11 @@ export const PET = {
     "locationNote": "Para proteger a privacidade, a posição mostrada é a zona aproximada (desfocada em cerca de 150 metros), não a morada exata.",
     "appBoxTitle": "Viste este animal?",
     "appBoxText": "Abre o alerta na Orma para escrever a quem o publicou, no chat seguro, e comunicar um avistamento. Descarrega-a para Android ou iPhone.",
+    "adozTipo": "Para adoção",
+    "adozAvvertenza": "Um animal não é um brinquedo. Adquirir um animal é uma decisão que muda a sua vida. É seu dever garantir a saúde e o bem-estar do animal e não o abandonar.",
+    "adozAnnuncioDi": "Anúncio de {nome}, não da Orma",
+    "adozAnnuncioPrivato": "Anúncio particular, não da Orma",
+    "segnala": "Denunciar este anúncio",
     "locale": "pt-PT"
   },
   "ro": {
@@ -3392,6 +3412,11 @@ export const PET = {
     "locationNote": "Pentru a proteja confidențialitatea, poziția afișată este zona aproximativă (estompată cu aproximativ 150 de metri), nu adresa exactă.",
     "appBoxTitle": "Ai văzut acest animal?",
     "appBoxText": "Deschide anunțul în Orma ca să îi scrii celui care l-a publicat, în chatul sigur, și să raportezi o semnalare. Descarc-o pe Android sau iPhone.",
+    "adozTipo": "De adoptat",
+    "adozAvvertenza": "Un animal nu este o jucărie. Dacă îți iei un animal, această decizie îți va schimba viața. Ai datoria să asiguri sănătatea și bunăstarea animalului și să nu îl abandonezi.",
+    "adozAnnuncioDi": "Anunț de la {nome}, nu de la Orma",
+    "adozAnnuncioPrivato": "Anunț de la o persoană fizică, nu de la Orma",
+    "segnala": "Raportează acest anunț",
     "locale": "ro-RO"
   },
   "it": {
@@ -3408,6 +3433,11 @@ export const PET = {
     "locationNote": "Per proteggere la privacy, la posizione mostrata è la zona approssimativa (offuscata di circa 150 metri), non l'indirizzo esatto.",
     "appBoxTitle": "Hai visto questo animale?",
     "appBoxText": "Apri la segnalazione in Orma per scrivere a chi l'ha pubblicata nella chat sicura e segnalare un avvistamento. Scaricala su Android o iPhone.",
+    "adozTipo": "In adozione",
+    "adozAvvertenza": "Un animale non è un giocattolo. Prenderne uno è una decisione che cambia la vita. Sei responsabile della sua salute e del suo benessere e non devi abbandonarlo.",
+    "adozAnnuncioDi": "Annuncio di {nome}, non di Orma",
+    "adozAnnuncioPrivato": "Annuncio privato, non di Orma",
+    "segnala": "Segnala questo annuncio",
     "locale": "it-IT"
   },
   "en": {
@@ -3424,6 +3454,11 @@ export const PET = {
     "locationNote": "To protect privacy, the location shown is the approximate area (blurred by about 150 metres), not the exact address.",
     "appBoxTitle": "Have you seen this animal?",
     "appBoxText": "Open this report in Orma to message whoever posted it in the secure chat and report a sighting. Get it on Android or iPhone.",
+    "adozTipo": "For adoption",
+    "adozAvvertenza": "An animal is not a toy. Getting one is a life-changing decision. It is your duty to ensure the animal's health and welfare and not to abandon it.",
+    "adozAnnuncioDi": "Listing by {nome}, not by Orma",
+    "adozAnnuncioPrivato": "Private listing, not by Orma",
+    "segnala": "Report this listing",
     "locale": "en-GB"
   },
   "cs": {
@@ -3440,6 +3475,11 @@ export const PET = {
     "locationNote": "Kvůli ochraně soukromí se zobrazuje přibližná oblast (rozostřená zhruba o 150 metrů), ne přesná adresa.",
     "appBoxTitle": "Viděl jsi tohle zvíře?",
     "appBoxText": "Otevři hlášení v aplikaci Orma, napiš v bezpečném chatu tomu, kdo ho zveřejnil, a nahlas spatření. Stáhni si ji pro Android nebo iPhone.",
+    "adozTipo": "K adopci",
+    "adozAvvertenza": "Zvíře není hračka. Jeho pořízení je rozhodnutí, které vám změní život. Je vaší povinností zajistit mu zdraví a dobré životní podmínky a neopustit je.",
+    "adozAnnuncioDi": "Inzerát zveřejňuje {nome}, ne Orma",
+    "adozAnnuncioPrivato": "Soukromý inzerát, ne od Ormy",
+    "segnala": "Nahlásit tento inzerát",
     "locale": "cs-CZ"
   },
   "da": {
@@ -3456,6 +3496,11 @@ export const PET = {
     "locationNote": "For at beskytte privatlivet er det viste sted det omtrentlige område (sløret med cirka 150 meter), ikke den præcise adresse.",
     "appBoxTitle": "Har du set dette dyr?",
     "appBoxText": "Åbn efterlysningen i Orma for at skrive til den, der har lagt den op, i den sikre chat og melde en observation. Hent den til Android eller iPhone.",
+    "adozTipo": "Til adoption",
+    "adozAvvertenza": "Et dyr er ikke legetøj. At få et dyr er en livsforandrende beslutning. Det er dit ansvar at sikre dyrets sundhed og velfærd og ikke at efterlade det.",
+    "adozAnnuncioDi": "Opslag fra {nome}, ikke fra Orma",
+    "adozAnnuncioPrivato": "Privat opslag, ikke fra Orma",
+    "segnala": "Anmeld dette opslag",
     "locale": "da-DK"
   },
   "el": {
@@ -3472,6 +3517,11 @@ export const PET = {
     "locationNote": "Για την προστασία του απορρήτου, η τοποθεσία που εμφανίζεται είναι η κατά προσέγγιση περιοχή (θολωμένη κατά περίπου 150 μέτρα), όχι η ακριβής διεύθυνση.",
     "appBoxTitle": "Είδες αυτό το ζώο;",
     "appBoxText": "Άνοιξε την αγγελία στο Orma για να γράψεις σε όποιον τη δημοσίευσε στην ασφαλή συνομιλία και να δηλώσεις έναν εντοπισμό. Κατέβασέ την για Android ή iPhone.",
+    "adozTipo": "Για υιοθεσία",
+    "adozAvvertenza": "Τα ζώα δεν είναι παιχνίδια. Η απόκτηση ενός ζώου είναι απόφαση ζωής. Είναι καθήκον σας να διασφαλίζετε την υγεία και την ευζωία του ζώου και να μην το εγκαταλείψετε.",
+    "adozAnnuncioDi": "Αγγελία από {nome}, όχι από το Orma",
+    "adozAnnuncioPrivato": "Ιδιωτική αγγελία, όχι από το Orma",
+    "segnala": "Ανάφερε αυτή την αγγελία",
     "locale": "el-GR"
   },
   "hr": {
@@ -3488,6 +3538,11 @@ export const PET = {
     "locationNote": "Radi zaštite privatnosti prikazana lokacija je približno područje (zamućeno za otprilike 150 metara), a ne točna adresa.",
     "appBoxTitle": "Jesi li vidio ovu životinju?",
     "appBoxText": "Otvori prijavu u Ormi da u sigurnom chatu pišeš onome tko ju je objavio i prijaviš dojavu. Preuzmi je za Android ili iPhone.",
+    "adozTipo": "Za udomljavanje",
+    "adozAvvertenza": "Životinja nije igračka. Nabavljanje životinje odluka je koja mijenja život. Vaša je dužnost osigurati zdravlje i dobrobit životinje i ne napustiti je.",
+    "adozAnnuncioDi": "Oglas objavljuje {nome}, a ne Orma",
+    "adozAnnuncioPrivato": "Privatni oglas, a ne oglas Orme",
+    "segnala": "Prijavi ovaj oglas",
     "locale": "hr-HR"
   },
   "hu": {
@@ -3504,6 +3559,11 @@ export const PET = {
     "locationNote": "A magánélet védelmében a megjelenített hely a hozzávetőleges környék (körülbelül 150 méterrel elmosva), nem a pontos cím.",
     "appBoxTitle": "Láttad ezt az állatot?",
     "appBoxText": "Nyisd meg a bejelentést az Ormában, hogy a védett csevegésben írhass annak, aki közzétette, és jelezhess egy észlelést. Töltsd le Androidra vagy iPhone-ra.",
+    "adozTipo": "Örökbefogadható",
+    "adozAvvertenza": "Az állat nem játékszer. Az állat megszerzése az Ön egész életét megváltoztató döntés. Az Ön feladata, hogy biztosítsa az állat egészségét és jólétét, és az állatot ne hagyja el.",
+    "adozAnnuncioDi": "{nome} hirdetése, nem az Ormáé",
+    "adozAnnuncioPrivato": "Magánhirdetés, nem az Ormáé",
+    "segnala": "Hirdetés bejelentése",
     "locale": "hu-HU"
   },
   "nl": {
@@ -3520,6 +3580,11 @@ export const PET = {
     "locationNote": "Om de privacy te beschermen wordt de plek bij benadering getoond (ongeveer 150 meter vervaagd), niet het exacte adres.",
     "appBoxTitle": "Heb je dit dier gezien?",
     "appBoxText": "Open de melding in Orma om in de veilige chat te schrijven aan wie hem geplaatst heeft en een waarneming door te geven. Download hem voor Android of iPhone.",
+    "adozTipo": "Te adopteren",
+    "adozAvvertenza": "Een dier is geen speelgoed. Er een aanschaffen is een beslissing die uw leven verandert. Het is uw plicht om te zorgen voor de gezondheid en het welzijn van het dier en het niet in de steek te laten.",
+    "adozAnnuncioDi": "Advertentie van {nome}, niet van Orma",
+    "adozAnnuncioPrivato": "Particuliere advertentie, niet van Orma",
+    "segnala": "Deze advertentie melden",
     "locale": "nl-NL"
   },
   "pl": {
@@ -3536,6 +3601,11 @@ export const PET = {
     "locationNote": "Żeby chronić prywatność, pokazane miejsce to przybliżona okolica (rozmyta o około 150 metrów), a nie dokładny adres.",
     "appBoxTitle": "Widziałeś to zwierzę?",
     "appBoxText": "Otwórz zgłoszenie w aplikacji Orma, żeby napisać na bezpiecznym czacie do osoby, która je dodała, i zgłosić, że widziałeś zwierzaka. Pobierz ją na Androida lub iPhone'a.",
+    "adozTipo": "Do adopcji",
+    "adozAvvertenza": "Zwierzę to nie zabawka. Decyzja o jego przyjęciu zmieni Twoje życie. Masz obowiązek dbać o stan zdrowia i dobrostan zwierzęcia i nie możesz go porzucić",
+    "adozAnnuncioDi": "Ogłoszenie dodane przez: {nome}, nie przez Ormę",
+    "adozAnnuncioPrivato": "Ogłoszenie osoby prywatnej, nie Ormy",
+    "segnala": "Zgłoś to ogłoszenie",
     "locale": "pl-PL"
   },
   "sv": {
@@ -3552,6 +3622,11 @@ export const PET = {
     "locationNote": "För att skydda integriteten visas det ungefärliga området (otydliggjort med omkring 150 meter), inte den exakta adressen.",
     "appBoxTitle": "Har du sett det här djuret?",
     "appBoxText": "Öppna anmälan i Orma för att skriva till den som lagt upp den, i den trygga chatten, och rapportera en observation. Ladda ned den till Android eller iPhone.",
+    "adozTipo": "Till adoption",
+    "adozAvvertenza": "Ett djur är ingen leksak. Att skaffa ett djur är ett livsomvälvande beslut. Det är din skyldighet att säkerställa djurets hälsa och välfärd och att inte överge det.",
+    "adozAnnuncioDi": "Annons från {nome}, inte från Orma",
+    "adozAnnuncioPrivato": "Privat annons, inte från Orma",
+    "segnala": "Anmäl den här annonsen",
     "locale": "sv-SE"
   }
 };

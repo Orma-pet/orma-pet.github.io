@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import StoreButtons from './StoreButtons.astro';
 import Paw from './Paw.astro';
-import { PET, HOME, ROUTES, UI, testo, urlPagina } from '../data/site.js';
+import { BRAND, PET, HOME, ROUTES, UI, testo, urlPagina } from '../data/site.js';
 
 // Landing del QR dei volantini. Il QR punta a https://orma.pet/pet?id=<reportId>.
 // La scheda animale è caricata client-side via RPC Supabase (report_detail).
@@ -15,10 +15,21 @@ const homeUrl = urlPagina('home', lang);
 const howUrl = urlPagina('howItWorks', lang);
 
 // Config esposta al client via data-attributi sul main (niente segreti: chiave pubblica).
+// Le frasi dell'annuncio di adozione sono le stesse dell'app, nella lingua
+// della pagina (SPEC adozioni 20 e 22.5). Il link «Segnala questo annuncio» e'
+// un mailto: al punto di contatto, senza nessun dato di chi apre la pagina.
 const cfg = {
   lang,
   locale: t.locale,
   notFoundLabel: t.notfoundTitle,
+  adoz: {
+    tipo: t.adozTipo,
+    avvertenza: t.adozAvvertenza,
+    annuncioDi: t.adozAnnuncioDi,
+    annuncioPrivato: t.adozAnnuncioPrivato,
+  },
+  contatto: BRAND.email,
+  sito: BRAND.siteUrl,
 };
 ---
 <Layout
@@ -68,6 +79,13 @@ const cfg = {
         <div class="pet-card-body">
           <span id="pet-badge" class="pet-badge"></span>
           <h1 id="pet-title"></h1>
+
+          <!-- Solo per un annuncio di adozione: di chi e' e l'avvertenza UE -->
+          <div id="pet-adoz" class="pet-adoz" hidden>
+            <p id="pet-adoz-label" class="pet-adoz__label"></p>
+            <p class="pet-adoz__ue"><strong id="pet-adoz-ue"></strong></p>
+          </div>
+
           <p id="pet-desc" class="pet-desc"></p>
 
           <div id="pet-meta" class="pet-meta"></div>
@@ -76,6 +94,10 @@ const cfg = {
             <span aria-hidden="true">📍</span>
             <span>{t.locationNote}</span>
           </div>
+
+          <p class="pet-segnala">
+            <a id="pet-segnala" href="#" rel="nofollow">{t.segnala}</a>
+          </p>
 
           <div class="pet-app-box">
             <h3>{t.appBoxTitle}</h3>
@@ -117,7 +139,10 @@ const cfg = {
       found: { it: 'Trovato', en: 'Found' },
       abandoned: { it: 'Abbandonato', en: 'Abandoned' }
     };
-    var TYPE_BADGE_CLASS = { lost: 'badge-lost', found: 'badge-found', abandoned: 'badge-abandoned' };
+    // `adoptable` e' l'annuncio di adozione: l'etichetta e' quella dell'app,
+    // gia' nella lingua della pagina (il resto ripiega sull'inglese, vedi lab()).
+    TYPE_LABEL.adoptable = { en: (cfg.adoz && cfg.adoz.tipo) || 'For adoption' };
+    var TYPE_BADGE_CLASS = { lost: 'badge-lost', found: 'badge-found', abandoned: 'badge-abandoned', adoptable: 'badge-adoptable' };
     var SPECIES_LABEL = {
       dog: { it: 'Cane', en: 'Dog' },
       cat: { it: 'Gatto', en: 'Cat' },
@@ -174,6 +199,23 @@ const cfg = {
         .replace(/"/g, '&quot;');
     }
 
+    // «Segnala questo annuncio»: apre una mail al punto di contatto (DSA art.
+    // 16). Oggetto, link e frase di buona fede sono gia' scritti; resta da
+    // compilare «Motivo». Il punto di contatto risponde in italiano e in
+    // inglese: la mail e' in italiano nella pagina italiana, in inglese nelle
+    // altre. Nel link non c'e' nessun dato di chi apre la pagina.
+    function impostaSegnalazione(id) {
+      var a = document.getElementById('pet-segnala');
+      if (!a || !id) return;
+      var it = LANG === 'it';
+      var oggetto = (it ? 'Segnalazione annuncio ' : 'Report of listing ') + id;
+      var corpo = cfg.sito + '/pet?id=' + id + '\n\n' + (it ? 'Motivo: ' : 'Reason: ') + '\n\n' +
+        (it ? 'Segnalando confermi che quello che scrivi è vero, per quanto ne sai.'
+            : 'By reporting you confirm that what you write is true to the best of your knowledge.');
+      a.href = 'mailto:' + cfg.contatto + '?subject=' + encodeURIComponent(oggetto) +
+        '&body=' + encodeURIComponent(corpo);
+    }
+
     function renderReport(r) {
       // Badge tipo
       var badge = document.getElementById('pet-badge');
@@ -188,6 +230,23 @@ const cfg = {
         title = sp || (TYPE_LABEL[t] ? lab(TYPE_LABEL[t]) : '');
       }
       document.getElementById('pet-title').textContent = title;
+
+      // Annuncio di adozione: di chi e' (mai di Orma) e l'avvertenza UE.
+      // Una struttura ha il nome nell'annuncio e nessun `reporter_id` per chi
+      // non e' della squadra; per un privato il nome non c'e' per chi non ha
+      // fatto l'accesso, e l'annuncio dice solo che e' di un privato.
+      var adoz = document.getElementById('pet-adoz');
+      if (t === 'adoptable') {
+        var nomeStruttura = (r.reporter_id == null && r.reporter_name) ? r.reporter_name : null;
+        document.getElementById('pet-adoz-label').textContent = nomeStruttura
+          ? cfg.adoz.annuncioDi.replace('{nome}', nomeStruttura)
+          : cfg.adoz.annuncioPrivato;
+        document.getElementById('pet-adoz-ue').textContent = cfg.adoz.avvertenza;
+        adoz.hidden = false;
+      } else {
+        adoz.hidden = true;
+      }
+      impostaSegnalazione(r.id || getReportId());
 
       // Descrizione
       document.getElementById('pet-desc').textContent = r.description || lab(FIELD.nodesc);

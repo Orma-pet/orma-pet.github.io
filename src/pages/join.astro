@@ -17,8 +17,15 @@ import StoreButtons from '../components/StoreButtons.astro';
 //
 // Per questo il secondo passo dice di RIAPRIRE lo stesso link dopo
 // l'installazione: il negozio non passa il token all'app appena installata.
-// La pagina non legge e non tocca ?tk=, e non reindirizza (autoLang spento):
-// l'indirizzo che resta nella chat è proprio quello che serve.
+// La pagina non manda ?tk= da nessuna parte e non reindirizza (autoLang
+// spento): l'indirizzo che resta nella chat è proprio quello che serve.
+//
+// DALLA 1.2 la stessa pagina serve altri due tipi di link (SPEC adozioni 18 e
+// 20), e sceglie il testo dal PREFISSO del token, lo stesso che usa l'app
+// (tipo_di_join.dart): `ad-` e' una consegna, `st-` l'invito nella squadra di
+// una struttura, tutto il resto l'invito a gestire un animale. Il prefisso si
+// legge nel browser: nessuna chiamata al database, il token non va da
+// nessuna parte. Senza JavaScript si vede l'invito a gestire un animale.
 //
 // PUBBLICARLA INSIEME ALL'APP, NON PRIMA. Il "tocca Accetta" e le due
 // settimane esistono solo con la migrazione 0127 applicata E la versione
@@ -32,21 +39,47 @@ const title = 'Invito a gestire un animale · Orma';
   <section class="invite">
     <div class="invite__box">
       <div class="invite__icon" aria-hidden="true">🐾</div>
-      <h1>Ti hanno invitato a gestire un animale</h1>
-      <p class="invite__sub">
-        Qualcuno vuole condividere con te la scheda di un animale su Orma:
-        stesso libretto, stesso codice QR, avvisi se si smarrisce.
-        <br /><span class="invite__en">You've been invited to co-manage a pet on Orma. Install the app, then open this same link again on your phone.</span>
-      </p>
+      <div data-join="animale">
+        <h1>Ti hanno invitato a gestire un animale</h1>
+        <p class="invite__sub">
+          Qualcuno vuole condividere con te la scheda di un animale su Orma:
+          stesso libretto, stesso codice QR, avvisi se si smarrisce.
+          <br /><span class="invite__en">You've been invited to co-manage a pet on Orma. Install the app, then open this same link again on your phone.</span>
+        </p>
+      </div>
+
+      <div data-join="consegna" hidden>
+        <h1>Ti stanno affidando un animale</h1>
+        <p class="invite__sub">
+          Non hai Orma? Scaricala e iscriviti. Poi inquadra di nuovo il QR o
+          tocca di nuovo questo link, oppure scrivi il codice di 8 caratteri
+          in Profilo → Adozioni → Ho un codice.
+          <br /><span class="invite__en">Someone is handing an animal over to you on Orma. Don't have the app? Install it and sign up, then scan the QR code again or tap this link again, or type the 8-character code in Profile → Adoptions → I have a code.</span>
+        </p>
+      </div>
+
+      <div data-join="squadra" hidden>
+        <h1>Ti invitano nella squadra di una struttura</h1>
+        <p class="invite__sub">
+          Scarica Orma, o aggiornala all'ultima versione, entra o iscriviti,
+          poi tocca di nuovo questo link.
+          <br /><span class="invite__en">You're invited to join the team of a shelter or association on Orma. Install or update the app, sign in, then tap this link again.</span>
+        </p>
+      </div>
 
       <StoreButtons lang="it" android="Google Play" ios="App Store" variant="light" />
 
-      <ol class="invite__steps">
+      <ol class="invite__steps" data-join="animale">
         <li>Se hai già Orma, apri questo link dal telefono toccandolo nel messaggio: si apre l'app e ti mostra l'invito.</li>
         <li>Se non ce l'hai, scaricala qui sopra, entra o iscriviti, poi torna al messaggio e tocca di nuovo lo stesso link.</li>
         <li>Nell'app vedi l'animale e chi ti invita: tocca "Accetta" e da quel momento lo gestite insieme.</li>
       </ol>
-      <p class="invite__note">
+      <ol class="invite__steps" data-join="consegna" hidden>
+        <li>Se hai già Orma, apri questo link dal telefono toccandolo nel messaggio: si apre l'app e ti mostra la consegna.</li>
+        <li>Se non ce l'hai, scaricala qui sopra, entra o iscriviti, poi torna al messaggio e tocca di nuovo lo stesso link, o inquadra di nuovo il QR.</li>
+        <li>Se al posto del link hai un codice di 8 caratteri, in Orma vai in Profilo → Adozioni → Ho un codice e scrivilo.</li>
+      </ol>
+      <p class="invite__note" data-join="animale">
         Il link vale per una persona sola e per due settimane. Se non funziona
         più, chiedine uno nuovo a chi te l'ha mandato.
       </p>
@@ -64,4 +97,18 @@ const title = 'Invito a gestire un animale · Orma';
     .invite__note { max-width: 400px; margin: 16px auto 0; color: #5B6B7A; font-size: 0.92em; line-height: 1.6; }
     .invite :global(.stores) { justify-content: center; margin-top: 8px; }
   </style>
+
+  <script is:inline>
+    // Sceglie il testo dal prefisso del token (`ad-` consegna, `st-` squadra).
+    // Legge solo l'inizio: il resto non viene usato ne' mandato da nessuna parte.
+    (function () {
+      var tk = (new URLSearchParams(window.location.search).get('tk') || '').trim().toLowerCase();
+      var tipo = tk.indexOf('ad-') === 0 ? 'consegna' : (tk.indexOf('st-') === 0 ? 'squadra' : 'animale');
+      if (tipo === 'animale') return;
+      document.querySelectorAll('[data-join]').forEach(function (el) {
+        el.hidden = el.getAttribute('data-join') !== tipo;
+      });
+      document.title = (tipo === 'consegna' ? 'Un animale ti viene affidato' : 'Invito nella squadra di una struttura') + ' · Orma';
+    })();
+  </script>
 </Layout>

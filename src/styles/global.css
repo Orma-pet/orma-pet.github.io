@@ -582,6 +582,7 @@ img { max-width: 100%; display: block; }
 .badge-lost { background: #DDEEF9; color: #0D3D6B; }
 .badge-found { background: #D0F5F0; color: #0A5048; }
 .badge-abandoned { background: #FCE9D8; color: #7A4410; }
+.badge-adoptable { background: #E2F2D6; color: #2D5A1B; }
 .pet-card-body h1 { font-size: 1.8rem; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
 .pet-desc { color: #2c3e50; margin-bottom: 1.4rem; }
 .pet-meta {
@@ -603,6 +604,18 @@ img { max-width: 100%; display: block; }
   color: var(--grigio);
   margin-top: 1.4rem;
 }
+/* Annuncio di adozione: di chi e' e l'avvertenza UE (in grassetto) */
+.pet-adoz {
+  background: var(--ghiaccio);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.2rem;
+}
+.pet-adoz__label { font-weight: 800; margin-bottom: 0.4rem; }
+.pet-adoz__ue { color: #2c3e50; font-size: 0.92rem; line-height: 1.55; margin: 0; }
+.pet-segnala { margin-top: 1.4rem; font-size: 0.88rem; }
+.pet-segnala a { color: var(--grigio); text-decoration: underline; }
 .pet-app-box {
   margin-top: 1.6rem;
   background: var(--grad-diag);

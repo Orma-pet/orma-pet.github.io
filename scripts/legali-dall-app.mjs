@@ -46,14 +46,18 @@ const EMAIL = 'info@orma.pet';
 const ATTACCO = 'export const LEGAL = ';
 
 // Gli id delle sezioni, nell'ordine dell'app (s1, s2, ...).
+// Con la 1.2: l'informativa ha due sezioni in piu' (adozioni, strutture) prima di
+// MODIFICHE, che da s13 diventa s15; i Termini due in coda. 'moderazione' era
+// gia' la s8 dei Termini (moderazione generale): la nuova s17, sugli annunci di
+// adozione, ha un id suo.
 const ID_PRIVACY = [
   'titolare', 'dati', 'posizione', 'terzi', 'basi', 'conservazione', 'condivisione',
-  'diritti', 'minori', 'giro', 'fascicolo', 'storie', 'modifiche',
+  'diritti', 'minori', 'giro', 'fascicolo', 'storie', 'adozioni', 'strutture', 'modifiche',
 ];
 const ID_TERMINI = [
   'servizio', 'account', 'condotta', 'pericoli', 'contenuti-illeciti', 'ricompense',
   'nessuna-garanzia', 'moderazione', 'proprieta', 'responsabilita', 'legge', 'contatti',
-  'eta', 'regole-paese', 'informazioni',
+  'eta', 'regole-paese', 'informazioni', 'adozioni', 'moderazione-annunci',
 ];
 
 // Le pagine di cancellazione: italiano e inglese hanno i percorsi storici,
@@ -93,7 +97,16 @@ function titolo(lang, doc, i, maiuscolo) {
   const scritti = SITO[lang].titoli?.[doc];
   if (scritti) return scritti[i];
   const t = maiuscolo.toLocaleLowerCase(lang);
-  return (t.charAt(0).toLocaleUpperCase(lang) + t.slice(1)).replace(/\borma\b/g, 'Orma');
+  return conIniziale(
+    (t.charAt(0).toLocaleUpperCase(lang) + t.slice(1)).replace(/\borma\b/g, 'Orma'), lang);
+}
+
+/// Il nome di una funzione fra virgolette («Come sta?») e' un nome: tiene
+/// l'iniziale grande anche in un titolo scritto in minuscolo.
+function conIniziale(testo, lang) {
+  return testo.replace(/([«“„"])(\s*)([^»”“"]+?)(\s*)([»”“"])/g,
+    (_, a, sp1, dentro, sp2, c) =>
+      a + sp1 + dentro.charAt(0).toLocaleUpperCase(lang) + dentro.slice(1) + sp2 + c);
 }
 
 const sezione = (id, n, tit, html) => `<h2 id="${id}">${n}. ${esc(tit)}</h2>\n${html}`;
