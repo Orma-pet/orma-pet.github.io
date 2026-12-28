@@ -28,11 +28,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Come funzionano le adozioni?",
-      "a": "Nella sezione adozioni trovi animali di canili e rifugi in cerca di una famiglia. Puoi sfogliare i profili e metterti in contatto con la struttura per saperne di più o proporti come adottante."
+      "a": "Nella sezione adozioni trovi animali di canili, rifugi, associazioni e privati in cerca di casa. Apri l’annuncio, guardi le foto e scrivi a chi lo ha pubblicato nella chat dell’app; alle strutture puoi anche mandare una candidatura. Dopo l’adozione l’animale passa nel tuo libretto, con microchip e vaccini, e ricevi i «Come sta?» dopo 7 giorni, 1, 3 e 6 mesi."
     },
     {
       "q": "Dove sono conservati i miei dati?",
       "a": "I tuoi dati sono conservati su server nell'Unione Europea (a Stoccolma, in Svezia) e trattati nel rispetto delle regole europee sulla privacy. Non vengono venduti a terzi."
+    },
+    {
+      "q": "Posso dare in adozione il mio cane o il mio gatto?",
+      "a": "Sì. Da privato puoi avere gratis fino a 3 annunci aperti: ognuno dura 90 giorni e si può rinnovare. Devi avere almeno 18 anni e cedere solo un animale tuo. Niente prezzo, caparre o numeri di telefono nel testo. Un animale trovato per strada, invece, va prima segnalato."
+    },
+    {
+      "q": "Ho visto un boccone sospetto: cosa faccio?",
+      "a": "Non toccarlo: fotografalo da lontano, tieni il cane al guinzaglio e cambia strada. Segnalalo su Orma, così chi passa lo vede sulla mappa, e avvisa la Polizia Locale, il 112 o il 1515: Orma non lo fa al posto tuo. Se il tuo animale l’ha mangiato o leccato, vai subito dal veterinario, senza aspettare i sintomi."
+    },
+    {
+      "q": "Che cos’è «Il tuo giro»?",
+      "a": "È la scheda per chi esce con il cane: il tempo, i pericoli segnalati e gli animali da cercare vicino alla zona che scegli. Se vuoi, un solo avviso al giorno poco prima della passeggiata. La zona è arrotondata a circa 1 km: mai l’indirizzo di casa."
+    },
+    {
+      "q": "Orma è gratis?",
+      "a": "Sì: si scarica e si usa gratis, su Android e su iPhone. Per canili, rifugi e associazioni verificati è gratuita, e lo resta."
     }
   ],
   "en": [
@@ -62,11 +78,27 @@ export const APP_FAQ = {
     },
     {
       "q": "How do adoptions work?",
-      "a": "In the adoptions section you'll find animals from shelters and rescues looking for a family. You can browse their profiles and get in touch with the shelter to learn more or apply to adopt."
+      "a": "In the adoptions section you’ll find animals from shelters, rescues and private owners looking for a home. Open a listing, look at the photos and write to whoever published it in the app’s chat; to organisations you can also send an application. After you adopt, the animal moves into your health record, with microchip and vaccines, and you get “How is it doing?” after 7 days, 1, 3 and 6 months."
     },
     {
       "q": "Where is my data stored?",
       "a": "Your data is stored on servers in the European Union (in Stockholm, Sweden) and handled in line with European privacy rules. It is never sold to third parties."
+    },
+    {
+      "q": "Can I rehome my own dog or cat?",
+      "a": "Yes. As a private owner you can have up to 3 open listings for free: each lasts 90 days and can be renewed. You must be at least 18 and may only give away an animal that is yours. No price, deposit or phone number in the text. A stray you found should be reported first, not given away."
+    },
+    {
+      "q": "I found suspicious bait: what should I do?",
+      "a": "Don’t touch it: photograph it from a distance, keep your dog on a short lead and walk another way. Report it on Orma so others see it on the map, and tell the local authorities: Orma does not do that for you. If your animal ate or licked it, go to a vet at once, without waiting for symptoms."
+    },
+    {
+      "q": "What is “Your walk”?",
+      "a": "A card for people who walk a dog: the weather, reported dangers and lost animals to look out for near the area you choose. If you like, a single notification a day shortly before your walk. The area is rounded to about 1 km: never your home address."
+    },
+    {
+      "q": "Is Orma free?",
+      "a": "Yes: it is free to download and use, on Android and iPhone. For verified shelters, rescues and charities it is free, and stays free."
     }
   ],
   "ro": [
@@ -96,11 +128,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Cum funcționează adopțiile?",
-      "a": "În secțiunea de adopții găsești animale din adăposturi și asociații care își caută o familie. Poți răsfoi profilurile și lua legătura cu adăpostul ca să afli mai multe sau ca să te propui ca adoptator."
+      "a": "În secțiunea de adopții găsești animale din adăposturi, de la asociații și persoane fizice, care caută o casă. Deschide anunțul, uită-te la fotografii și scrie în chatul aplicației; structurilor le poți trimite și o cerere. După adopție, animalul trece în carnetul tău, cu microcip și vaccinuri, și primești „Ce mai face?” după 7 zile, 1, 3 și 6 luni."
     },
     {
       "q": "Unde sunt păstrate datele mele?",
       "a": "Datele tale sunt păstrate pe servere din Uniunea Europeană (la Stockholm, în Suedia) și sunt tratate conform regulilor europene privind confidențialitatea. Nu sunt vândute nimănui."
+    },
+    {
+      "q": "Pot da spre adopție câinele sau pisica mea?",
+      "a": "Da. Ca persoană fizică poți avea gratuit până la 3 anunțuri deschise: fiecare durează 90 de zile și se poate reînnoi. Trebuie să ai cel puțin 18 ani și să dai doar un animal al tău. Fără preț, avans sau număr de telefon în text. Un animal găsit pe stradă trebuie mai întâi semnalat."
+    },
+    {
+      "q": "Am văzut o momeală suspectă: ce fac?",
+      "a": "Nu o atinge: fotografiaz-o de la distanță, ține câinele în lesă scurtă și schimbă drumul. Semnaleaz-o pe Orma ca să o vadă și alții pe hartă și anunță autoritățile locale: Orma nu face asta în locul tău. Dacă animalul tău a mâncat-o sau a lins-o, mergi imediat la veterinar, fără să aștepți simptome."
+    },
+    {
+      "q": "Ce este „Plimbarea ta”?",
+      "a": "O fișă pentru cei care ies cu câinele: vremea, pericolele semnalate și animalele pierdute de căutat în apropierea zonei pe care o alegi. Dacă vrei, o singură notificare pe zi, cu puțin înainte de plimbare. Zona este rotunjită la aproximativ 1 km: niciodată adresa de acasă."
+    },
+    {
+      "q": "Orma este gratuită?",
+      "a": "Da: se descarcă și se folosește gratuit, pe Android și pe iPhone. Pentru adăposturile și asociațiile verificate Orma este gratuită și așa va rămâne."
     }
   ],
   "pt": [
@@ -130,11 +178,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Como funcionam as adoções?",
-      "a": "Na secção de adoções encontras animais de canis e associações à procura de família. Podes ver os perfis e contactar a instituição para saber mais ou para te propores como adotante."
+      "a": "Na secção de adoções encontras animais de canis, associações e particulares à procura de casa. Abre o anúncio, vê as fotografias e escreve no chat da aplicação; às instituições também podes enviar uma candidatura. Depois da adoção, o animal passa para o teu boletim, com microchip e vacinas, e recebes «Como está?» ao fim de 7 dias, 1, 3 e 6 meses."
     },
     {
       "q": "Onde ficam guardados os meus dados?",
       "a": "Os teus dados ficam guardados em servidores na União Europeia (em Estocolmo, na Suécia) e são tratados de acordo com as regras europeias de privacidade. Não são vendidos a terceiros."
+    },
+    {
+      "q": "Posso dar o meu cão ou gato para adoção?",
+      "a": "Sim. Como particular podes ter de graça até 3 anúncios abertos: cada um dura 90 dias e pode ser renovado. Tens de ter pelo menos 18 anos e só podes entregar um animal teu. Sem preço, sinais nem telefone no texto. Um animal encontrado na rua tem de ser comunicado primeiro."
+    },
+    {
+      "q": "Vi um isco suspeito: o que faço?",
+      "a": "Não lhe toques: fotografa-o de longe, mantém o cão à trela curta e muda de caminho. Assinala-o na Orma para que os outros o vejam no mapa e avisa as autoridades locais: a Orma não o faz por ti. Se o teu animal o comeu ou lambeu, vai já ao veterinário, sem esperar por sintomas."
+    },
+    {
+      "q": "O que é «O teu passeio»?",
+      "a": "Uma ficha para quem passeia o cão: o tempo, os perigos assinalados e os animais perdidos a procurar perto da zona que escolheres. Se quiseres, um único aviso por dia pouco antes do passeio. A zona é arredondada a cerca de 1 km: nunca a tua morada."
+    },
+    {
+      "q": "A Orma é grátis?",
+      "a": "Sim: descarrega-se e usa-se de graça, em Android e iPhone. Para canis, abrigos e associações verificados é gratuita, e assim vai continuar."
     }
   ],
   "de": [
@@ -164,11 +228,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Wie funktionieren die Vermittlungen?",
-      "a": "Im Bereich Vermittlung findest du Tiere aus Tierheimen und von Tierschutzvereinen, die eine Familie suchen. Du kannst die Profile durchsehen und die Einrichtung kontaktieren, um mehr zu erfahren oder dich als Interessent zu melden."
+      "a": "Im Bereich Adoptionen findest du Tiere aus Tierheimen, von Vereinen und Privatpersonen, die ein Zuhause suchen. Öffne die Anzeige, sieh dir die Fotos an und schreib im Chat der App; bei Einrichtungen kannst du dich auch bewerben. Nach der Adoption kommt das Tier mit Mikrochip und Impfungen in deinen Gesundheitspass, und nach 7 Tagen, 1, 3 und 6 Monaten kommt die Frage „Wie geht es ihm?“."
     },
     {
       "q": "Wo werden meine Daten gespeichert?",
       "a": "Deine Daten liegen auf Servern in der Europäischen Union (in Stockholm, Schweden) und werden nach den europäischen Datenschutzregeln verarbeitet. Sie werden nicht an Dritte verkauft."
+    },
+    {
+      "q": "Kann ich meinen Hund oder meine Katze zur Adoption anbieten?",
+      "a": "Ja. Als Privatperson kannst du bis zu 3 offene Anzeigen kostenlos haben: Jede läuft 90 Tage und kann verlängert werden. Du musst mindestens 18 sein und darfst nur dein eigenes Tier abgeben. Kein Preis, keine Anzahlung und keine Telefonnummer im Text. Ein gefundenes Tier muss zuerst gemeldet werden."
+    },
+    {
+      "q": "Ich habe einen verdächtigen Köder gesehen: Was tun?",
+      "a": "Nicht anfassen: aus der Entfernung fotografieren, den Hund kurz anleinen und einen anderen Weg nehmen. Melde ihn auf Orma, damit andere ihn auf der Karte sehen, und informiere die örtlichen Behörden: Das macht Orma nicht für dich. Hat dein Tier davon gefressen oder daran geleckt, sofort in die Tierarztpraxis, ohne auf Symptome zu warten."
+    },
+    {
+      "q": "Was ist „Deine Runde“?",
+      "a": "Eine Karte für alle, die mit dem Hund rausgehen: Wetter, gemeldete Gefahren und vermisste Tiere nahe dem Gebiet, das du wählst. Auf Wunsch eine Benachrichtigung am Tag kurz vor der Runde. Das Gebiet wird auf etwa 1 km gerundet: nie deine Adresse."
+    },
+    {
+      "q": "Ist Orma kostenlos?",
+      "a": "Ja: Download und Nutzung sind kostenlos, auf Android und iPhone. Für verifizierte Tierheime und Vereine ist Orma kostenlos und bleibt es."
     }
   ],
   "fr": [
@@ -198,11 +278,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Comment fonctionnent les adoptions ?",
-      "a": "Dans la rubrique adoptions, vous trouvez des animaux de refuges et d'associations qui cherchent une famille. Vous pouvez parcourir les profils et contacter la structure pour en savoir plus ou vous proposer comme adoptant."
+      "a": "Dans la section adoptions, vous trouvez des animaux de refuges, d’associations et de particuliers qui cherchent un foyer. Ouvrez l’annonce, regardez les photos et écrivez dans le chat de l’application ; aux structures, vous pouvez aussi envoyer une candidature. Après l’adoption, l’animal entre dans votre carnet de santé, avec puce et vaccins, et vous recevez « Comment va-t-il ? » après 7 jours, 1, 3 et 6 mois."
     },
     {
       "q": "Où mes données sont-elles conservées ?",
       "a": "Vos données sont conservées sur des serveurs situés dans l'Union européenne (à Stockholm, en Suède) et traitées dans le respect des règles européennes de protection des données. Elles ne sont vendues à personne."
+    },
+    {
+      "q": "Puis-je faire adopter mon chien ou mon chat ?",
+      "a": "Oui. En tant que particulier, vous pouvez avoir gratuitement jusqu’à 3 annonces ouvertes : chacune dure 90 jours et peut être renouvelée. Il faut avoir au moins 18 ans et ne céder que son propre animal. Ni prix, ni acompte, ni numéro de téléphone dans le texte. Un animal trouvé doit d’abord être signalé."
+    },
+    {
+      "q": "J’ai vu un appât suspect : que faire ?",
+      "a": "Ne le touchez pas : photographiez-le de loin, gardez votre chien en laisse courte et changez de chemin. Signalez-le sur Orma pour que les autres le voient sur la carte, et prévenez les autorités locales : Orma ne le fait pas à votre place. Si votre animal l’a mangé ou léché, allez tout de suite chez le vétérinaire, sans attendre les symptômes."
+    },
+    {
+      "q": "Qu’est-ce que « Votre balade » ?",
+      "a": "Une carte pour ceux qui sortent leur chien : la météo, les dangers signalés et les animaux perdus à guetter près de la zone choisie. Si vous voulez, une seule notification par jour peu avant la balade. La zone est arrondie à environ 1 km : jamais votre adresse."
+    },
+    {
+      "q": "Orma est-elle gratuite ?",
+      "a": "Oui : le téléchargement et l’utilisation sont gratuits, sur Android et sur iPhone. Pour les refuges et associations vérifiés, Orma est gratuite et le reste."
     }
   ],
   "es": [
@@ -232,11 +328,27 @@ export const APP_FAQ = {
     },
     {
       "q": "¿Cómo funcionan las adopciones?",
-      "a": "En la sección de adopciones encuentras animales de protectoras y refugios que buscan una familia. Puedes ver las fichas y ponerte en contacto con la entidad para saber más o proponerte como adoptante."
+      "a": "En la sección de adopciones hay animales de protectoras, asociaciones y particulares que buscan casa. Abre el anuncio, mira las fotos y escribe en el chat de la app; a las entidades también puedes enviarles una solicitud. Tras la adopción, el animal pasa a tu cartilla, con microchip y vacunas, y recibes «¿Cómo está?» a los 7 días, 1, 3 y 6 meses."
     },
     {
       "q": "¿Dónde se guardan mis datos?",
       "a": "Tus datos se guardan en servidores de la Unión Europea (en Estocolmo, Suecia) y se tratan conforme a las normas europeas de privacidad. No se venden a terceros."
+    },
+    {
+      "q": "¿Puedo dar en adopción a mi perro o mi gato?",
+      "a": "Sí. Como particular puedes tener gratis hasta 3 anuncios abiertos: cada uno dura 90 días y se puede renovar. Debes tener al menos 18 años y ceder solo un animal tuyo. Sin precio, señales ni teléfono en el texto. Un animal encontrado en la calle hay que comunicarlo antes."
+    },
+    {
+      "q": "He visto un cebo sospechoso: ¿qué hago?",
+      "a": "No lo toques: fotografíalo desde lejos, lleva al perro con correa corta y cambia de camino. Márcalo en Orma para que otros lo vean en el mapa y avisa a las autoridades locales: Orma no lo hace por ti. Si tu animal lo ha comido o lamido, ve al veterinario enseguida, sin esperar síntomas."
+    },
+    {
+      "q": "¿Qué es «Tu paseo»?",
+      "a": "Una ficha para quien sale con el perro: el tiempo, los peligros señalados y los animales perdidos que buscar cerca de la zona que elijas. Si quieres, un solo aviso al día poco antes del paseo. La zona se redondea a 1 km aproximadamente: nunca tu dirección."
+    },
+    {
+      "q": "¿Orma es gratis?",
+      "a": "Sí: se descarga y se usa gratis, en Android y en iPhone. Para protectoras, refugios y asociaciones verificados es gratuita, y lo seguirá siendo."
     }
   ],
   "cs": [
@@ -266,11 +378,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Jak fungují adopce?",
-      "a": "V sekci adopcí najdeš zvířata z útulků a spolků, která hledají rodinu. Můžeš si prohlížet jejich profily a spojit se se zařízením, aby ses dozvěděl víc nebo se nabídl jako adoptivní rodina."
+      "a": "V části adopce najdeš zvířata z útulků, od spolků i soukromých osob, která hledají domov. Otevři inzerát, prohlédni si fotky a napiš v chatu aplikace; zařízením můžeš poslat i žádost o adopci. Po adopci přejde zvíře do tvé karty s čipem a očkováním a po 7 dnech, 1, 3 a 6 měsících dostaneš „Jak se má?“."
     },
     {
       "q": "Kde jsou uložená moje data?",
       "a": "Tvoje data jsou uložená na serverech v Evropské unii (ve Stockholmu ve Švédsku) a zpracovávaná podle evropských pravidel o ochraně osobních údajů. Neprodáváme je třetím stranám."
+    },
+    {
+      "q": "Můžu nabídnout k adopci svého psa nebo kočku?",
+      "a": "Ano. Jako soukromá osoba můžeš mít zdarma až 3 otevřené inzeráty: každý trvá 90 dní a dá se prodloužit. Musí ti být aspoň 18 let a předávat smíš jen vlastní zvíře. Žádná cena, záloha ani telefon v textu. Nalezené zvíře je potřeba nejdřív nahlásit."
+    },
+    {
+      "q": "Co dělat, když najdu podezřelou návnadu?",
+      "a": "Nesahej na ni: vyfoť ji zpovzdálí, drž psa nakrátko a jdi jinudy. Nahlas ji na Ormě, ať ji ostatní vidí na mapě, a upozorni místní úřady: to za tebe Orma neudělá. Pokud ji tvoje zvíře snědlo nebo olízlo, jeď hned k veterináři, nečekej na příznaky."
+    },
+    {
+      "q": "Co je „Tvoje procházka“?",
+      "a": "Karta pro ty, kdo venčí psa: počasí, nahlášená nebezpečí a ztracená zvířata poblíž oblasti, kterou si vybereš. Pokud chceš, jedno upozornění denně krátce před procházkou. Oblast se zaokrouhlí na asi 1 km: nikdy ne na tvou adresu."
+    },
+    {
+      "q": "Je Orma zdarma?",
+      "a": "Ano: stažení i používání je zdarma, na Androidu i iPhonu. Pro ověřené útulky a spolky je Orma zdarma a zůstane to tak."
     }
   ],
   "da": [
@@ -300,11 +428,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Hvordan fungerer adoptionerne?",
-      "a": "I adoptionsdelen finder du dyr fra internater og dyrehjem, der søger en familie. Du kan bladre gennem profilerne og kontakte stedet for at høre mere eller melde dig som adoptant."
+      "a": "I adoptionsdelen finder du dyr fra internater, foreninger og private, der søger et hjem. Åbn opslaget, se billederne og skriv i appens chat; til organisationer kan du også sende en ansøgning. Efter adoptionen flytter dyret ind i din sundhedsbog med mikrochip og vaccinationer, og du får »Hvordan har den det?« efter 7 dage, 1, 3 og 6 måneder."
     },
     {
       "q": "Hvor bliver mine data opbevaret?",
       "a": "Dine data ligger på servere i EU (i Stockholm i Sverige) og behandles efter de europæiske regler om privatliv. De bliver ikke solgt til tredjepart."
+    },
+    {
+      "q": "Kan jeg sætte min hund eller kat til adoption?",
+      "a": "Ja. Som privat kan du gratis have op til 3 åbne opslag: hvert varer 90 dage og kan fornyes. Du skal være mindst 18 og må kun give dit eget dyr videre. Ingen pris, depositum eller telefonnummer i teksten. Et dyr, du har fundet, skal først anmeldes."
+    },
+    {
+      "q": "Jeg har set mistænkelig lokkemad: hvad gør jeg?",
+      "a": "Rør den ikke: tag et billede på afstand, hold hunden i kort snor og gå en anden vej. Anmeld den på Orma, så andre kan se den på kortet, og kontakt de lokale myndigheder: det gør Orma ikke for dig. Har dit dyr spist eller slikket på den, så tag straks til dyrlægen uden at vente på symptomer."
+    },
+    {
+      "q": "Hvad er »Din tur«?",
+      "a": "Et kort til dig, der går tur med hund: vejret, anmeldte farer og savnede dyr nær det område, du vælger. Hvis du vil, én besked om dagen kort før turen. Området afrundes til ca. 1 km: aldrig din adresse."
+    },
+    {
+      "q": "Er Orma gratis?",
+      "a": "Ja: det er gratis at hente og bruge, på Android og iPhone. For verificerede internater og foreninger er Orma gratis, og det bliver ved med at være sådan."
     }
   ],
   "el": [
@@ -334,11 +478,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Πώς λειτουργούν οι υιοθεσίες;",
-      "a": "Στην ενότητα υιοθεσιών θα βρεις ζώα από κυνοκομεία και καταφύγια που ψάχνουν οικογένεια. Μπορείς να ξεφυλλίσεις τα προφίλ τους και να επικοινωνήσεις με τη δομή για να μάθεις περισσότερα ή να δηλώσεις ενδιαφέρον για υιοθεσία."
+      "a": "Στην ενότητα υιοθεσιών θα βρεις ζώα από καταφύγια, φιλοζωικές και ιδιώτες που ψάχνουν σπίτι. Άνοιξε την αγγελία, δες τις φωτογραφίες και γράψε στη συνομιλία της εφαρμογής· στις δομές μπορείς να στείλεις και αίτηση. Μετά την υιοθεσία, το ζώο περνάει στο βιβλιάριό σου, με μικροτσίπ και εμβόλια, και λαμβάνεις το «Πώς είναι;» μετά από 7 ημέρες, 1, 3 και 6 μήνες."
     },
     {
       "q": "Πού φυλάσσονται τα δεδομένα μου;",
       "a": "Τα δεδομένα σου φυλάσσονται σε διακομιστές στην Ευρωπαϊκή Ένωση (στη Στοκχόλμη της Σουηδίας) και υφίστανται επεξεργασία σύμφωνα με τους ευρωπαϊκούς κανόνες για το απόρρητο. Δεν πωλούνται σε τρίτους."
+    },
+    {
+      "q": "Μπορώ να δώσω τον σκύλο ή τη γάτα μου για υιοθεσία;",
+      "a": "Ναι. Ως ιδιώτης μπορείς να έχεις δωρεάν έως 3 ανοιχτές αγγελίες: η καθεμία διαρκεί 90 ημέρες και ανανεώνεται. Πρέπει να είσαι τουλάχιστον 18 ετών και να δίνεις μόνο δικό σου ζώο. Χωρίς τιμή, προκαταβολή ή τηλέφωνο στο κείμενο. Ένα ζώο που βρήκες πρέπει πρώτα να δηλωθεί."
+    },
+    {
+      "q": "Είδα ύποπτο δόλωμα: τι κάνω;",
+      "a": "Μην το αγγίξεις: φωτογράφισέ το από μακριά, κράτα τον σκύλο με κοντό λουρί και άλλαξε δρόμο. Δήλωσέ το στο Orma για να το δουν και άλλοι στον χάρτη και ενημέρωσε τις τοπικές αρχές: το Orma δεν το κάνει για σένα. Αν το ζώο σου το έφαγε ή το έγλειψε, πήγαινε αμέσως στον κτηνίατρο, χωρίς να περιμένεις συμπτώματα."
+    },
+    {
+      "q": "Τι είναι «Η βόλτα σου»;",
+      "a": "Μια κάρτα για όποιον βγάζει σκύλο: ο καιρός, οι κίνδυνοι που έχουν δηλωθεί και τα χαμένα ζώα για να προσέχεις κοντά στην περιοχή που διαλέγεις. Αν θέλεις, μία ειδοποίηση τη μέρα λίγο πριν τη βόλτα. Η περιοχή στρογγυλοποιείται σε περίπου 1 χλμ.: ποτέ η διεύθυνση του σπιτιού σου."
+    },
+    {
+      "q": "Είναι δωρεάν το Orma;",
+      "a": "Ναι: κατεβαίνει και χρησιμοποιείται δωρεάν, σε Android και iPhone. Για τα επαληθευμένα καταφύγια και τις φιλοζωικές είναι δωρεάν, και θα παραμείνει."
     }
   ],
   "hr": [
@@ -368,11 +528,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Kako funkcionira udomljavanje?",
-      "a": "U dijelu za udomljavanje naći ćeš životinje iz skloništa i azila koje traže obitelj. Možeš pregledavati profile i javiti se ustanovi da saznaš više ili se ponudiš kao udomitelj."
+      "a": "U dijelu za udomljavanje naći ćeš životinje iz skloništa, od udruga i privatnih osoba koje traže dom. Otvori oglas, pogledaj fotografije i piši u chatu aplikacije; organizacijama možeš poslati i zahtjev. Nakon udomljavanja životinja prelazi u tvoj karton s mikročipom i cjepivima, a nakon 7 dana, 1, 3 i 6 mjeseci dobivaš „Kako je?”."
     },
     {
       "q": "Gdje se čuvaju moji podaci?",
       "a": "Tvoji se podaci čuvaju na poslužiteljima u Europskoj uniji (u Stockholmu, u Švedskoj) i obrađuju u skladu s europskim pravilima o privatnosti. Ne prodaju se trećim stranama."
+    },
+    {
+      "q": "Mogu li dati na udomljavanje svog psa ili mačku?",
+      "a": "Da. Kao privatna osoba možeš besplatno imati do 3 otvorena oglasa: svaki traje 90 dana i može se obnoviti. Moraš imati najmanje 18 godina i smiješ predati samo vlastitu životinju. Bez cijene, kapare i broja telefona u tekstu. Nađenu životinju prvo treba prijaviti."
+    },
+    {
+      "q": "Što napraviti ako vidim sumnjiv mamac?",
+      "a": "Ne diraj ga: fotografiraj ga izdaleka, drži psa na kratkoj uzici i kreni drugim putem. Prijavi ga na Ormi da ga drugi vide na karti i obavijesti lokalne službe: Orma to ne radi umjesto tebe. Ako ga je tvoja životinja pojela ili polizala, odmah veterinaru, bez čekanja simptoma."
+    },
+    {
+      "q": "Što je „Tvoja šetnja”?",
+      "a": "Kartica za one koji šeću psa: vrijeme, prijavljene opasnosti i izgubljene životinje koje treba potražiti blizu područja koje odabereš. Ako želiš, jedna obavijest na dan malo prije šetnje. Područje se zaokružuje na oko 1 km: nikad tvoja adresa."
+    },
+    {
+      "q": "Je li Orma besplatna?",
+      "a": "Da: preuzimanje i korištenje su besplatni, na Androidu i iPhoneu. Za provjerena skloništa i udruge Orma je besplatna i tako ostaje."
     }
   ],
   "hu": [
@@ -402,11 +578,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Hogyan működik az örökbefogadás?",
-      "a": "Az örökbefogadási részben menhelyek és mentőszervezetek családot kereső állatait találod. Átnézheted az adatlapjukat, és felveheted a kapcsolatot az intézménnyel, hogy többet megtudj, vagy jelentkezz örökbefogadónak."
+      "a": "Az örökbefogadási részben otthont kereső állatokat találsz menhelyektől, egyesületektől és magánszemélyektől. Nyisd meg a hirdetést, nézd meg a fotókat, és írj az app chatjében; a szervezeteknek jelentkezést is küldhetsz. Örökbefogadás után az állat chippel és oltásokkal átkerül az egészségkönyvedbe, és 7 nap, 1, 3 és 6 hónap múlva megkapod a „Hogy van?” kérdést."
     },
     {
       "q": "Hol tároljátok az adataimat?",
       "a": "Az adataidat az Európai Unióban (a svédországi Stockholmban) lévő szervereken tároljuk, és az európai adatvédelmi szabályoknak megfelelően kezeljük. Soha nem adjuk el harmadik félnek."
+    },
+    {
+      "q": "Örökbe adhatom a saját kutyámat vagy macskámat?",
+      "a": "Igen. Magánszemélyként ingyen legfeljebb 3 nyitott hirdetésed lehet: mindegyik 90 napig él, és megújítható. Legalább 18 évesnek kell lenned, és csak saját állatot adhatsz tovább. Se ár, se előleg, se telefonszám a szövegben. A talált állatot előbb be kell jelenteni."
+    },
+    {
+      "q": "Gyanús csalit láttam: mit tegyek?",
+      "a": "Ne nyúlj hozzá: fotózd le távolról, fogd rövid pórázra a kutyát, és menj másfelé. Jelöld az Ormán, hogy mások is lássák a térképen, és értesítsd a helyi hatóságokat: ezt az Orma nem teszi meg helyetted. Ha az állatod megette vagy megnyalta, azonnal vidd állatorvoshoz, ne várj a tünetekre."
+    },
+    {
+      "q": "Mi „A sétád”?",
+      "a": "Egy kártya kutyasétáltatóknak: időjárás, jelzett veszélyek és a kiválasztott terület környékén keresendő elveszett állatok. Ha szeretnéd, naponta egy értesítés röviddel a séta előtt. A területet kb. 1 km-re kerekítjük: sosem az otthoni címed."
+    },
+    {
+      "q": "Ingyenes az Orma?",
+      "a": "Igen: a letöltés és a használat ingyenes, Androidon és iPhone-on. Az ellenőrzött menhelyeknek és egyesületeknek az Orma ingyenes, és az is marad."
     }
   ],
   "nl": [
@@ -436,11 +628,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Hoe werkt adoptie?",
-      "a": "In het adoptiegedeelte vind je dieren uit asielen en opvangcentra die een gezin zoeken. Je kunt de profielen doorbladeren en contact opnemen met de opvang om meer te weten te komen of je als adoptant aan te melden."
+      "a": "In het adoptiegedeelte vind je dieren van asielen, opvangorganisaties en particulieren die een thuis zoeken. Open de advertentie, bekijk de foto’s en schrijf in de chat van de app; bij organisaties kun je ook een aanvraag doen. Na de adoptie komt het dier met chip en vaccinaties in je boekje en krijg je na 7 dagen, 1, 3 en 6 maanden ‘Hoe gaat het?’."
     },
     {
       "q": "Waar worden mijn gegevens bewaard?",
       "a": "Je gegevens worden bewaard op servers in de Europese Unie (in Stockholm, Zweden) en verwerkt volgens de Europese privacyregels. Ze worden niet verkocht aan derden."
+    },
+    {
+      "q": "Kan ik mijn hond of kat ter adoptie aanbieden?",
+      "a": "Ja. Als particulier kun je gratis tot 3 open advertenties hebben: elke loopt 90 dagen en kun je verlengen. Je moet minstens 18 zijn en mag alleen je eigen dier afstaan. Geen prijs, aanbetaling of telefoonnummer in de tekst. Een gevonden dier meld je eerst."
+    },
+    {
+      "q": "Ik zie verdacht aas: wat doe ik?",
+      "a": "Raak het niet aan: maak van een afstand een foto, houd je hond kort aan de lijn en neem een andere weg. Meld het op Orma zodat anderen het op de kaart zien en waarschuw de lokale autoriteiten: dat doet Orma niet voor je. Heeft je dier ervan gegeten of eraan gelikt, ga dan meteen naar de dierenarts, zonder op klachten te wachten."
+    },
+    {
+      "q": "Wat is ‘Jouw rondje’?",
+      "a": "Een kaartje voor wie de hond uitlaat: het weer, gemelde gevaren en vermiste dieren om op te letten rond het gebied dat je kiest. Als je wilt één melding per dag, vlak voor het rondje. Het gebied wordt afgerond op ongeveer 1 km: nooit je adres."
+    },
+    {
+      "q": "Is Orma gratis?",
+      "a": "Ja: downloaden en gebruiken is gratis, op Android en iPhone. Voor geverifieerde asielen en opvangorganisaties is Orma gratis en dat blijft zo."
     }
   ],
   "pl": [
@@ -470,11 +678,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Jak działają adopcje?",
-      "a": "W sekcji adopcji znajdziesz zwierzęta ze schronisk i fundacji, które szukają rodziny. Możesz przeglądać ich profile i skontaktować się z placówką, żeby dowiedzieć się więcej albo zgłosić się jako osoba adoptująca."
+      "a": "W sekcji adopcji znajdziesz zwierzęta ze schronisk, od fundacji i osób prywatnych, które szukają domu. Otwórz ogłoszenie, obejrzyj zdjęcia i napisz na czacie w aplikacji; do placówek możesz też wysłać wniosek. Po adopcji zwierzę trafia do twojej książeczki z mikroczipem i szczepieniami, a po 7 dniach, 1, 3 i 6 miesiącach dostajesz „Jak się ma?”."
     },
     {
       "q": "Gdzie są przechowywane moje dane?",
       "a": "Twoje dane są przechowywane na serwerach w Unii Europejskiej (w Sztokholmie, w Szwecji) i przetwarzane zgodnie z europejskimi przepisami o ochronie danych. Nie sprzedajemy ich nikomu."
+    },
+    {
+      "q": "Czy mogę oddać do adopcji swojego psa lub kota?",
+      "a": "Tak. Jako osoba prywatna możesz mieć za darmo do 3 otwartych ogłoszeń: każde trwa 90 dni i można je odnowić. Musisz mieć co najmniej 18 lat i oddawać tylko własne zwierzę. Bez ceny, zaliczek i numeru telefonu w treści. Znalezione zwierzę trzeba najpierw zgłosić."
+    },
+    {
+      "q": "Co zrobić, gdy widzę podejrzaną przynętę?",
+      "a": "Nie dotykaj jej: sfotografuj z daleka, trzymaj psa na krótkiej smyczy i zmień drogę. Zgłoś ją w Ormie, żeby inni zobaczyli ją na mapie, i powiadom lokalne służby: Orma nie zrobi tego za ciebie. Jeśli zwierzę ją zjadło lub polizało, jedź od razu do weterynarza, nie czekaj na objawy."
+    },
+    {
+      "q": "Czym jest „Twój spacer”?",
+      "a": "To karta dla osób wychodzących z psem: pogoda, zgłoszone zagrożenia i zaginione zwierzęta do wypatrzenia w okolicy, którą wybierzesz. Jeśli chcesz, jedno powiadomienie dziennie tuż przed spacerem. Okolica jest zaokrąglana do około 1 km: nigdy adres domu."
+    },
+    {
+      "q": "Czy Orma jest darmowa?",
+      "a": "Tak: pobranie i korzystanie jest bezpłatne, na Androidzie i iPhonie. Dla zweryfikowanych schronisk i fundacji Orma jest bezpłatna i taka zostanie."
     }
   ],
   "sv": [
@@ -504,11 +728,27 @@ export const APP_FAQ = {
     },
     {
       "q": "Hur fungerar adoptionerna?",
-      "a": "I adoptionsdelen hittar du djur från djurhem som söker en familj. Du kan bläddra bland profilerna och kontakta djurhemmet för att få veta mer eller anmäla ditt intresse för att adoptera."
+      "a": "I adoptionsdelen hittar du djur från djurhem, föreningar och privatpersoner som söker hem. Öppna annonsen, titta på fotona och skriv i appens chatt; till verksamheter kan du också skicka en ansökan. Efter adoptionen flyttar djuret in i din hälsobok med mikrochip och vaccinationer, och du får ”Hur mår den?” efter 7 dagar, 1, 3 och 6 månader."
     },
     {
       "q": "Var lagras mina uppgifter?",
       "a": "Dina uppgifter lagras på servrar inom EU (i Stockholm) och hanteras enligt de europeiska integritetsreglerna. De säljs aldrig vidare till någon annan."
+    },
+    {
+      "q": "Kan jag adoptera bort min hund eller katt?",
+      "a": "Ja. Som privatperson kan du gratis ha upp till 3 öppna annonser: varje annons gäller i 90 dagar och kan förnyas. Du måste vara minst 18 år och får bara lämna över ditt eget djur. Inget pris, ingen handpenning och inget telefonnummer i texten. Ett upphittat djur ska först anmälas."
+    },
+    {
+      "q": "Jag har sett ett misstänkt bete: vad gör jag?",
+      "a": "Rör det inte: fotografera på avstånd, håll hunden i kort koppel och gå en annan väg. Rapportera det i Orma så att andra ser det på kartan och kontakta lokala myndigheter: det gör Orma inte åt dig. Har ditt djur ätit eller slickat på det, åk genast till veterinären utan att vänta på symtom."
+    },
+    {
+      "q": "Vad är ”Din promenad”?",
+      "a": "Ett kort för dig som går ut med hund: vädret, rapporterade faror och försvunna djur att hålla utkik efter nära det område du väljer. Om du vill, en notis om dagen strax före promenaden. Området avrundas till cirka 1 km: aldrig din adress."
+    },
+    {
+      "q": "Är Orma gratis?",
+      "a": "Ja: det är gratis att ladda ner och använda, på Android och iPhone. För verifierade djurhem och föreningar är Orma gratis, och så förblir det."
     }
   ]
 };

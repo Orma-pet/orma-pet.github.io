@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import FeatureGrid from '../../components/FeatureGrid.astro';
 import StoreButtons from '../../components/StoreButtons.astro';
-import { HOME, FEATURES, ROUTES, LANGS_DINAMICHE, testo } from '../../data/site.js';
+import { HOME, FEATURES, ROUTES, LANGS_DINAMICHE, testo, urlPagina } from '../../data/site.js';
 
 export function getStaticPaths() {
   return LANGS_DINAMICHE.map((l) => ({ params: { lang: l.code } }));
@@ -43,6 +43,9 @@ const h = testo(HOME, lang);
           </li>
         ))}
       </ul>
+      <p class="adozioni__azioni">
+        <a class="btn btn--primary" href={urlPagina('adoptions', lang)}>{h.adoptCta}</a>
+      </p>
     </div>
   </section>
 

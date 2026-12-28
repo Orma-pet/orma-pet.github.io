@@ -28,7 +28,13 @@ const embed = `<a href="https://orma.pet${urlPagina('home', lang)}?utm_source=pa
         <p class="section__lead">{testo(t.lead, lang)}</p>
       </div>
 
-      <div class="prose" set:html={testo(t.htmlWhy, lang)} />
+      <div class="prose" set:html={testo(t.htmlAdozioni, lang)} />
+
+      <div
+        class="prose"
+        style="margin-top:2.6rem;border-top:1px solid #e6e9ee;padding-top:1.6rem;"
+        set:html={testo(t.htmlWhy, lang)}
+      />
 
       <figure class="embed">
         <div class="embed__preview">

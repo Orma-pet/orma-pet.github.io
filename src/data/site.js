@@ -34,6 +34,10 @@ export const ROUTES = {
     "it": "/funzionalita/",
     "en": "/en/features/"
   },
+  "adoptions": {
+    "it": "/adozioni/",
+    "en": "/en/adoptions/"
+  },
   "privacy": {
     "it": "/privacy/",
     "en": "/en/privacy/"
@@ -168,6 +172,10 @@ export const NAV = {
       "label": "Mapa"
     },
     {
+      "key": "adoptions",
+      "label": "Adopciones"
+    },
+    {
       "key": "guides",
       "label": "Guías"
     }
@@ -184,6 +192,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Carte"
+    },
+    {
+      "key": "adoptions",
+      "label": "Adoptions"
     },
     {
       "key": "guides",
@@ -204,6 +216,10 @@ export const NAV = {
       "label": "Karte"
     },
     {
+      "key": "adoptions",
+      "label": "Adoption"
+    },
+    {
       "key": "guides",
       "label": "Ratgeber"
     }
@@ -220,6 +236,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Mapa"
+    },
+    {
+      "key": "adoptions",
+      "label": "Adoções"
     },
     {
       "key": "guides",
@@ -240,6 +260,10 @@ export const NAV = {
       "label": "Hartă"
     },
     {
+      "key": "adoptions",
+      "label": "Adopții"
+    },
+    {
       "key": "guides",
       "label": "Ghiduri"
     }
@@ -256,6 +280,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Mappa"
+    },
+    {
+      "key": "adoptions",
+      "label": "Adozioni"
     },
     {
       "key": "guides",
@@ -276,6 +304,10 @@ export const NAV = {
       "label": "Map"
     },
     {
+      "key": "adoptions",
+      "label": "Adoptions"
+    },
+    {
       "key": "guides",
       "label": "Guides"
     }
@@ -292,6 +324,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Mapa"
+    },
+    {
+      "key": "adoptions",
+      "label": "Adopce"
     },
     {
       "key": "guides",
@@ -312,6 +348,10 @@ export const NAV = {
       "label": "Kort"
     },
     {
+      "key": "adoptions",
+      "label": "Adoption"
+    },
+    {
       "key": "guides",
       "label": "Guider"
     }
@@ -328,6 +368,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Χάρτης"
+    },
+    {
+      "key": "adoptions",
+      "label": "Υιοθεσίες"
     },
     {
       "key": "guides",
@@ -348,6 +392,10 @@ export const NAV = {
       "label": "Karta"
     },
     {
+      "key": "adoptions",
+      "label": "Udomljavanje"
+    },
+    {
       "key": "guides",
       "label": "Vodiči"
     }
@@ -364,6 +412,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Térkép"
+    },
+    {
+      "key": "adoptions",
+      "label": "Örökbefogadás"
     },
     {
       "key": "guides",
@@ -384,6 +436,10 @@ export const NAV = {
       "label": "Kaart"
     },
     {
+      "key": "adoptions",
+      "label": "Adopties"
+    },
+    {
       "key": "guides",
       "label": "Gidsen"
     }
@@ -402,6 +458,10 @@ export const NAV = {
       "label": "Mapa"
     },
     {
+      "key": "adoptions",
+      "label": "Adopcje"
+    },
+    {
       "key": "guides",
       "label": "Poradniki"
     }
@@ -418,6 +478,10 @@ export const NAV = {
     {
       "key": "map",
       "label": "Karta"
+    },
+    {
+      "key": "adoptions",
+      "label": "Adoption"
     },
     {
       "key": "guides",
@@ -923,8 +987,8 @@ export const HOME = {
         "x": "Genera con un toque un cartel en PDF listo para imprimir, con el QR del aviso. Quien lo encuentre escanea el código y abre la ficha actualizada del animal."
       },
       {
-        "t": "Adopciones de refugios verificados",
-        "x": "Consulta los animales que buscan casa en las protectoras y refugios verificados por Orma. Comprobamos las entidades lo mejor que podemos para darte referencias más fiables cuando decides adoptar."
+        "t": "Adopciones: protectoras y particulares",
+        "x": "Protectoras, asociaciones y particulares publican los animales que buscan casa, cada uno con su página y todas las fotos. Sin ventas ni señales: se habla en el chat de la app."
       },
       {
         "t": "Chapa QR y collar digital",
@@ -941,17 +1005,25 @@ export const HOME = {
       {
         "t": "Modo buscador",
         "x": "Activa el modo buscador para echar una mano en las búsquedas de la zona y sube en la clasificación de los voluntarios más activos de la comunidad."
+      },
+      {
+        "t": "Peligros, y qué hacer",
+        "x": "Cebos sospechosos, lazos, cristales, procesionaria, espigas, jabalíes, agua sospechosa: quien pasa los marca en el mapa, y en cada uno pone qué hacer."
+      },
+      {
+        "t": "Tu paseo",
+        "x": "Antes de salir con el perro: el tiempo, los peligros cercanos y los animales perdidos que buscar en tu zona. Si quieres, un solo aviso al día antes del paseo."
       }
     ],
     "featsCta": "Ver todas las funciones",
     "adoptEyebrow": "Adopciones",
     "adoptTitle": "No solo encontrar: también adoptar",
-    "adoptText": "Orma no sirve solo para encontrar a quien se ha perdido. En la sección de adopciones hay perros, gatos y otros animales que buscan una familia en protectoras y refugios verificados por nosotros. Miras las fichas, conoces su historia y contactas con la entidad: una forma más de cambiar una vida.",
+    "adoptText": "En la sección de adopciones hay perros, gatos y otros animales que buscan casa, publicados por protectoras, asociaciones y particulares. Cada anuncio tiene su página, con todas las fotos y un enlace para compartir. Tras la adopción, el animal pasa a tu cartilla, con microchip y vacunas.",
     "adoptCta": "Descubre las adopciones",
     "adoptPoints": [
-      "Protectoras y refugios verificados",
-      "Fichas con foto e historia",
-      "Contacto directo con la entidad"
+      "Protectoras, asociaciones y particulares",
+      "Sin ventas ni señales",
+      "«¿Cómo está?» después de adoptar"
     ],
     "reunitedEyebrow": "Finales felices",
     "reunitedTitle": "Cada vuelta a casa es una historia",
@@ -1070,8 +1142,8 @@ export const HOME = {
         "x": "Générez d'une touche une affiche PDF prête à imprimer, avec le QR code du signalement. Celui qui la trouve scanne le code et ouvre la fiche à jour de l'animal."
       },
       {
-        "t": "Adoptions depuis des refuges vérifiés",
-        "x": "Parcourez les animaux qui cherchent un foyer dans les refuges vérifiés par Orma. Nous contrôlons les structures du mieux que nous pouvons pour vous donner des repères plus fiables au moment d'adopter."
+        "t": "Adoptions : refuges et particuliers",
+        "x": "Refuges, associations et particuliers publient les animaux qui cherchent un foyer, chacun avec sa page et toutes ses photos. Ni vente ni acompte : on s’écrit dans le chat de l’application."
       },
       {
         "t": "Médaille QR et collier numérique",
@@ -1088,17 +1160,25 @@ export const HOME = {
       {
         "t": "Mode chercheur",
         "x": "Activez le mode chercheur pour donner un coup de main aux recherches du secteur et montez dans le classement des bénévoles les plus actifs de la communauté."
+      },
+      {
+        "t": "Les dangers, et quoi faire",
+        "x": "Appâts suspects, collets, verre, chenilles processionnaires, épillets, sangliers, eau suspecte : les passants les signalent sur la carte, avec pour chacun la conduite à tenir."
+      },
+      {
+        "t": "Votre balade",
+        "x": "Avant de sortir avec le chien : la météo, les dangers proches et les animaux perdus à guetter dans votre zone. Si vous voulez, une seule notification par jour avant la balade."
       }
     ],
     "featsCta": "Voir toutes les fonctionnalités",
     "adoptEyebrow": "Adoptions",
     "adoptTitle": "Pas seulement retrouver : adopter aussi",
-    "adoptText": "Orma ne sert pas qu'à retrouver ceux qui se sont perdus. Dans la section adoptions, vous trouvez des chiens, des chats et d'autres animaux à la recherche d'une famille, dans les refuges que nous avons vérifiés. Vous parcourez les fiches, vous découvrez leur histoire et vous contactez la structure : une façon de plus de changer une vie.",
+    "adoptText": "Dans la section adoptions, vous trouvez des chiens, des chats et d’autres animaux qui cherchent un foyer, publiés par des refuges, des associations et des particuliers. Chaque annonce a sa page, avec toutes les photos et un lien à partager. Après l’adoption, l’animal entre dans votre carnet de santé, avec puce et vaccins.",
     "adoptCta": "Découvrir les adoptions",
     "adoptPoints": [
-      "Refuges vérifiés",
-      "Fiches avec photos et histoire",
-      "Contact direct avec la structure"
+      "Refuges, associations et particuliers",
+      "Ni vente ni acompte",
+      "« Comment va-t-il ? » après l’adoption"
     ],
     "reunitedEyebrow": "Fins heureuses",
     "reunitedTitle": "Chaque retour à la maison est une histoire",
@@ -1217,8 +1297,8 @@ export const HOME = {
         "x": "Erstelle mit einem Fingertipp einen druckfertigen PDF-Aushang mit dem QR-Code der Meldung. Wer ihn findet, scannt den Code und öffnet die aktuelle Seite des Tieres."
       },
       {
-        "t": "Vermittlung aus geprüften Tierheimen",
-        "x": "Stöbere durch die Tiere, die ein Zuhause suchen, in den von Orma geprüften Tierheimen. Wir prüfen die Einrichtungen so gut wir können, um dir verlässlichere Anhaltspunkte zu geben, wenn du dich für eine Adoption entscheidest."
+        "t": "Adoption vom Tierheim und von Privat",
+        "x": "Tierheime, Vereine und Privatpersonen stellen Tiere ein, die ein Zuhause suchen, jedes mit eigener Seite und allen Fotos. Kein Verkauf, keine Anzahlung: Ihr schreibt euch im Chat der App."
       },
       {
         "t": "QR-Marke und digitales Halsband",
@@ -1235,17 +1315,25 @@ export const HOME = {
       {
         "t": "Suchmodus",
         "x": "Aktiviere den Suchmodus, um bei Suchaktionen in der Gegend mitzuhelfen, und steige in der Rangliste der aktivsten Freiwilligen der Gemeinschaft auf."
+      },
+      {
+        "t": "Gefahren, und was zu tun ist",
+        "x": "Verdächtige Köder, Schlingen, Scherben, Prozessionsraupen, Grannen, Wildschweine, verdächtiges Wasser: Wer vorbeikommt, markiert sie auf der Karte, und bei jeder steht, was zu tun ist."
+      },
+      {
+        "t": "Deine Runde",
+        "x": "Bevor du mit dem Hund losgehst: Wetter, Gefahren in der Nähe und vermisste Tiere in deinem Gebiet. Auf Wunsch eine einzige Benachrichtigung am Tag vor der Runde."
       }
     ],
     "featsCta": "Alle Funktionen ansehen",
     "adoptEyebrow": "Vermittlung",
     "adoptTitle": "Nicht nur wiederfinden: auch adoptieren",
-    "adoptText": "Orma dient nicht nur dazu, Verlorene wiederzufinden. Im Bereich Vermittlung findest du Hunde, Katzen und andere Tiere, die eine Familie suchen, in den von uns geprüften Tierheimen. Du schaust dir die Profile an, erfährst ihre Geschichte und nimmst Kontakt zur Einrichtung auf: eine weitere Möglichkeit, ein Leben zu verändern.",
+    "adoptText": "Im Bereich Adoptionen findest du Hunde, Katzen und andere Tiere, die ein Zuhause suchen, eingestellt von Tierheimen, Vereinen und Privatpersonen. Jede Anzeige hat eine eigene Seite mit allen Fotos und einem Link zum Teilen. Nach der Adoption kommt das Tier mit Mikrochip und Impfungen in deinen Gesundheitspass.",
     "adoptCta": "Vermittlung entdecken",
     "adoptPoints": [
-      "Geprüfte Tierheime",
-      "Profile mit Fotos und Geschichte",
-      "Direkter Kontakt zur Einrichtung"
+      "Tierheime, Vereine und Private",
+      "Kein Verkauf, keine Anzahlung",
+      "Nach der Adoption: „Wie geht es ihm?“"
     ],
     "reunitedEyebrow": "Glückliche Enden",
     "reunitedTitle": "Jede Heimkehr ist eine Geschichte",
@@ -1364,8 +1452,8 @@ export const HOME = {
         "x": "Gera num toque um cartaz em PDF pronto a imprimir, com o código QR do alerta. Quem o encontra digitaliza o código e abre a ficha atualizada do animal."
       },
       {
-        "t": "Adoções de abrigos verificados",
-        "x": "Percorre os animais à procura de casa nos canis e abrigos verificados pela Orma. Verificamos as instituições o melhor que podemos para te dar referências mais fiáveis quando decides adotar."
+        "t": "Adoções de canis e particulares",
+        "x": "Canis, associações e particulares publicam os animais à procura de casa, cada um com a sua página e todas as fotografias. Sem vendas nem sinais: fala-se no chat da aplicação."
       },
       {
         "t": "Medalha QR e coleira digital",
@@ -1382,17 +1470,25 @@ export const HOME = {
       {
         "t": "Modo procurador",
         "x": "Ativa o modo procurador para dar uma ajuda nas buscas da zona e sobe na classificação dos voluntários mais ativos da comunidade."
+      },
+      {
+        "t": "Perigos, e o que fazer",
+        "x": "Iscos suspeitos, laços, vidros, processionária, praganas, javalis, água suspeita: quem passa assinala-os no mapa, e cada um diz o que fazer."
+      },
+      {
+        "t": "O teu passeio",
+        "x": "Antes de saíres com o cão: o tempo, os perigos por perto e os animais perdidos a procurar na tua zona. Se quiseres, um único aviso por dia antes do passeio."
       }
     ],
     "featsCta": "Ver todas as funcionalidades",
     "adoptEyebrow": "Adoções",
     "adoptTitle": "Não é só reencontrar: também adotar",
-    "adoptText": "A Orma não serve apenas para reencontrar quem se perdeu. Na secção de adoções encontras cães, gatos e outros animais à procura de uma família, nos canis e abrigos verificados por nós. Percorres as fichas, ficas a conhecer a sua história e contactas a instituição: mais uma forma de mudar uma vida.",
+    "adoptText": "Na secção de adoções encontras cães, gatos e outros animais à procura de casa, publicados por canis, associações e particulares. Cada anúncio tem a sua página, com todas as fotografias e um link para partilhar. Depois da adoção, o animal passa para o teu boletim, com microchip e vacinas.",
     "adoptCta": "Descobrir as adoções",
     "adoptPoints": [
-      "Canis e abrigos verificados",
-      "Fichas com fotografias e história",
-      "Contacto direto com a instituição"
+      "Canis, associações e particulares",
+      "Sem vendas nem sinais",
+      "«Como está?» depois de adotar"
     ],
     "reunitedEyebrow": "Finais felizes",
     "reunitedTitle": "Cada regresso a casa é uma história",
@@ -1511,8 +1607,8 @@ export const HOME = {
         "x": "Generezi dintr-o atingere un afiș PDF gata de tipărit, cu codul QR al anunțului. Cine îl găsește scanează codul și deschide fișa actualizată a animalului."
       },
       {
-        "t": "Adopții din adăposturi verificate",
-        "x": "Răsfoiești animalele care caută o casă în adăposturile verificate de Orma. Verificăm structurile cât putem de bine, ca să îți oferim repere mai de încredere când alegi să adopți."
+        "t": "Adopții din adăposturi și de la oameni",
+        "x": "Adăposturi, asociații și persoane fizice publică animalele care caută o casă, fiecare cu pagina lui și toate fotografiile. Fără vânzări sau avansuri: vă scrieți în chatul aplicației."
       },
       {
         "t": "Medalion QR și zgardă digitală",
@@ -1529,17 +1625,25 @@ export const HOME = {
       {
         "t": "Mod căutător",
         "x": "Activezi modul căutător ca să dai o mână de ajutor la căutările din zonă și urci în clasamentul celor mai activi voluntari din comunitate."
+      },
+      {
+        "t": "Pericole și ce să faci",
+        "x": "Momeli suspecte, lațuri, cioburi, omizi procesionare, spice de iarbă, mistreți, apă suspectă: trecătorii le marchează pe hartă, iar la fiecare scrie ce ai de făcut."
+      },
+      {
+        "t": "Plimbarea ta",
+        "x": "Înainte să ieși cu câinele: vremea, pericolele din apropiere și animalele pierdute de căutat în zona ta. Dacă vrei, o singură notificare pe zi înainte de plimbare."
       }
     ],
     "featsCta": "Vezi toate funcțiile",
     "adoptEyebrow": "Adopții",
     "adoptTitle": "Nu doar regăsire: și adopție",
-    "adoptText": "Orma nu servește doar la regăsirea celor care s-au pierdut. În secțiunea de adopții găsești câini, pisici și alte animale care caută o familie, în adăposturile verificate de noi. Răsfoiești fișele, le afli povestea și contactezi structura: încă un mod de a schimba o viață.",
+    "adoptText": "În secțiunea de adopții găsești câini, pisici și alte animale care caută o casă, publicate de adăposturi, asociații și persoane fizice. Fiecare anunț are pagina lui, cu toate fotografiile și un link de distribuit. După adopție, animalul trece în carnetul tău, cu microcip și vaccinuri.",
     "adoptCta": "Descoperă adopțiile",
     "adoptPoints": [
-      "Adăposturi verificate",
-      "Fișe cu fotografii și poveste",
-      "Contact direct cu structura"
+      "Adăposturi, asociații și persoane fizice",
+      "Fără vânzări sau avansuri",
+      "„Ce mai face?” după adopție"
     ],
     "reunitedEyebrow": "Final fericit",
     "reunitedTitle": "Fiecare întoarcere acasă este o poveste",
@@ -1658,8 +1762,8 @@ export const HOME = {
         "x": "Genera in un tocco un volantino in PDF pronto da stampare, con il QR della segnalazione. Chi lo trova scansiona il codice e apre la scheda aggiornata dell'animale."
       },
       {
-        "t": "Adozioni da rifugi verificati",
-        "x": "Sfoglia gli animali in cerca di casa nei canili e rifugi verificati da Orma. Controlliamo le strutture al meglio per darti riferimenti più affidabili quando scegli di adottare."
+        "t": "Adozioni di canili e privati",
+        "x": "Canili, rifugi, associazioni e privati pubblicano gli animali che cercano casa, ognuno con la sua pagina e tutte le foto. Niente vendite né caparre: ci si scrive nella chat dell’app."
       },
       {
         "t": "Tag QR e collare digitale",
@@ -1676,17 +1780,25 @@ export const HOME = {
       {
         "t": "Modalità cercatore",
         "x": "Attiva la modalità cercatore per dare una mano nelle ricerche in zona e scala la classifica dei volontari più attivi della community."
+      },
+      {
+        "t": "Pericoli, con cosa fare",
+        "x": "Bocconi sospetti, lacci, vetri, processionaria, forasacchi, cinghiali, acqua sospetta: chi passa li segnala sulla mappa, e per ognuno c’è scritto cosa fare."
+      },
+      {
+        "t": "Il tuo giro",
+        "x": "Prima di uscire con il cane: il tempo, i pericoli vicini e gli animali da cercare nella tua zona. Se vuoi, un solo avviso al giorno prima della passeggiata."
       }
     ],
     "featsCta": "Vedi tutte le funzionalità",
     "adoptEyebrow": "Adozioni",
     "adoptTitle": "Non solo ritrovare: anche adottare",
-    "adoptText": "Orma non serve solo a ritrovare chi si è perso. Nella sezione adozioni trovi cani, gatti e altri animali in cerca di una famiglia nei canili e rifugi verificati da noi. Sfogli le schede, conosci la loro storia e contatti la struttura: un modo in più per cambiare una vita.",
+    "adoptText": "Nella sezione adozioni trovi cani, gatti e altri animali in cerca di casa, pubblicati da canili, rifugi, associazioni e privati. Ogni annuncio ha la sua pagina, con tutte le foto e un link da condividere. Dopo l’adozione l’animale passa nel tuo libretto, con microchip e vaccini.",
     "adoptCta": "Scopri le adozioni",
     "adoptPoints": [
-      "Canili e rifugi verificati",
-      "Schede con foto e storia",
-      "Contatto diretto con la struttura"
+      "Canili, associazioni e privati",
+      "Niente vendite né caparre",
+      "Dopo l’adozione, il «Come sta?»"
     ],
     "reunitedEyebrow": "Lieti fini",
     "reunitedTitle": "Ogni ritorno a casa è una storia",
@@ -1805,8 +1917,8 @@ export const HOME = {
         "x": "Generate a print-ready PDF flyer in one tap, with the report's QR code. Whoever finds it scans the code and opens the animal's up-to-date card."
       },
       {
-        "t": "Adoptions from verified shelters",
-        "x": "Browse animals looking for a home in shelters verified by Orma. We vet the facilities as best we can, so you have more trustworthy options when you decide to adopt."
+        "t": "Adoptions from shelters and owners",
+        "x": "Shelters, rescues and private owners list the animals looking for a home, each with its own page and all the photos. No sales and no deposits: you talk in the app’s chat."
       },
       {
         "t": "QR tag & digital collar",
@@ -1823,17 +1935,25 @@ export const HOME = {
       {
         "t": "Finder mode",
         "x": "Turn on finder mode to help with searches in your area and climb the leaderboard of the community's most active volunteers."
+      },
+      {
+        "t": "Dangers, and what to do",
+        "x": "Suspicious bait, snares, broken glass, processionary caterpillars, grass seeds, wild boar, suspect water: walkers mark them on the map, and each one comes with what to do."
+      },
+      {
+        "t": "Your walk",
+        "x": "Before you head out with the dog: the weather, nearby dangers and lost animals to look out for in your area. If you like, a single notification a day before your walk."
       }
     ],
     "featsCta": "See all features",
     "adoptEyebrow": "Adoptions",
     "adoptTitle": "Not only reuniting: adopting too",
-    "adoptText": "Orma is not only about finding who got lost. In the adoptions section you'll find dogs, cats and other animals looking for a family in shelters verified by us. Browse their cards, get to know their story and contact the shelter: one more way to change a life.",
+    "adoptText": "In the adoptions section you’ll find dogs, cats and other animals looking for a home, listed by shelters, rescues and private owners. Every listing has its own page with all the photos and a link to share. After you adopt, the animal moves into your health record, with microchip and vaccines.",
     "adoptCta": "Discover adoptions",
     "adoptPoints": [
-      "Verified shelters",
-      "Cards with photos and story",
-      "Direct contact with the shelter"
+      "Shelters, rescues and private owners",
+      "No sales, no deposits",
+      "“How is it doing?” after you adopt"
     ],
     "reunitedEyebrow": "Happy endings",
     "reunitedTitle": "Every reunion is a story",
@@ -1952,8 +2072,8 @@ export const HOME = {
         "x": "Jedním klepnutím vytvoříš leták v PDF připravený k tisku, s QR kódem hlášení. Kdo ho najde, načte kód a otevře si aktuální kartu zvířete."
       },
       {
-        "t": "Adopce z ověřených útulků",
-        "x": "Prohlédni si zvířata, která hledají domov, v útulcích a spolcích ověřených aplikací Orma. Zařízení prověřujeme, jak nejlépe umíme, abys měl spolehlivější kontakty, když se rozhodneš adoptovat."
+        "t": "Adopce z útulků i od lidí",
+        "x": "Útulky, spolky i soukromé osoby zveřejňují zvířata, která hledají domov, každé se svou stránkou a všemi fotkami. Žádný prodej ani zálohy: píšete si v chatu aplikace."
       },
       {
         "t": "QR známka a digitální obojek",
@@ -1970,17 +2090,25 @@ export const HOME = {
       {
         "t": "Režim hledače",
         "x": "Zapni si režim hledače, pomoz s pátráním ve svém okolí a vyšplhej se v žebříčku nejaktivnějších dobrovolníků komunity."
+      },
+      {
+        "t": "Nebezpečí a co dělat",
+        "x": "Podezřelé návnady, smyčky, sklo, housenky bourovčíka, obilné osiny, divočáci, podezřelá voda: kdo jde kolem, označí je na mapě, a u každého je napsané, co dělat."
+      },
+      {
+        "t": "Tvoje procházka",
+        "x": "Než vyrazíš se psem: počasí, nebezpečí v okolí a ztracená zvířata, po kterých se dívat. Pokud chceš, jedno upozornění denně před procházkou."
       }
     ],
     "featsCta": "Zobrazit všechny funkce",
     "adoptEyebrow": "Adopce",
     "adoptTitle": "Nejen najít: taky adoptovat",
-    "adoptText": "Orma neslouží jen k hledání těch, kdo se ztratili. V sekci adopcí najdeš psy, kočky a další zvířata, která hledají rodinu, v útulcích a spolcích ověřených námi. Prolistuješ si jejich karty, poznáš jejich příběh a spojíš se se zařízením: další způsob, jak změnit jeden život.",
+    "adoptText": "V části adopce najdeš psy, kočky i další zvířata, která hledají domov, od útulků, spolků i soukromých osob. Každý inzerát má svou stránku se všemi fotkami a odkazem ke sdílení. Po adopci přejde zvíře do tvé karty s čipem a očkováním.",
     "adoptCta": "Prohlédni si adopce",
     "adoptPoints": [
-      "Ověřené útulky a spolky",
-      "Karty s fotkou a příběhem",
-      "Přímý kontakt se zařízením"
+      "Útulky, spolky i soukromé osoby",
+      "Žádný prodej ani zálohy",
+      "„Jak se má?“ po adopci"
     ],
     "reunitedEyebrow": "Šťastné konce",
     "reunitedTitle": "Každý návrat domů je příběh",
@@ -2099,8 +2227,8 @@ export const HOME = {
         "x": "Lav med ét tryk en trykklar PDF-plakat med efterlysningens QR-kode. Den, der finder den, scanner koden og åbner dyrets opdaterede side."
       },
       {
-        "t": "Adoption fra godkendte internater",
-        "x": "Bladr gennem de dyr, der søger et hjem, på internater og dyrehjem, som Orma har tjekket. Vi undersøger stederne, så godt vi kan, så du har mere pålidelige holdepunkter, når du vælger at adoptere."
+        "t": "Adoption fra internater og private",
+        "x": "Internater, foreninger og private lægger dyr, der søger et hjem, op, hver med sin egen side og alle billeder. Intet salg og intet depositum: I skriver sammen i appens chat."
       },
       {
         "t": "QR-tag og digitalt halsbånd",
@@ -2117,17 +2245,25 @@ export const HOME = {
       {
         "t": "Søgetilstand",
         "x": "Slå søgetilstand til for at give en hånd med eftersøgninger i dit område, og ryk op på listen over fællesskabets mest aktive frivillige."
+      },
+      {
+        "t": "Farer, og hvad du gør",
+        "x": "Mistænkelig lokkemad, snarer, glas, processionslarver, græsavner, vildsvin, mistænkeligt vand: forbipasserende sætter dem på kortet, og ved hver står, hvad du skal gøre."
+      },
+      {
+        "t": "Din tur",
+        "x": "Før du går ud med hunden: vejret, farer i nærheden og savnede dyr, du kan holde øje med. Hvis du vil, én besked om dagen før turen."
       }
     ],
     "featsCta": "Se alle funktioner",
     "adoptEyebrow": "Adoption",
     "adoptTitle": "Ikke kun at finde igen: også at adoptere",
-    "adoptText": "Orma handler ikke kun om at finde dem, der er blevet væk. I adoptionsdelen finder du hunde, katte og andre dyr, der søger en familie, på internater og dyrehjem, vi har tjekket. Du bladrer gennem profilerne, lærer deres historie at kende og kontakter stedet: endnu en måde at ændre et liv på.",
+    "adoptText": "I adoptionsdelen finder du hunde, katte og andre dyr, der søger et hjem, lagt op af internater, foreninger og private. Hvert opslag har sin egen side med alle billeder og et link, du kan dele. Efter adoptionen flytter dyret ind i din sundhedsbog med mikrochip og vaccinationer.",
     "adoptCta": "Se adoptionerne",
     "adoptPoints": [
-      "Godkendte internater og dyrehjem",
-      "Profiler med billeder og historie",
-      "Direkte kontakt til stedet"
+      "Internater, foreninger og private",
+      "Intet salg, intet depositum",
+      "»Hvordan har den det?« efter adoption"
     ],
     "reunitedEyebrow": "Lykkelige slutninger",
     "reunitedTitle": "Hver hjemkomst er en historie",
@@ -2246,8 +2382,8 @@ export const HOME = {
         "x": "Φτιάξε με ένα πάτημα μια αφίσα σε PDF, έτοιμη για εκτύπωση, με το QR της αγγελίας. Όποιος τη βρει σκανάρει τον κωδικό και ανοίγει την ενημερωμένη καρτέλα του ζώου."
       },
       {
-        "t": "Υιοθεσίες από ελεγμένα καταφύγια",
-        "x": "Δες τα ζώα που ψάχνουν σπίτι σε κυνοκομεία και καταφύγια που έχει ελέγξει το Orma. Ελέγχουμε τις δομές όσο καλύτερα μπορούμε, για να έχεις πιο αξιόπιστες επιλογές όταν αποφασίσεις να υιοθετήσεις."
+        "t": "Υιοθεσίες: καταφύγια και ιδιώτες",
+        "x": "Καταφύγια, φιλοζωικές και ιδιώτες ανεβάζουν τα ζώα που ψάχνουν σπίτι, το καθένα με δική του σελίδα και όλες τις φωτογραφίες. Χωρίς πώληση ή προκαταβολή: μιλάτε στη συνομιλία της εφαρμογής."
       },
       {
         "t": "Ετικέτα QR και ψηφιακό κολάρο",
@@ -2264,17 +2400,25 @@ export const HOME = {
       {
         "t": "Λειτουργία εθελοντή αναζήτησης",
         "x": "Ενεργοποίησε τη λειτουργία εθελοντή για να δώσεις ένα χέρι στις αναζητήσεις της περιοχής σου και ανέβα στην κατάταξη των πιο ενεργών εθελοντών της κοινότητας."
+      },
+      {
+        "t": "Κίνδυνοι και τι να κάνεις",
+        "x": "Ύποπτα δολώματα, θηλιές, γυαλιά, κάμπιες πιτυοκάμπης, αγκάθια από χόρτα, αγριογούρουνα, ύποπτο νερό: οι περαστικοί τα σημειώνουν στον χάρτη, και στο καθένα γράφει τι να κάνεις."
+      },
+      {
+        "t": "Η βόλτα σου",
+        "x": "Πριν βγεις με τον σκύλο: ο καιρός, οι κίνδυνοι κοντά σου και τα χαμένα ζώα για να προσέχεις στην περιοχή σου. Αν θέλεις, μία ειδοποίηση τη μέρα πριν τη βόλτα."
       }
     ],
     "featsCta": "Δες όλες τις λειτουργίες",
     "adoptEyebrow": "Υιοθεσίες",
     "adoptTitle": "Όχι μόνο να βρίσκεις: και να υιοθετείς",
-    "adoptText": "Το Orma δεν είναι μόνο για να ξαναβρίσκεις όποιον χάθηκε. Στην ενότητα υιοθεσιών θα βρεις σκύλους, γάτες και άλλα ζώα που ψάχνουν οικογένεια, σε κυνοκομεία και καταφύγια που έχουμε ελέγξει. Ξεφυλλίζεις τις καρτέλες τους, μαθαίνεις την ιστορία τους και επικοινωνείς με τη δομή: ένας ακόμη τρόπος να αλλάξεις μια ζωή.",
+    "adoptText": "Στην ενότητα υιοθεσιών θα βρεις σκύλους, γάτες και άλλα ζώα που ψάχνουν σπίτι, από καταφύγια, φιλοζωικές και ιδιώτες. Κάθε αγγελία έχει δική της σελίδα με όλες τις φωτογραφίες και σύνδεσμο για κοινοποίηση. Μετά την υιοθεσία, το ζώο περνάει στο βιβλιάριό σου, με μικροτσίπ και εμβόλια.",
     "adoptCta": "Δες τις υιοθεσίες",
     "adoptPoints": [
-      "Ελεγμένα κυνοκομεία και καταφύγια",
-      "Καρτέλες με φωτογραφίες και ιστορία",
-      "Απευθείας επικοινωνία με τη δομή"
+      "Καταφύγια, φιλοζωικές και ιδιώτες",
+      "Χωρίς πώληση ή προκαταβολή",
+      "«Πώς είναι;» μετά την υιοθεσία"
     ],
     "reunitedEyebrow": "Ευτυχισμένα τέλη",
     "reunitedTitle": "Κάθε επιστροφή στο σπίτι είναι μια ιστορία",
@@ -2393,8 +2537,8 @@ export const HOME = {
         "x": "Jednim dodirom napraviš letak u PDF-u spreman za ispis, s QR kodom prijave. Tko ga pronađe, skenira kod i otvori ažuriranu karticu životinje."
       },
       {
-        "t": "Udomljavanje iz provjerenih skloništa",
-        "x": "Pregledaj životinje koje traže dom u skloništima i azilima koje je Orma provjerila. Ustanove provjeravamo najbolje što možemo kako bi imao pouzdanije podatke kad se odlučiš udomiti."
+        "t": "Udomljavanje iz skloništa i od ljudi",
+        "x": "Skloništa, udruge i privatne osobe objavljuju životinje koje traže dom, svaku sa svojom stranicom i svim fotografijama. Bez prodaje i kapara: pišete si u chatu aplikacije."
       },
       {
         "t": "QR privjesak i digitalna ogrlica",
@@ -2411,17 +2555,25 @@ export const HOME = {
       {
         "t": "Način tragača",
         "x": "Uključi način tragača da pomogneš u potragama u svom kraju i popni se na ljestvici najaktivnijih volontera zajednice."
+      },
+      {
+        "t": "Opasnosti i što napraviti",
+        "x": "Sumnjivi mamci, omče, staklo, četnjaci, osje trava, divlje svinje, sumnjiva voda: prolaznici ih označavaju na karti, a uz svaku piše što napraviti."
+      },
+      {
+        "t": "Tvoja šetnja",
+        "x": "Prije nego izađeš sa psom: vrijeme, opasnosti u blizini i izgubljene životinje koje treba potražiti u tvom području. Ako želiš, jedna obavijest na dan prije šetnje."
       }
     ],
     "featsCta": "Pogledaj sve mogućnosti",
     "adoptEyebrow": "Udomljavanje",
     "adoptTitle": "Ne samo pronaći: i udomiti",
-    "adoptText": "Orma ne služi samo za pronalaženje onih koji su se izgubili. U dijelu za udomljavanje naći ćeš pse, mačke i druge životinje koje traže obitelj u skloništima i azilima koje smo provjerili. Pregledaš kartice, upoznaš njihovu priču i javiš se ustanovi: još jedan način da promijeniš jedan život.",
+    "adoptText": "U dijelu za udomljavanje naći ćeš pse, mačke i druge životinje koje traže dom, od skloništa, udruga i privatnih osoba. Svaki oglas ima svoju stranicu sa svim fotografijama i poveznicom za dijeljenje. Nakon udomljavanja životinja prelazi u tvoj karton s mikročipom i cjepivima.",
     "adoptCta": "Otkrij udomljavanje",
     "adoptPoints": [
-      "Provjerena skloništa i azili",
-      "Kartice s fotografijama i pričom",
-      "Izravan kontakt sa skloništem"
+      "Skloništa, udruge i privatne osobe",
+      "Bez prodaje i kapara",
+      "„Kako je?” nakon udomljavanja"
     ],
     "reunitedEyebrow": "Sretni završeci",
     "reunitedTitle": "Svaki povratak kući je priča",
@@ -2540,8 +2692,8 @@ export const HOME = {
         "x": "Egy koppintással készíts nyomtatásra kész PDF-plakátot a bejelentés QR-kódjával. Aki megtalálja, beolvassa a kódot, és megnyílik az állat naprakész adatlapja."
       },
       {
-        "t": "Örökbefogadás ellenőrzött menhelyekről",
-        "x": "Böngészd az otthont kereső állatokat az Orma által ellenőrzött menhelyeken. A helyeket a lehető legalaposabban átnézzük, hogy megbízhatóbb támpontod legyen, amikor az örökbefogadás mellett döntesz."
+        "t": "Örökbefogadás menhelyről és gazditól",
+        "x": "Menhelyek, egyesületek és magánszemélyek hirdetik az otthont kereső állatokat, mindegyik saját oldallal és az összes fotóval. Eladás és előleg nélkül: az app chatjében írtok egymásnak."
       },
       {
         "t": "QR-medál és digitális nyakörv",
@@ -2558,17 +2710,25 @@ export const HOME = {
       {
         "t": "Keresői mód",
         "x": "Kapcsold be a keresői módot, hogy segíts a környékbeli keresésekben, és lépj feljebb a közösség legaktívabb önkénteseinek rangsorában."
+      },
+      {
+        "t": "Veszélyek és teendők",
+        "x": "Gyanús csalik, hurkok, üvegszilánk, búcsújáró hernyók, toklászok, vaddisznók, gyanús víz: a járókelők felteszik a térképre, és mindegyiknél ott a teendő."
+      },
+      {
+        "t": "A sétád",
+        "x": "Mielőtt elindulsz a kutyával: időjárás, közeli veszélyek és a környéken keresendő elveszett állatok. Ha szeretnéd, naponta egy értesítés a séta előtt."
       }
     ],
     "featsCta": "Nézd meg az összes funkciót",
     "adoptEyebrow": "Örökbefogadás",
     "adoptTitle": "Nemcsak megtalálni: örökbe fogadni is",
-    "adoptText": "Az Orma nem csak arra jó, hogy megtaláld azt, aki elveszett. Az örökbefogadási részben családot kereső kutyákat, macskákat és más állatokat találsz az általunk ellenőrzött menhelyeken. Átnézed az adatlapjukat, megismered a történetüket, és felveszed a kapcsolatot a menhellyel: még egy mód arra, hogy megváltoztass egy életet.",
+    "adoptText": "Az örökbefogadási részben otthont kereső kutyákat, macskákat és más állatokat találsz menhelyektől, egyesületektől és magánszemélyektől. Minden hirdetésnek saját oldala van az összes fotóval és megosztható linkkel. Örökbefogadás után az állat chippel és oltásokkal átkerül az egészségkönyvedbe.",
     "adoptCta": "Fedezd fel az örökbefogadást",
     "adoptPoints": [
-      "Ellenőrzött menhelyek",
-      "Adatlapok fotóval és történettel",
-      "Közvetlen kapcsolat a menhellyel"
+      "Menhelyek, egyesületek, magánszemélyek",
+      "Eladás és előleg nélkül",
+      "„Hogy van?” az örökbefogadás után"
     ],
     "reunitedEyebrow": "Boldog végek",
     "reunitedTitle": "Minden hazatérés egy történet",
@@ -2687,8 +2847,8 @@ export const HOME = {
         "x": "Maak met één tik een printklare poster in PDF, met de QR-code van de melding. Wie hem vindt, scant de code en opent de bijgewerkte pagina van het dier."
       },
       {
-        "t": "Adoptie uit gecontroleerde asielen",
-        "x": "Blader door de dieren die een thuis zoeken in de asielen en opvangcentra die door Orma zijn gecontroleerd. We toetsen de opvangplekken zo goed we kunnen, zodat je betrouwbaardere aanknopingspunten hebt als je besluit te adopteren."
+        "t": "Adoptie uit asielen en van particulieren",
+        "x": "Asielen, opvangorganisaties en particulieren plaatsen dieren die een thuis zoeken, elk met een eigen pagina en alle foto’s. Geen verkoop, geen aanbetaling: je schrijft in de chat van de app."
       },
       {
         "t": "QR-penning en digitale halsband",
@@ -2705,17 +2865,25 @@ export const HOME = {
       {
         "t": "Zoekmodus",
         "x": "Zet de zoekmodus aan om mee te helpen bij zoekacties in de buurt en klim in de ranglijst van de actiefste vrijwilligers van de community."
+      },
+      {
+        "t": "Gevaren, en wat je doet",
+        "x": "Verdacht aas, strikken, glas, processierupsen, grasaren, wilde zwijnen, verdacht water: voorbijgangers zetten ze op de kaart, en bij elk staat wat je moet doen."
+      },
+      {
+        "t": "Jouw rondje",
+        "x": "Voor je met de hond naar buiten gaat: het weer, gevaren in de buurt en vermiste dieren om op te letten in jouw gebied. Als je wilt één melding per dag, vlak voor het rondje."
       }
     ],
     "featsCta": "Bekijk alle functies",
     "adoptEyebrow": "Adoptie",
     "adoptTitle": "Niet alleen terugvinden: ook adopteren",
-    "adoptText": "Orma is er niet alleen om terug te vinden wie kwijt is. In het adoptiegedeelte vind je honden, katten en andere dieren die een gezin zoeken, in de asielen en opvangcentra die wij gecontroleerd hebben. Je bekijkt hun pagina's, leert hun verhaal kennen en neemt contact op met de opvang: nog een manier om een leven te veranderen.",
+    "adoptText": "In het adoptiegedeelte vind je honden, katten en andere dieren die een thuis zoeken, geplaatst door asielen, opvangorganisaties en particulieren. Elke advertentie heeft een eigen pagina met alle foto’s en een link om te delen. Na de adoptie komt het dier met chip en vaccinaties in je boekje.",
     "adoptCta": "Ontdek de adopties",
     "adoptPoints": [
-      "Gecontroleerde asielen en opvangcentra",
-      "Pagina's met foto's en verhaal",
-      "Rechtstreeks contact met de opvang"
+      "Asielen, opvang en particulieren",
+      "Geen verkoop, geen aanbetaling",
+      "‘Hoe gaat het?’ na de adoptie"
     ],
     "reunitedEyebrow": "Goede afloop",
     "reunitedTitle": "Elke thuiskomst is een verhaal",
@@ -2834,8 +3002,8 @@ export const HOME = {
         "x": "Jednym dotknięciem tworzysz ulotkę PDF gotową do druku, z kodem QR zgłoszenia. Kto ją znajdzie, skanuje kod i otwiera aktualną kartę zwierzaka."
       },
       {
-        "t": "Adopcje ze sprawdzonych schronisk",
-        "x": "Przeglądaj zwierzęta szukające domu w schroniskach i fundacjach sprawdzonych przez nas. Weryfikujemy placówki najlepiej, jak potrafimy, żebyś miał pewniejsze punkty odniesienia, kiedy decydujesz się na adopcję."
+        "t": "Adopcje ze schronisk i od ludzi",
+        "x": "Schroniska, fundacje i osoby prywatne publikują zwierzęta szukające domu, każde z własną stroną i wszystkimi zdjęciami. Bez sprzedaży i zaliczek: piszecie na czacie w aplikacji."
       },
       {
         "t": "Zawieszka QR i cyfrowa obroża",
@@ -2852,17 +3020,25 @@ export const HOME = {
       {
         "t": "Tryb poszukiwacza",
         "x": "Włącz tryb poszukiwacza, żeby pomagać w poszukiwaniach w okolicy i piąć się w rankingu najbardziej aktywnych wolontariuszy społeczności."
+      },
+      {
+        "t": "Zagrożenia i co robić",
+        "x": "Podejrzane przynęty, wnyki, szkło, korowódki, kłosy traw, dziki, podejrzana woda: przechodnie zaznaczają je na mapie, a przy każdym jest napisane, co zrobić."
+      },
+      {
+        "t": "Twój spacer",
+        "x": "Zanim wyjdziesz z psem: pogoda, zagrożenia w pobliżu i zaginione zwierzęta do wypatrzenia w twojej okolicy. Jeśli chcesz, jedno powiadomienie dziennie przed spacerem."
       }
     ],
     "featsCta": "Zobacz wszystkie funkcje",
     "adoptEyebrow": "Adopcje",
     "adoptTitle": "Nie tylko odnajdywać: także adoptować",
-    "adoptText": "Orma to nie tylko odnajdywanie tych, którzy się zgubili. W sekcji adopcji znajdziesz psy, koty i inne zwierzęta szukające rodziny w schroniskach i fundacjach sprawdzonych przez nas. Przeglądasz karty, poznajesz ich historię i kontaktujesz się z placówką: jeszcze jeden sposób, żeby odmienić czyjeś życie.",
+    "adoptText": "W sekcji adopcji znajdziesz psy, koty i inne zwierzęta szukające domu, ogłaszane przez schroniska, fundacje i osoby prywatne. Każde ogłoszenie ma własną stronę ze wszystkimi zdjęciami i linkiem do udostępnienia. Po adopcji zwierzę trafia do twojej książeczki z mikroczipem i szczepieniami.",
     "adoptCta": "Zobacz adopcje",
     "adoptPoints": [
-      "Sprawdzone schroniska i fundacje",
-      "Karty ze zdjęciami i historią",
-      "Bezpośredni kontakt z placówką"
+      "Schroniska, fundacje i osoby prywatne",
+      "Bez sprzedaży i zaliczek",
+      "„Jak się ma?” po adopcji"
     ],
     "reunitedEyebrow": "Szczęśliwe zakończenia",
     "reunitedTitle": "Każdy powrót do domu to osobna historia",
@@ -2981,8 +3157,8 @@ export const HOME = {
         "x": "Skapa med ett tryck en färdig affisch i PDF att skriva ut, med anmälans QR-kod. Den som hittar den skannar koden och öppnar djurets uppdaterade sida."
       },
       {
-        "t": "Adoption från kontrollerade djurhem",
-        "x": "Bläddra bland djuren som söker hem på de djurhem som Orma har kontrollerat. Vi granskar verksamheterna så gott vi kan, så att du har tryggare hållpunkter när du väljer att adoptera."
+        "t": "Adoption från djurhem och privata",
+        "x": "Djurhem, föreningar och privatpersoner lägger upp djur som söker ett hem, alla med egen sida och alla foton. Ingen försäljning, ingen handpenning: ni skriver i appens chatt."
       },
       {
         "t": "QR-bricka och digitalt halsband",
@@ -2999,17 +3175,25 @@ export const HOME = {
       {
         "t": "Sökarläge",
         "x": "Slå på sökarläget för att hjälpa till i sökningarna i ditt område och klättra på listan över gemenskapens mest aktiva frivilliga."
+      },
+      {
+        "t": "Faror, och vad du gör",
+        "x": "Misstänkta beten, snaror, glas, processionslarver, gräsax, vildsvin, misstänkt vatten: förbipasserande lägger in dem på kartan, och vid varje står vad du ska göra."
+      },
+      {
+        "t": "Din promenad",
+        "x": "Innan du går ut med hunden: vädret, faror i närheten och försvunna djur att hålla utkik efter. Om du vill, en notis om dagen före promenaden."
       }
     ],
     "featsCta": "Se alla funktioner",
     "adoptEyebrow": "Adoption",
     "adoptTitle": "Inte bara hitta tillbaka: också adoptera",
-    "adoptText": "Orma finns inte bara till för att hitta den som sprungit bort. I adoptionsdelen hittar du hundar, katter och andra djur som söker en familj på de djurhem vi har kontrollerat. Du bläddrar bland sidorna, lär känna deras historia och kontaktar djurhemmet: ett sätt till att förändra ett liv.",
+    "adoptText": "I adoptionsdelen hittar du hundar, katter och andra djur som söker hem, upplagda av djurhem, föreningar och privatpersoner. Varje annons har en egen sida med alla foton och en länk att dela. Efter adoptionen flyttar djuret in i din hälsobok med mikrochip och vaccinationer.",
     "adoptCta": "Upptäck adoptionerna",
     "adoptPoints": [
-      "Kontrollerade djurhem",
-      "Sidor med foto och historia",
-      "Direktkontakt med djurhemmet"
+      "Djurhem, föreningar och privata",
+      "Ingen försäljning, ingen handpenning",
+      "”Hur mår den?” efter adoptionen"
     ],
     "reunitedEyebrow": "Lyckliga slut",
     "reunitedTitle": "Varje hemkomst är en historia",
@@ -3175,7 +3359,7 @@ export const HOWITWORKS = {
 export const FEATURES = {
   "es": {
     "title": "App para avisar de animales perdidos y encontrados — Funciones de Orma",
-    "metaDesc": "App para animales perdidos: mapa con privacidad, alertas cerca de ti, chat seguro, coincidencia por microchip y adopciones verificadas.",
+    "metaDesc": "Qué hace Orma: avisos de animales perdidos, mapa con privacidad, chat seguro, microchip, adopciones, peligros señalados y el paseo del perro.",
     "eyebrow": "Funciones",
     "h1": "Todo lo que hace falta, nada de más",
     "lead": "Hemos quitado todo lo que no servía. Lo que queda son herramientas esenciales, cada una pensada para un momento concreto de la búsqueda, y cada una con la privacidad como ajuste de partida, no como añadido posterior.",
@@ -3184,7 +3368,7 @@ export const FEATURES = {
   },
   "fr": {
     "title": "Application pour signaler animaux perdus et trouvés — Fonctions d'Orma",
-    "metaDesc": "Application pour animaux perdus : carte respectueuse de la vie privée, alertes près de chez vous, messagerie sécurisée, correspondance par puce et adoptions vérifiées.",
+    "metaDesc": "Ce que fait Orma : alertes animaux perdus, carte respectueuse de la vie privée, chat sûr, puce, adoptions, dangers signalés et balade du chien.",
     "eyebrow": "Fonctionnalités",
     "h1": "Tout ce qu'il faut, rien de superflu",
     "lead": "Nous avons retiré tout ce qui n'était pas nécessaire. Ce qui reste, ce sont des outils essentiels, chacun pensé pour un moment précis de la recherche — et chacun avec la confidentialité comme réglage par défaut, non comme arrière-pensée.",
@@ -3193,7 +3377,7 @@ export const FEATURES = {
   },
   "de": {
     "title": "App zum Melden vermisster und gefundener Tiere — Funktionen von Orma",
-    "metaDesc": "App für vermisste Tiere: Karte mit Datenschutz, Benachrichtigungen in deiner Nähe, sicherer Chat, Abgleich über den Mikrochip und geprüfte Vermittlung.",
+    "metaDesc": "Was Orma kann: Vermisstenalarm, Karte mit Datenschutz, sicherer Chat, Mikrochip-Abgleich, Adoptionen, gemeldete Gefahren und deine Gassirunde.",
     "eyebrow": "Funktionen",
     "h1": "Alles, was nötig ist — und nichts darüber hinaus",
     "lead": "Wir haben alles weggelassen, was nicht gebraucht wurde. Übrig bleiben grundlegende Werkzeuge, jedes für einen bestimmten Moment der Suche gedacht — und jedes mit Datenschutz als Voreinstellung, nicht als nachträglichem Einfall.",
@@ -3202,7 +3386,7 @@ export const FEATURES = {
   },
   "pt": {
     "title": "Aplicação para animais perdidos e encontrados — Funções da Orma",
-    "metaDesc": "Aplicação para animais perdidos: mapa com privacidade, alertas perto de ti, chat seguro, correspondência por microchip e adoções verificadas.",
+    "metaDesc": "O que a Orma faz: alertas de animais perdidos, mapa com privacidade, chat seguro, microchip, adoções, perigos assinalados e o passeio do cão.",
     "eyebrow": "Funcionalidades",
     "h1": "Tudo o que é preciso, nada a mais",
     "lead": "Cortámos tudo o que não era necessário. O que resta são ferramentas essenciais, cada uma pensada para um momento preciso da busca — e cada uma com a privacidade como definição predefinida, não como reflexão tardia.",
@@ -3211,7 +3395,7 @@ export const FEATURES = {
   },
   "ro": {
     "title": "Aplicație pentru animale pierdute și găsite — Funcțiile Orma",
-    "metaDesc": "Aplicație pentru animale pierdute: hartă care respectă confidențialitatea, alerte în apropierea ta, chat sigur, potrivire după microcip și adopții verificate.",
+    "metaDesc": "Ce face Orma: alerte pentru animale pierdute, hartă cu confidențialitate, chat sigur, microcip, adopții, pericole semnalate și plimbarea câinelui.",
     "eyebrow": "Funcții",
     "h1": "Tot ce trebuie, nimic în plus",
     "lead": "Am tăiat tot ce nu era necesar. Ce rămâne sunt instrumente esențiale, fiecare gândit pentru un moment precis al căutării — și fiecare cu confidențialitatea ca setare implicită, nu ca gând de pe urmă.",
@@ -3220,7 +3404,7 @@ export const FEATURES = {
   },
   "it": {
     "title": "App per segnalare animali smarriti e trovati — Funzioni di Orma",
-    "metaDesc": "App per animali smarriti: mappa con privacy, avvisi vicino a te, chat sicura, corrispondenza microchip e adozioni verificate.",
+    "metaDesc": "Cosa fa Orma: avvisi per animali smarriti, mappa con privacy, chat sicura, microchip, adozioni, bocconi e pericoli segnalati, il giro con il cane.",
     "eyebrow": "Funzionalità",
     "h1": "Tutto quello che serve, niente di superfluo",
     "lead": "Abbiamo tagliato tutto ciò che non serviva. Quello che resta sono strumenti essenziali, ognuno pensato per un momento preciso della ricerca — e ognuno con la privacy come impostazione predefinita, non come ripensamento.",
@@ -3229,7 +3413,7 @@ export const FEATURES = {
   },
   "en": {
     "title": "App to report lost & found pets — Orma features",
-    "metaDesc": "Lost pet app: privacy-first map, alerts near you, secure chat, microchip matches and verified adoptions.",
+    "metaDesc": "What Orma does: lost pet alerts, a privacy-friendly map, safe chat, microchip matching, adoptions, reported dangers and your daily dog walk.",
     "eyebrow": "Features",
     "h1": "Everything you need, nothing you don't",
     "lead": "We cut everything that did not belong. What remains are essential tools, each made for a precise moment in the search — and each with privacy as the default, not an afterthought.",
@@ -3238,7 +3422,7 @@ export const FEATURES = {
   },
   "cs": {
     "title": "Aplikace pro hlášení ztracených a nalezených zvířat — Funkce aplikace Orma",
-    "metaDesc": "Aplikace pro ztracená zvířata: mapa se soukromím, upozornění ve tvém okolí, bezpečný chat, párování podle mikročipu a ověřené adopce.",
+    "metaDesc": "Co Orma umí: upozornění na ztracená zvířata, mapa se soukromím, bezpečný chat, čip, adopce, nahlášená nebezpečí a procházka se psem.",
     "eyebrow": "Funkce",
     "h1": "Všechno, co potřebuješ, nic navíc",
     "lead": "Odstranili jsme všechno, co nebylo potřeba. Zůstaly základní nástroje, každý myšlený na konkrétní chvíli hledání — a každý se soukromím jako výchozím nastavením, ne jako dodatečným nápadem.",
@@ -3247,7 +3431,7 @@ export const FEATURES = {
   },
   "da": {
     "title": "App til at efterlyse savnede og fundne dyr — Ormas funktioner",
-    "metaDesc": "App til savnede kæledyr: kort med privatliv, beskeder tæt på dig, sikker chat, match på mikrochip og godkendte adoptioner.",
+    "metaDesc": "Det kan Orma: alarmer om savnede dyr, kort med privatliv, sikker chat, mikrochip, adoption, anmeldte farer og gåturen med hunden.",
     "eyebrow": "Funktioner",
     "h1": "Alt det, du har brug for — og intet andet",
     "lead": "Vi har skåret alt det væk, der ikke hørte til. Tilbage står kun det nødvendige, hvert værktøj tænkt til et bestemt øjeblik i eftersøgningen — og hvert med privatliv som standard, ikke som en eftertanke.",
@@ -3256,7 +3440,7 @@ export const FEATURES = {
   },
   "el": {
     "title": "Εφαρμογή για χαμένα ζώα και ζώα που βρέθηκαν — Λειτουργίες Orma",
-    "metaDesc": "Εφαρμογή για χαμένα ζώα: χάρτης με προστασία απορρήτου, ειδοποιήσεις κοντά σου, ασφαλής συνομιλία, αντιστοίχιση μικροτσίπ και ελεγμένες υιοθεσίες.",
+    "metaDesc": "Τι κάνει το Orma: ειδοποιήσεις για χαμένα ζώα, χάρτης με ιδιωτικότητα, ασφαλής συνομιλία, μικροτσίπ, υιοθεσίες, κίνδυνοι και η βόλτα του σκύλου.",
     "eyebrow": "Λειτουργίες",
     "h1": "Ό,τι χρειάζεσαι, τίποτα περιττό",
     "lead": "Κόψαμε ό,τι δεν χρειαζόταν. Αυτό που έμεινε είναι βασικά εργαλεία, φτιαγμένα το καθένα για μια συγκεκριμένη στιγμή της αναζήτησης — και το καθένα με το απόρρητο ως προεπιλογή, όχι ως δεύτερη σκέψη.",
@@ -3265,7 +3449,7 @@ export const FEATURES = {
   },
   "hr": {
     "title": "Aplikacija za prijavu izgubljenih i pronađenih životinja — Mogućnosti Orme",
-    "metaDesc": "Aplikacija za izgubljene ljubimce: karta koja čuva privatnost, obavijesti u tvojoj blizini, siguran chat, podudaranje mikročipa i provjerena udomljavanja.",
+    "metaDesc": "Što radi Orma: obavijesti o izgubljenim životinjama, karta uz privatnost, siguran chat, mikročip, udomljavanje, prijavljene opasnosti i šetnja psa.",
     "eyebrow": "Mogućnosti",
     "h1": "Sve što treba, ništa suvišno",
     "lead": "Izbacili smo sve što nije bilo potrebno. Ostali su osnovni alati, svaki osmišljen za točno određeni trenutak potrage — i svaki s privatnošću kao zadanom postavkom, a ne kao naknadnom mišlju.",
@@ -3274,7 +3458,7 @@ export const FEATURES = {
   },
   "hu": {
     "title": "App elveszett és megtalált állatok bejelentésére — Az Orma funkciói",
-    "metaDesc": "App elveszett állatokhoz: adatvédő térkép, értesítések a közeledből, védett csevegés, mikrochip-egyezés és ellenőrzött örökbefogadás.",
+    "metaDesc": "Mit tud az Orma: riasztás elveszett állatokról, adatvédő térkép, biztonságos chat, chip, örökbefogadás, jelzett veszélyek és a kutyaséta.",
     "eyebrow": "Funkciók",
     "h1": "Minden, ami kell — semmi fölösleges",
     "lead": "Kivágtunk mindent, ami nem tartozott ide. Ami maradt, alapvető eszközök: mindegyik a keresés egy-egy pontos pillanatára készült — és mindegyikben az adatvédelem az alapállapot, nem utólagos ötlet.",
@@ -3283,7 +3467,7 @@ export const FEATURES = {
   },
   "nl": {
     "title": "App om vermiste en gevonden dieren te melden — Functies van Orma",
-    "metaDesc": "App voor vermiste huisdieren: kaart met privacy, bericht bij jou in de buurt, veilige chat, koppeling via de chip en gecontroleerde adopties.",
+    "metaDesc": "Wat Orma doet: meldingen van vermiste dieren, kaart met privacy, veilige chat, chipmatch, adopties, gemelde gevaren en het rondje met de hond.",
     "eyebrow": "Functies",
     "h1": "Alles wat nodig is, niets overbodigs",
     "lead": "We hebben alles weggelaten wat niet nodig was. Wat overblijft zijn essentiële hulpmiddelen, elk bedacht voor een precies moment in de zoektocht — en elk met privacy als standaardinstelling, niet als bijgedachte.",
@@ -3292,7 +3476,7 @@ export const FEATURES = {
   },
   "pl": {
     "title": "Zgłoszenia zaginionych i znalezionych zwierząt — funkcje aplikacji Orma",
-    "metaDesc": "Aplikacja na zaginione zwierzęta: mapa z ochroną prywatności, powiadomienia z twojej okolicy, bezpieczny czat, dopasowanie po mikroczipie i sprawdzone adopcje.",
+    "metaDesc": "Co robi Orma: alerty o zaginionych zwierzętach, mapa z prywatnością, bezpieczny czat, mikroczip, adopcje, zgłoszone zagrożenia i spacer z psem.",
     "eyebrow": "Funkcje",
     "h1": "Wszystko, co potrzebne — nic ponad to",
     "lead": "Wycięliśmy wszystko, co było zbędne. Zostały niezbędne narzędzia, każde pomyślane pod konkretny moment poszukiwań — i każde z prywatnością jako ustawieniem domyślnym, a nie dodatkiem po fakcie.",
@@ -3301,7 +3485,7 @@ export const FEATURES = {
   },
   "sv": {
     "title": "App för att anmäla bortsprungna och upphittade djur — Ormas funktioner",
-    "metaDesc": "App för bortsprungna djur: karta med integritet, aviseringar nära dig, trygg chatt, matchning via id-märkning och kontrollerade adoptioner.",
+    "metaDesc": "Det här gör Orma: larm om försvunna djur, karta med integritet, säker chatt, mikrochip, adoption, rapporterade faror och hundpromenaden.",
     "eyebrow": "Funktioner",
     "h1": "Allt som behövs, inget överflödigt",
     "lead": "Vi har skurit bort allt som inte hörde hit. Kvar finns de nödvändiga verktygen, vart och ett gjort för ett bestämt ögonblick i sökandet — och vart och ett med integriteten som förvalt läge, inte som en eftertanke.",

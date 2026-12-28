@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import FeatureGrid from '../components/FeatureGrid.astro';
 import StoreButtons from '../components/StoreButtons.astro';
-import { HOME, FEATURES, ROUTES } from '../data/site.js';
+import { HOME, FEATURES, ROUTES, urlPagina } from '../data/site.js';
 
 const lang = 'it';
 const t = FEATURES[lang];
@@ -40,6 +40,9 @@ const h = HOME[lang];
           </li>
         ))}
       </ul>
+      <p class="adozioni__azioni">
+        <a class="btn btn--primary" href={urlPagina('adoptions', lang)}>{h.adoptCta}</a>
+      </p>
     </div>
   </section>
 

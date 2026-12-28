@@ -34,6 +34,7 @@ const PESO = {
   guides: '0.8',
   howItWorks: '0.7',
   features: '0.7',
+  adoptions: '0.7',
   map: '0.7',
   faq: '0.6',
   forOrgs: '0.6',

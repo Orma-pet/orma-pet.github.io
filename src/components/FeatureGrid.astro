@@ -1,7 +1,9 @@
 ---
 // Griglia funzionalità (riusata da home e pagina /funzionalita).
 // props: feats — array { t, x } (già tradotti). Le icone sono fisse, in ordine.
-const { feats = [] } = Astro.props;
+//        ordine — quali mostrare e in che sequenza (senza: tutte). L'icona
+//        segue la scheda, non il posto.
+const { feats = [], ordine = feats.map((_, i) => i) } = Astro.props;
 
 // Icone line-style coerenti (stesso tratto 1.8), nell'ordine dei dati.
 const icons = [
@@ -29,17 +31,21 @@ const icons = [
   '<path d="M12 3 5 6v6c0 4 3 6.5 7 9 4-2.5 7-5 7-9V6l-7-3Z" fill="none" stroke="#2A6BA8" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8.5v5M9.5 11h5" stroke="#1AB8A0" stroke-width="1.8" stroke-linecap="round"/>',
   // modalità cercatore (lente)
   '<circle cx="11" cy="11" r="6" fill="none" stroke="#2A6BA8" stroke-width="1.8"/><path d="m16 16 4 4" stroke="#2A6BA8" stroke-width="1.8" stroke-linecap="round"/><path d="M11 9.4c-.6 0-1 .5-1 1 0 .8 1 1.6 1 1.6s1-.8 1-1.6c0-.5-.4-1-1-1Z" fill="#1AB8A0"/>',
+  // pericoli (triangolo)
+  '<path d="M12 4 3 19.5h18L12 4Z" fill="none" stroke="#2A6BA8" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.2M12 16.8v.1" stroke="#1AB8A0" stroke-width="1.8" stroke-linecap="round"/>',
+  // il tuo giro (percorso)
+  '<circle cx="6" cy="18" r="2.2" fill="none" stroke="#2A6BA8" stroke-width="1.8"/><circle cx="18" cy="6" r="2.2" fill="none" stroke="#1AB8A0" stroke-width="1.8"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" fill="none" stroke="#2A6BA8" stroke-width="1.8" stroke-linecap="round"/>',
 ];
 ---
 <div class="features">
-  {feats.map((f, i) => (
+  {ordine.map((k, i) => (
     <article class="feature">
       <div class="feature__mark">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" set:html={icons[i % icons.length]} />
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" set:html={icons[k % icons.length]} />
       </div>
       <span class="feature__idx">{String(i + 1).padStart(2, '0')}</span>
-      <h3>{f.t}</h3>
-      <p>{f.x}</p>
+      <h3>{feats[k].t}</h3>
+      <p>{feats[k].x}</p>
     </article>
   ))}
 </div>

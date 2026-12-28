@@ -426,6 +426,15 @@ img { max-width: 100%; display: block; }
   box-shadow: var(--ombra-soft);
 }
 
+/* ---------------- Pagina delle adozioni ---------------- */
+.adozioni__negozi { text-align: center; margin-top: -1rem; }
+.adozioni__azioni { margin-top: 1.8rem; }
+.adozioni__nota { margin-top: 1.4rem; max-width: 68ch; color: var(--grigio); font-size: 0.95rem; }
+.adozioni__nota a { color: var(--blu); font-weight: 700; }
+.adozioni__consigli { margin: 0; max-width: 68ch; }
+.adozioni__consigli li { align-items: flex-start; font-weight: 600; }
+.adozioni__consigli svg { margin-top: 0.15rem; }
+
 /* ---------------- CTA download ---------------- */
 .cta {
   background: var(--grad-diag);
@@ -648,13 +657,9 @@ a.store-btn:hover { transform: translateY(-2px); }
   .adopt__art { max-width: 260px; width: 100%; margin: 0 auto; order: -1; }
 }
 
-/* --- Mobile: nav a comparsa (hamburger) --- */
-@media (max-width: 760px) {
-  body { font-size: 16px; }
-  .wrap { padding-inline: 18px; }
-  .section { padding: 3.5rem 0; }
-  .section__head { margin-bottom: 2rem; }
-
+/* --- Menu a tendina (hamburger). Fino a 940px: con cinque voci, sotto questa
+   larghezza andavano su due righe (e a 761px succedeva anche con quattro). --- */
+@media (max-width: 940px) {
   /* Header: mostra il burger, il pannello nav scende a tendina */
   .site-header__inner { position: relative; }
   .nav-burger {
@@ -725,9 +730,16 @@ a.store-btn:hover { transform: translateY(-2px); }
     width: 100%;
     margin-top: 1rem;
   }
-  
-  
+
   .nav__cta { width: 100%; padding: 13px 22px; }
+}
+
+/* --- Telefono: testi e griglie --- */
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .wrap { padding-inline: 18px; }
+  .section { padding: 3.5rem 0; }
+  .section__head { margin-bottom: 2rem; }
 
   /* Tipografia hero più contenuta su telefono */
   .hero h1 { font-size: clamp(2.2rem, 9vw, 3rem); }
