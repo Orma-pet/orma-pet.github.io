@@ -49,6 +49,18 @@ export const APP_FAQ = {
     {
       "q": "Orma è gratis?",
       "a": "Sì: si scarica e si usa gratis, su Android e su iPhone. Per canili, rifugi e associazioni verificati è gratuita, e lo resta."
+    },
+    {
+      "q": "Come funziona il pet sitting su Orma?",
+      "a": "In Scopri → Pet sitting vedi chi si offre nella tua zona. Scegli l’animale, il servizio (visita a casa o passeggiata) e le date, e mandi la richiesta: si apre una chat. La recensione si può lasciare dal giorno dopo la fine."
+    },
+    {
+      "q": "Orma controlla i pet sitter e gestisce i pagamenti?",
+      "a": "No. Orma non seleziona e non verifica i pet sitter, non gestisce pagamenti e non prende commissioni: prezzo, chiavi, responsabilità ed eventuale assicurazione si concordano fra voi. Incontratevi prima e leggi le recensioni."
+    },
+    {
+      "q": "Cosa vede il pet sitter del mio animale?",
+      "a": "Con la richiesta riceve nome e specie. Se accetta, fino al giorno dopo la fine vede anche foto, razza, sesso, età, colore, segni particolari e le tue indicazioni; vaccini, farmaci e allergie solo se lo scegli. Microchip e documenti mai."
     }
   ],
   "en": [
@@ -99,6 +111,18 @@ export const APP_FAQ = {
     {
       "q": "Is Orma free?",
       "a": "Yes: it is free to download and use, on Android and iPhone. For verified shelters, rescues and charities it is free, and stays free."
+    },
+    {
+      "q": "How does pet sitting on Orma work?",
+      "a": "In Discover → Pet sitting you see who offers it in your area. Choose the animal, the service (home visit or walk) and the dates, and send the request: a chat opens. You can leave a review from the day after it ends."
+    },
+    {
+      "q": "Does Orma check pet sitters or handle payments?",
+      "a": "No. Orma does not select or check pet sitters, handles no payments and takes no commission: price, keys, liability and any insurance are agreed between you. Meet first and read the reviews."
+    },
+    {
+      "q": "What does the pet sitter see about my animal?",
+      "a": "With the request they get the name and species. If they accept, until the day after it ends they also see photo, breed, sex, age, colour, distinguishing marks and your instructions; vaccines, medicines and allergies only if you choose so. Never the microchip or documents."
     }
   ],
   "ro": [
@@ -149,6 +173,18 @@ export const APP_FAQ = {
     {
       "q": "Orma este gratuită?",
       "a": "Da: se descarcă și se folosește gratuit, pe Android și pe iPhone. Pentru adăposturile și asociațiile verificate Orma este gratuită și așa va rămâne."
+    },
+    {
+      "q": "Cum funcționează pet sitting pe Orma?",
+      "a": "În Descoperă → Pet sitting vezi cine oferă în zona ta. Alegi animalul, serviciul (vizită acasă sau plimbare) și datele și trimiți cererea: se deschide un chat. Recenzia o poți lăsa din ziua de după final."
+    },
+    {
+      "q": "Orma verifică pet sitterii și gestionează plățile?",
+      "a": "Nu. Orma nu selectează și nu verifică pet sitterii, nu gestionează plăți și nu ia comision: prețul, cheile, răspunderea și o eventuală asigurare le stabiliți între voi. Întâlniți-vă mai întâi și citește recenziile."
+    },
+    {
+      "q": "Ce vede pet sitterul despre animalul meu?",
+      "a": "Cu cererea primește numele și specia. Dacă acceptă, până în ziua de după final vede și fotografia, rasa, sexul, vârsta, culoarea, semnele particulare și indicațiile tale; vaccinurile, medicamentele și alergiile doar dacă alegi tu. Microcipul și documentele, niciodată."
     }
   ],
   "pt": [
@@ -199,6 +235,18 @@ export const APP_FAQ = {
     {
       "q": "A Orma é grátis?",
       "a": "Sim: descarrega-se e usa-se de graça, em Android e iPhone. Para canis, abrigos e associações verificados é gratuita, e assim vai continuar."
+    },
+    {
+      "q": "Como funciona o pet sitting na Orma?",
+      "a": "Em Descobrir → Pet sitting vês quem o oferece na tua zona. Escolhes o animal, o serviço (visita ao domicílio ou passeio) e as datas e envias o pedido: abre-se uma conversa. Podes avaliar a partir do dia seguinte ao fim."
+    },
+    {
+      "q": "A Orma verifica os pet sitters e gere pagamentos?",
+      "a": "Não. A Orma não seleciona nem verifica os pet sitters, não gere pagamentos nem cobra comissão: preço, chaves, responsabilidade e eventual seguro combinam-se entre vocês. Encontrem-se primeiro e lê as avaliações."
+    },
+    {
+      "q": "O que vê o pet sitter sobre o meu animal?",
+      "a": "Com o pedido recebe o nome e a espécie. Se aceitar, até ao dia seguinte ao fim vê também a foto, raça, sexo, idade, cor, sinais particulares e as tuas indicações; vacinas, medicamentos e alergias só se o escolheres. O microchip e os documentos, nunca."
     }
   ],
   "de": [
@@ -249,6 +297,18 @@ export const APP_FAQ = {
     {
       "q": "Ist Orma kostenlos?",
       "a": "Ja: Download und Nutzung sind kostenlos, auf Android und iPhone. Für verifizierte Tierheime und Vereine ist Orma kostenlos und bleibt es."
+    },
+    {
+      "q": "Wie funktioniert Petsitting auf Orma?",
+      "a": "Unter Entdecken → Petsitting siehst du, wer es in deiner Gegend anbietet. Wähle Tier, Leistung (Hausbesuch oder Spaziergang) und Daten und sende die Anfrage: Es öffnet sich ein Chat. Bewerten kannst du ab dem Tag nach dem Ende."
+    },
+    {
+      "q": "Prüft Orma die Petsitter und wickelt Zahlungen ab?",
+      "a": "Nein. Orma wählt Petsitter weder aus noch prüft es sie, wickelt keine Zahlungen ab und nimmt keine Provision: Preis, Schlüssel, Haftung und eventuelle Versicherung vereinbart ihr selbst. Lernt euch vorher kennen und lies die Bewertungen."
+    },
+    {
+      "q": "Was sieht der Petsitter von meinem Tier?",
+      "a": "Mit der Anfrage bekommt er Name und Tierart. Bei Zusage sieht er bis zum Tag nach dem Ende auch Foto, Rasse, Geschlecht, Alter, Farbe, besondere Merkmale und deine Hinweise; Impfungen, Medikamente und Allergien nur, wenn du es erlaubst. Chip und Dokumente nie."
     }
   ],
   "fr": [
@@ -299,6 +359,18 @@ export const APP_FAQ = {
     {
       "q": "Orma est-elle gratuite ?",
       "a": "Oui : le téléchargement et l’utilisation sont gratuits, sur Android et sur iPhone. Pour les refuges et associations vérifiés, Orma est gratuite et le reste."
+    },
+    {
+      "q": "Comment fonctionne le pet-sitting sur Orma ?",
+      "a": "Dans Découvrir → Pet-sitting, vous voyez qui le propose près de chez vous. Choisissez l’animal, le service (visite à domicile ou promenade) et les dates, puis envoyez la demande : un chat s’ouvre. Vous pouvez laisser un avis à partir du lendemain de la fin."
+    },
+    {
+      "q": "Orma vérifie-t-il les pet-sitters et gère-t-il les paiements ?",
+      "a": "Non. Orma ne sélectionne ni ne vérifie les pet-sitters, ne gère aucun paiement et ne prend aucune commission : prix, clés, responsabilités et assurance éventuelle se conviennent entre vous. Rencontrez-vous d’abord et lisez les avis."
+    },
+    {
+      "q": "Que voit le pet-sitter de mon animal ?",
+      "a": "Avec la demande, il reçoit son nom et son espèce. S’il accepte, il voit aussi, jusqu’au lendemain de la fin, la photo, la race, le sexe, l’âge, la couleur, les signes particuliers et vos consignes ; les vaccins, médicaments et allergies seulement si vous le choisissez. Jamais la puce ni les documents."
     }
   ],
   "es": [
@@ -349,6 +421,18 @@ export const APP_FAQ = {
     {
       "q": "¿Orma es gratis?",
       "a": "Sí: se descarga y se usa gratis, en Android y en iPhone. Para protectoras, refugios y asociaciones verificados es gratuita, y lo seguirá siendo."
+    },
+    {
+      "q": "¿Cómo funciona el cuidado de mascotas en Orma?",
+      "a": "En Descubre → Cuidado de mascotas ves quién lo ofrece en tu zona. Elige el animal, el servicio (visita a domicilio o paseo) y las fechas, y envía la solicitud: se abre un chat. Puedes dejar una opinión a partir del día siguiente al final."
+    },
+    {
+      "q": "¿Orma verifica a los cuidadores y gestiona los pagos?",
+      "a": "No. Orma no selecciona ni verifica a los cuidadores, no gestiona pagos ni cobra comisión: precio, llaves, responsabilidad y seguro, si lo hay, los acordáis vosotros. Quedad antes y lee las opiniones."
+    },
+    {
+      "q": "¿Qué ve el cuidador de mi animal?",
+      "a": "Con la solicitud recibe el nombre y la especie. Si acepta, hasta el día siguiente al final ve también foto, raza, sexo, edad, color, señas particulares y tus indicaciones; vacunas, medicamentos y alergias solo si tú lo eliges. El microchip y los documentos, nunca."
     }
   ],
   "cs": [
@@ -399,6 +483,18 @@ export const APP_FAQ = {
     {
       "q": "Je Orma zdarma?",
       "a": "Ano: stažení i používání je zdarma, na Androidu i iPhonu. Pro ověřené útulky a spolky je Orma zdarma a zůstane to tak."
+    },
+    {
+      "q": "Jak funguje hlídání mazlíčků na Orma?",
+      "a": "V Objevuj → Hlídání mazlíčků vidíš, kdo je nabízí ve tvém okolí. Vybereš zvíře, službu (návštěva doma nebo venčení) a termín a pošleš žádost: otevře se chat. Hodnocení můžeš napsat ode dne po skončení."
+    },
+    {
+      "q": "Ověřuje Orma hlídače a řeší platby?",
+      "a": "Ne. Orma hlídače nevybírá ani neověřuje, neřeší platby a nebere si provizi: cenu, klíče, odpovědnost a případné pojištění si domluvíte mezi sebou. Nejdřív se sejděte a přečti si hodnocení."
+    },
+    {
+      "q": "Co hlídač vidí o mém zvířeti?",
+      "a": "S žádostí dostane jméno a druh. Po přijetí vidí až do dne po skončení také fotku, plemeno, pohlaví, věk, barvu, zvláštní znamení a tvoje pokyny; očkování, léky a alergie jen když to povolíš. Čip a doklady nikdy."
     }
   ],
   "da": [
@@ -449,6 +545,18 @@ export const APP_FAQ = {
     {
       "q": "Er Orma gratis?",
       "a": "Ja: det er gratis at hente og bruge, på Android og iPhone. For verificerede internater og foreninger er Orma gratis, og det bliver ved med at være sådan."
+    },
+    {
+      "q": "Hvordan virker dyrepasning på Orma?",
+      "a": "Under Opdag → Dyrepasning ser du, hvem der tilbyder det i dit område. Vælg dyret, ydelsen (hjemmebesøg eller gåtur) og datoerne, og send forespørgslen: der åbnes en chat. Du kan anmelde fra dagen efter det slutter."
+    },
+    {
+      "q": "Tjekker Orma dyrepasserne og håndterer betalinger?",
+      "a": "Nej. Orma udvælger og tjekker ikke dyrepassere, håndterer ingen betalinger og tager ingen provision: pris, nøgler, ansvar og eventuel forsikring aftaler I selv. Mød hinanden først, og læs anmeldelserne."
+    },
+    {
+      "q": "Hvad kan dyrepasseren se om mit dyr?",
+      "a": "Med forespørgslen får vedkommende navn og art. Ved ja ses indtil dagen efter det slutter også foto, race, køn, alder, farve, kendetegn og dine anvisninger; vacciner, medicin og allergier kun, hvis du vælger det. Aldrig mikrochip eller dokumenter."
     }
   ],
   "el": [
@@ -499,6 +607,18 @@ export const APP_FAQ = {
     {
       "q": "Είναι δωρεάν το Orma;",
       "a": "Ναι: κατεβαίνει και χρησιμοποιείται δωρεάν, σε Android και iPhone. Για τα επαληθευμένα καταφύγια και τις φιλοζωικές είναι δωρεάν, και θα παραμείνει."
+    },
+    {
+      "q": "Πώς λειτουργεί η φύλαξη ζώων στο Orma;",
+      "a": "Στο Ανακάλυψε → Φύλαξη ζώων βλέπεις ποιος την προσφέρει στην περιοχή σου. Διαλέγεις το ζώο, την υπηρεσία (επίσκεψη στο σπίτι ή βόλτα) και τις ημερομηνίες και στέλνεις το αίτημα: ανοίγει συνομιλία. Κριτική μπορείς να αφήσεις από την επόμενη ημέρα μετά το τέλος."
+    },
+    {
+      "q": "Ελέγχει το Orma τους pet sitters και διαχειρίζεται πληρωμές;",
+      "a": "Όχι. Το Orma δεν επιλέγει και δεν ελέγχει τους pet sitters, δεν διαχειρίζεται πληρωμές και δεν παίρνει προμήθεια: τιμή, κλειδιά, ευθύνη και τυχόν ασφάλιση τα συμφωνείτε μεταξύ σας. Γνωριστείτε πρώτα και διάβασε τις κριτικές."
+    },
+    {
+      "q": "Τι βλέπει ο pet sitter για το ζώο μου;",
+      "a": "Με το αίτημα λαμβάνει όνομα και είδος. Αν δεχτεί, μέχρι την επόμενη ημέρα από το τέλος βλέπει και φωτογραφία, ράτσα, φύλο, ηλικία, χρώμα, ιδιαίτερα σημάδια και τις οδηγίες σου· εμβόλια, φάρμακα και αλλεργίες μόνο αν το επιλέξεις. Μικροτσίπ και έγγραφα ποτέ."
     }
   ],
   "hr": [
@@ -549,6 +669,18 @@ export const APP_FAQ = {
     {
       "q": "Je li Orma besplatna?",
       "a": "Da: preuzimanje i korištenje su besplatni, na Androidu i iPhoneu. Za provjerena skloništa i udruge Orma je besplatna i tako ostaje."
+    },
+    {
+      "q": "Kako radi čuvanje ljubimaca na Orma?",
+      "a": "U Otkrij → Čuvanje ljubimaca vidiš tko ga nudi u tvojoj blizini. Odaberi životinju, uslugu (posjet doma ili šetnja) i datume te pošalji zahtjev: otvara se chat. Recenziju možeš ostaviti od dana nakon kraja."
+    },
+    {
+      "q": "Provjerava li Orma čuvare i obrađuje li plaćanja?",
+      "a": "Ne. Orma ne bira i ne provjerava čuvare, ne obrađuje plaćanja i ne uzima proviziju: cijenu, ključeve, odgovornost i eventualno osiguranje dogovarate sami. Najprije se upoznajte i pročitaj recenzije."
+    },
+    {
+      "q": "Što čuvar vidi o mojoj životinji?",
+      "a": "Uz zahtjev dobiva ime i vrstu. Ako prihvati, do dana nakon kraja vidi i fotografiju, pasminu, spol, dob, boju, posebne oznake i tvoje upute; cjepiva, lijekove i alergije samo ako to odabereš. Mikročip i dokumente nikad."
     }
   ],
   "hu": [
@@ -599,6 +731,18 @@ export const APP_FAQ = {
     {
       "q": "Ingyenes az Orma?",
       "a": "Igen: a letöltés és a használat ingyenes, Androidon és iPhone-on. Az ellenőrzött menhelyeknek és egyesületeknek az Orma ingyenes, és az is marad."
+    },
+    {
+      "q": "Hogyan működik a kisállat-felügyelet az Ormán?",
+      "a": "A Felfedezés → Kisállat-felügyelet alatt látod, ki vállalja a környékeden. Válaszd ki az állatot, a szolgáltatást (otthoni látogatás vagy sétáltatás) és az időpontot, majd küldd el a kérést: megnyílik egy chat. Értékelni a vége utáni naptól lehet."
+    },
+    {
+      "q": "Ellenőrzi az Orma a felügyelőket, és kezeli a fizetést?",
+      "a": "Nem. Az Orma nem válogatja és nem ellenőrzi a felügyelőket, nem kezel fizetést és nem kér jutalékot: az árat, a kulcsot, a felelősséget és az esetleges biztosítást ti beszélitek meg. Előbb találkozzatok, és olvasd el az értékeléseket."
+    },
+    {
+      "q": "Mit lát a felügyelő az állatomról?",
+      "a": "A kéréssel a nevét és faját kapja meg. Ha elfogadja, a vége utáni napig látja a fotót, fajtát, ivart, kort, színt, különleges ismertetőjegyeket és az útmutatódat is; az oltásokat, gyógyszereket és allergiákat csak ha te engeded. A mikrochipet és az iratokat soha."
     }
   ],
   "nl": [
@@ -649,6 +793,18 @@ export const APP_FAQ = {
     {
       "q": "Is Orma gratis?",
       "a": "Ja: downloaden en gebruiken is gratis, op Android en iPhone. Voor geverifieerde asielen en opvangorganisaties is Orma gratis en dat blijft zo."
+    },
+    {
+      "q": "Hoe werkt de huisdierenoppas op Orma?",
+      "a": "Onder Ontdek → Huisdierenoppas zie je wie het in jouw buurt aanbiedt. Kies het dier, de dienst (huisbezoek of wandeling) en de data en stuur de aanvraag: er opent een chat. Beoordelen kan vanaf de dag na het einde."
+    },
+    {
+      "q": "Controleert Orma de oppassers en verwerkt het betalingen?",
+      "a": "Nee. Orma selecteert en controleert oppassers niet, verwerkt geen betalingen en vraagt geen commissie: prijs, sleutels, aansprakelijkheid en eventuele verzekering spreken jullie zelf af. Maak eerst kennis en lees de beoordelingen."
+    },
+    {
+      "q": "Wat ziet de oppas van mijn dier?",
+      "a": "Met de aanvraag krijgt de oppas naam en soort. Bij een ja ziet die tot de dag na het einde ook foto, ras, geslacht, leeftijd, kleur, bijzondere kenmerken en je aanwijzingen; vaccins, medicijnen en allergieën alleen als jij dat kiest. Chip en documenten nooit."
     }
   ],
   "pl": [
@@ -699,6 +855,18 @@ export const APP_FAQ = {
     {
       "q": "Czy Orma jest darmowa?",
       "a": "Tak: pobranie i korzystanie jest bezpłatne, na Androidzie i iPhonie. Dla zweryfikowanych schronisk i fundacji Orma jest bezpłatna i taka zostanie."
+    },
+    {
+      "q": "Jak działa opieka nad zwierzętami w Orma?",
+      "a": "W Odkrywaj → Opieka nad zwierzętami widzisz, kto ją oferuje w okolicy. Wybierz zwierzaka, usługę (wizyta w domu lub spacer) i daty i wyślij prośbę: otworzy się czat. Opinię możesz wystawić od dnia po zakończeniu."
+    },
+    {
+      "q": "Czy Orma weryfikuje opiekunów i obsługuje płatności?",
+      "a": "Nie. Orma nie wybiera ani nie weryfikuje opiekunów, nie obsługuje płatności i nie pobiera prowizji: cenę, klucze, odpowiedzialność i ewentualne ubezpieczenie ustalacie między sobą. Najpierw się spotkajcie i przeczytaj opinie."
+    },
+    {
+      "q": "Co opiekun widzi o moim zwierzaku?",
+      "a": "Z prośbą dostaje imię i gatunek. Jeśli się zgodzi, do dnia po zakończeniu widzi też zdjęcie, rasę, płeć, wiek, kolor, znaki szczególne i twoje wskazówki; szczepienia, leki i alergie tylko, jeśli je udostępnisz. Czipu i dokumentów nigdy."
     }
   ],
   "sv": [
@@ -749,6 +917,18 @@ export const APP_FAQ = {
     {
       "q": "Är Orma gratis?",
       "a": "Ja: det är gratis att ladda ner och använda, på Android och iPhone. För verifierade djurhem och föreningar är Orma gratis, och så förblir det."
+    },
+    {
+      "q": "Hur funkar djurpassning på Orma?",
+      "a": "Under Upptäck → Djurpassning ser du vem som erbjuder det i ditt område. Välj djur, tjänst (hembesök eller promenad) och datum och skicka förfrågan: en chatt öppnas. Du kan lämna omdöme från dagen efter slutet."
+    },
+    {
+      "q": "Kontrollerar Orma djurvakterna och hanterar betalningar?",
+      "a": "Nej. Orma väljer inte ut och kontrollerar inte djurvakter, hanterar inga betalningar och tar ingen provision: pris, nycklar, ansvar och eventuell försäkring kommer ni överens om själva. Träffas först och läs omdömena."
+    },
+    {
+      "q": "Vad ser djurvakten om mitt djur?",
+      "a": "Med förfrågan får djurvakten namn och art. Vid ja syns till dagen efter slutet även foto, ras, kön, ålder, färg, kännetecken och dina instruktioner; vacciner, mediciner och allergier bara om du väljer det. Aldrig chip eller dokument."
     }
   ]
 };

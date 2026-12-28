@@ -8,6 +8,7 @@ import SpeciesIcon from './SpeciesIcon.astro';
 import { HOME, UI, BRAND, testo, urlPagina } from '../data/site.js';
 import { GUIDES } from '../data/guides.js';
 import { PAROLE, LOCALI } from '../data/seo.js';
+import { PETSITTING } from '../data/petsitting.js';
 
 // La home, una sola per le quindici lingue. Prima erano tre file quasi uguali
 // e ogni ritocco andava fatto tre volte.
@@ -15,6 +16,7 @@ const { lang = 'it' } = Astro.props;
 const t = testo(HOME, lang);
 const ui = testo(UI, lang);
 const parole = testo(PAROLE, lang);
+const ps = testo(PETSITTING, lang);
 
 // In home le guide che si cercano di piu' adesso: non le prime quattro
 // dell'elenco, che lasciavano fuori quella sui botti proprio a fine anno.
@@ -128,9 +130,9 @@ const spunta = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4
         <h2>{t.featTitle}</h2>
         <p class="section__lead">{t.featLead}</p>
       </div>
-      {/* Dodici: le altre due (avvistamenti, che e' gia' il passo 2, e la
-          modalita' cercatore) stanno nella pagina delle funzionalita'. */}
-      <FeatureGrid feats={t.feats} ordine={[0, 1, 2, 12, 4, 5, 6, 7, 8, 9, 13, 10]} />
+      {/* Dodici: avvistamenti (e' gia' il passo 2), la chat e la modalita'
+          cercatore stanno nella pagina delle funzionalita'. */}
+      <FeatureGrid feats={t.feats} ordine={[0, 1, 2, 12, 4, 6, 7, 14, 8, 9, 13, 10]} />
     </div>
   </section>
 
@@ -175,6 +177,31 @@ const spunta = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4
             ))}
           </ul>
           <a class="btn btn--primary" href={urlPagina('adoptions', lang)}>{t.adoptCta}</a>
+        </div>
+        <div class="adopt__art" aria-hidden="true">
+          <Paw size={150} variant="white" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PET SITTING -->
+  <section class="section" id="petsitting">
+    <div class="wrap">
+      <div class="adopt adopt--girato">
+        <div class="adopt__body">
+          <span class="eyebrow">{ps.eyebrow}</span>
+          <h2>{ps.homeTitle}</h2>
+          <p class="section__lead">{ps.homeText}</p>
+          <ul class="adopt__points">
+            {ps.homePoints.map((p) => (
+              <li>
+                <Fragment set:html={spunta} />
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+          <a class="btn btn--primary" href={urlPagina('petsitting', lang)}>{ps.homeCta}</a>
         </div>
         <div class="adopt__art" aria-hidden="true">
           <Paw size={150} variant="white" />

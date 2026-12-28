@@ -435,6 +435,11 @@ img { max-width: 100%; display: block; }
 .adozioni__consigli li { align-items: flex-start; font-weight: 600; }
 .adozioni__consigli svg { margin-top: 0.15rem; }
 
+/* Il blocco girato (disegno a sinistra), per non ripetere due volte di fila
+   la stessa forma. Sul telefono il disegno sta gia' sopra. */
+.adopt--girato { grid-template-columns: 0.6fr 1.4fr; }
+.adopt--girato .adopt__art { order: -1; }
+
 /* ---------------- CTA download ---------------- */
 .cta {
   background: var(--grad-diag);

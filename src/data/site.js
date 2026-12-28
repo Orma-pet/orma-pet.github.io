@@ -38,6 +38,10 @@ export const ROUTES = {
     "it": "/adozioni/",
     "en": "/en/adoptions/"
   },
+  "petsitting": {
+    "it": "/petsitting/",
+    "en": "/en/pet-sitting/"
+  },
   "privacy": {
     "it": "/privacy/",
     "en": "/en/privacy/"
@@ -1013,6 +1017,10 @@ export const HOME = {
       {
         "t": "Tu paseo",
         "x": "Antes de salir con el perro: el tiempo, los peligros cercanos y los animales perdidos que buscar en tu zona. Si quieres, un solo aviso al día antes del paseo."
+      },
+      {
+        "t": "Cuidado de mascotas",
+        "x": "Visitas a domicilio y paseos cerca de ti: perfiles con opiniones, solicitud y chat en la app. Orma no cobra comisión."
       }
     ],
     "featsCta": "Ver todas las funciones",
@@ -1168,6 +1176,10 @@ export const HOME = {
       {
         "t": "Votre balade",
         "x": "Avant de sortir avec le chien : la météo, les dangers proches et les animaux perdus à guetter dans votre zone. Si vous voulez, une seule notification par jour avant la balade."
+      },
+      {
+        "t": "Pet-sitting",
+        "x": "Visites à domicile et promenades près de chez vous : profils avec avis, demande et chat dans l’appli. Orma ne prend aucune commission."
       }
     ],
     "featsCta": "Voir toutes les fonctionnalités",
@@ -1323,6 +1335,10 @@ export const HOME = {
       {
         "t": "Deine Runde",
         "x": "Bevor du mit dem Hund losgehst: Wetter, Gefahren in der Nähe und vermisste Tiere in deinem Gebiet. Auf Wunsch eine einzige Benachrichtigung am Tag vor der Runde."
+      },
+      {
+        "t": "Petsitting",
+        "x": "Hausbesuche und Spaziergänge in deiner Nähe: Profile mit Bewertungen, Anfrage und Chat in der App. Orma nimmt keine Provision."
       }
     ],
     "featsCta": "Alle Funktionen ansehen",
@@ -1478,6 +1494,10 @@ export const HOME = {
       {
         "t": "O teu passeio",
         "x": "Antes de saíres com o cão: o tempo, os perigos por perto e os animais perdidos a procurar na tua zona. Se quiseres, um único aviso por dia antes do passeio."
+      },
+      {
+        "t": "Pet sitting",
+        "x": "Visitas ao domicílio e passeios perto de ti: perfis com avaliações, pedido e chat na app. A Orma não cobra comissão."
       }
     ],
     "featsCta": "Ver todas as funcionalidades",
@@ -1633,6 +1653,10 @@ export const HOME = {
       {
         "t": "Plimbarea ta",
         "x": "Înainte să ieși cu câinele: vremea, pericolele din apropiere și animalele pierdute de căutat în zona ta. Dacă vrei, o singură notificare pe zi înainte de plimbare."
+      },
+      {
+        "t": "Pet sitting",
+        "x": "Vizite acasă și plimbări lângă tine: profiluri cu recenzii, cerere și chat în aplicație. Orma nu ia comision."
       }
     ],
     "featsCta": "Vezi toate funcțiile",
@@ -1788,6 +1812,10 @@ export const HOME = {
       {
         "t": "Il tuo giro",
         "x": "Prima di uscire con il cane: il tempo, i pericoli vicini e gli animali da cercare nella tua zona. Se vuoi, un solo avviso al giorno prima della passeggiata."
+      },
+      {
+        "t": "Pet sitting",
+        "x": "Visite a casa e passeggiate vicino a te: profili con recensioni, richiesta e chat nell’app. Orma non prende commissioni."
       }
     ],
     "featsCta": "Vedi tutte le funzionalità",
@@ -1943,6 +1971,10 @@ export const HOME = {
       {
         "t": "Your walk",
         "x": "Before you head out with the dog: the weather, nearby dangers and lost animals to look out for in your area. If you like, a single notification a day before your walk."
+      },
+      {
+        "t": "Pet sitting",
+        "x": "Home visits and walks near you: profiles with reviews, requests and chat in the app. Orma takes no commission."
       }
     ],
     "featsCta": "See all features",
@@ -2098,6 +2130,10 @@ export const HOME = {
       {
         "t": "Tvoje procházka",
         "x": "Než vyrazíš se psem: počasí, nebezpečí v okolí a ztracená zvířata, po kterých se dívat. Pokud chceš, jedno upozornění denně před procházkou."
+      },
+      {
+        "t": "Hlídání mazlíčků",
+        "x": "Návštěvy doma a venčení ve tvém okolí: profily s hodnocením, žádost a chat v aplikaci. Orma si nebere provizi."
       }
     ],
     "featsCta": "Zobrazit všechny funkce",
@@ -2253,6 +2289,10 @@ export const HOME = {
       {
         "t": "Din tur",
         "x": "Før du går ud med hunden: vejret, farer i nærheden og savnede dyr, du kan holde øje med. Hvis du vil, én besked om dagen før turen."
+      },
+      {
+        "t": "Dyrepasning",
+        "x": "Hjemmebesøg og gåture tæt på dig: profiler med anmeldelser, forespørgsel og chat i appen. Orma tager ingen provision."
       }
     ],
     "featsCta": "Se alle funktioner",
@@ -2408,6 +2448,10 @@ export const HOME = {
       {
         "t": "Η βόλτα σου",
         "x": "Πριν βγεις με τον σκύλο: ο καιρός, οι κίνδυνοι κοντά σου και τα χαμένα ζώα για να προσέχεις στην περιοχή σου. Αν θέλεις, μία ειδοποίηση τη μέρα πριν τη βόλτα."
+      },
+      {
+        "t": "Φύλαξη ζώων",
+        "x": "Επισκέψεις στο σπίτι και βόλτες κοντά σου: προφίλ με κριτικές, αίτημα και συνομιλία στην εφαρμογή. Το Orma δεν παίρνει προμήθεια."
       }
     ],
     "featsCta": "Δες όλες τις λειτουργίες",
@@ -2563,6 +2607,10 @@ export const HOME = {
       {
         "t": "Tvoja šetnja",
         "x": "Prije nego izađeš sa psom: vrijeme, opasnosti u blizini i izgubljene životinje koje treba potražiti u tvom području. Ako želiš, jedna obavijest na dan prije šetnje."
+      },
+      {
+        "t": "Čuvanje ljubimaca",
+        "x": "Posjeti doma i šetnje u tvojoj blizini: profili s recenzijama, zahtjev i chat u aplikaciji. Orma ne uzima proviziju."
       }
     ],
     "featsCta": "Pogledaj sve mogućnosti",
@@ -2718,6 +2766,10 @@ export const HOME = {
       {
         "t": "A sétád",
         "x": "Mielőtt elindulsz a kutyával: időjárás, közeli veszélyek és a környéken keresendő elveszett állatok. Ha szeretnéd, naponta egy értesítés a séta előtt."
+      },
+      {
+        "t": "Kisállat-felügyelet",
+        "x": "Otthoni látogatás és sétáltatás a közeledben: értékelt profilok, kérés és chat az appban. Az Orma nem kér jutalékot."
       }
     ],
     "featsCta": "Nézd meg az összes funkciót",
@@ -2873,6 +2925,10 @@ export const HOME = {
       {
         "t": "Jouw rondje",
         "x": "Voor je met de hond naar buiten gaat: het weer, gevaren in de buurt en vermiste dieren om op te letten in jouw gebied. Als je wilt één melding per dag, vlak voor het rondje."
+      },
+      {
+        "t": "Huisdierenoppas",
+        "x": "Huisbezoeken en wandelingen bij jou in de buurt: profielen met beoordelingen, aanvraag en chat in de app. Orma vraagt geen commissie."
       }
     ],
     "featsCta": "Bekijk alle functies",
@@ -3028,6 +3084,10 @@ export const HOME = {
       {
         "t": "Twój spacer",
         "x": "Zanim wyjdziesz z psem: pogoda, zagrożenia w pobliżu i zaginione zwierzęta do wypatrzenia w twojej okolicy. Jeśli chcesz, jedno powiadomienie dziennie przed spacerem."
+      },
+      {
+        "t": "Opieka nad zwierzętami",
+        "x": "Wizyty w domu i spacery w pobliżu: profile z opiniami, prośba i czat w aplikacji. Orma nie pobiera prowizji."
       }
     ],
     "featsCta": "Zobacz wszystkie funkcje",
@@ -3183,6 +3243,10 @@ export const HOME = {
       {
         "t": "Din promenad",
         "x": "Innan du går ut med hunden: vädret, faror i närheten och försvunna djur att hålla utkik efter. Om du vill, en notis om dagen före promenaden."
+      },
+      {
+        "t": "Djurpassning",
+        "x": "Hembesök och promenader nära dig: profiler med omdömen, förfrågan och chatt i appen. Orma tar ingen provision."
       }
     ],
     "featsCta": "Se alla funktioner",

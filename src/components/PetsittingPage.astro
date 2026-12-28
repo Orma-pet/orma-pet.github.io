@@ -1,0 +1,97 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Steps from './Steps.astro';
+import StoreButtons from './StoreButtons.astro';
+import { PETSITTING } from '../data/petsitting.js';
+import { HOME, BRAND, testo, urlPagina } from '../data/site.js';
+
+// La pagina del pet sitting, una sola per le quindici lingue.
+const { lang = 'it' } = Astro.props;
+const t = testo(PETSITTING, lang);
+const h = testo(HOME, lang);
+
+const briciole = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Orma', item: new URL(urlPagina('home', lang), BRAND.siteUrl).href },
+    { '@type': 'ListItem', position: 2, name: t.eyebrow },
+  ],
+};
+const spunta = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+---
+<Layout lang={lang} title={t.title} description={t.metaDesc} active="petsitting" grafo={[briciole]}>
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head section__head--center">
+        <span class="eyebrow">{t.eyebrow}</span>
+        <h1>{t.h1}</h1>
+        <p class="section__lead">{t.lead}</p>
+      </div>
+      <div class="adozioni__negozi">
+        <StoreButtons lang={lang} android={h.btnAndroid} ios={h.btnIos} variant="light" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>{t.stepsTitle}</h2>
+      </div>
+      <Steps steps={t.steps} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>{t.sitterTitle}</h2>
+        <p class="section__lead">{t.sitterText}</p>
+      </div>
+      <ul class="adopt__points adozioni__consigli">
+        {t.sitterPoints.map((p) => (
+          <li>
+            <Fragment set:html={spunta} />
+            <span>{p}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>{t.safeTitle}</h2>
+      </div>
+      <ul class="adopt__points adozioni__consigli">
+        {t.safe.map((p) => (
+          <li>
+            <Fragment set:html={spunta} />
+            <span>{p}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="adozioni__nota">{t.note}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>{t.boardingTitle}</h2>
+        <p class="section__lead">{t.boardingText}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scarica">
+    <div class="wrap">
+      <div class="cta">
+        <h2>{h.downloadTitle}</h2>
+        <p>{h.downloadSub}</p>
+        <StoreButtons lang={lang} android={h.btnAndroid} ios={h.btnIos} variant="dark" />
+      </div>
+    </div>
+  </section>
+</Layout>

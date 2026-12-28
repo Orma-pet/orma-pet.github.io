@@ -2,6 +2,7 @@
 import Paw from './Paw.astro';
 import { ROUTES, UI, BRAND, testo, urlPagina } from '../data/site.js';
 import { PAROLE } from '../data/seo.js';
+import { PETSITTING } from '../data/petsitting.js';
 
 const { lang = 'it' } = Astro.props;
 const ui = testo(UI, lang);
@@ -16,6 +17,7 @@ const year = 2026;
       </a>
 
       <ul class="footer-links">
+        <li><a href={urlPagina('petsitting', lang)}>{testo(PETSITTING, lang).footer}</a></li>
         <li><a href={urlPagina('faq', lang)}>{ui.footerLinks.faq}</a></li>
         <li><a href={urlPagina('forOrgs', lang)}>{ui.footerLinks.forOrgs}</a></li>
         <li><a href={urlPagina('childSafety', lang)}>{ui.footerLinks.childSafety}</a></li>

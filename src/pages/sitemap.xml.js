@@ -35,6 +35,7 @@ const PESO = {
   howItWorks: '0.7',
   features: '0.7',
   adoptions: '0.7',
+  petsitting: '0.7',
   map: '0.7',
   faq: '0.6',
   forOrgs: '0.6',
