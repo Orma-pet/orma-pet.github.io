@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Steps from '../../components/Steps.astro';
 import StoreButtons from '../../components/StoreButtons.astro';
 import { HOME, HOWITWORKS, ROUTES, LANGS_DINAMICHE, testo, urlPagina } from '../../data/site.js';
+import { PAROLE } from '../../data/seo.js';
 
 export function getStaticPaths() {
   return LANGS_DINAMICHE.map((l) => ({ params: { lang: l.code } }));
@@ -21,7 +22,7 @@ const h = testo(HOME, lang);
     <div class="wrap">
       <div class="section__head">
         <span class="eyebrow">{t.eyebrow}</span>
-        <h2>{t.h1}</h2>
+        <h1>{t.h1}</h1>
         <p class="section__lead">{t.lead}</p>
       </div>
       <Steps steps={h.steps} />
@@ -31,7 +32,7 @@ const h = testo(HOME, lang);
   <section class="section section--night">
     <div class="wrap">
       <div class="section__head" style="margin-bottom:1.4rem;">
-        <span class="eyebrow" style="color:#1AB8A0;">In short</span>
+        <span class="eyebrow" style="color:#1AB8A0;">{testo(PAROLE, lang).inBreve}</span>
         <h2>{t.closingTitle}</h2>
         <p class="section__lead">{t.closingText}</p>
       </div>

@@ -22,6 +22,7 @@
 // quindici traduzioni della stessa pagina competono fra loro.
 import { BRAND, LANGS_PRONTE, ROUTES, urlPagina } from '../data/site.js';
 import { GUIDES } from '../data/guides.js';
+import { percorsoGuida } from '../data/seo.js';
 
 const SITO = BRAND.siteUrl;
 const assoluto = (percorso) => new URL(percorso, SITO).href;
@@ -90,11 +91,11 @@ export async function get() {
 
   for (const g of GUIDES) {
     // Lo slug e' diverso in ogni lingua: /cs/guides/ztraceny-pes-co-delat/.
-    // Le lingue senza slug proprio ricadono su quello inglese, come fa la rotta.
-    const alternative = LANGS_PRONTE.map((l) => {
-      const slug = g.slug[l.code] ?? g.slug.en ?? g.slug.it;
-      return { code: l.code, href: assoluto(`${urlPagina('guides', l.code)}${slug}/`) };
-    });
+    // percorsoGuida() e' la stessa che usa la pagina per i suoi hreflang.
+    const alternative = LANGS_PRONTE.map((l) => ({
+      code: l.code,
+      href: assoluto(percorsoGuida(g, l.code)),
+    }));
     for (const a of alternative) voci.push(voce(alternative, a.href, '0.6', oggi));
   }
 

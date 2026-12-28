@@ -1,0 +1,230 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Paw from './Paw.astro';
+import Steps from './Steps.astro';
+import FeatureGrid from './FeatureGrid.astro';
+import StoreButtons from './StoreButtons.astro';
+import SpeciesIcon from './SpeciesIcon.astro';
+import { HOME, UI, BRAND, testo, urlPagina } from '../data/site.js';
+import { GUIDES } from '../data/guides.js';
+import { PAROLE, LOCALI } from '../data/seo.js';
+
+// La home, una sola per le quindici lingue. Prima erano tre file quasi uguali
+// e ogni ritocco andava fatto tre volte.
+const { lang = 'it' } = Astro.props;
+const t = testo(HOME, lang);
+const ui = testo(UI, lang);
+const parole = testo(PAROLE, lang);
+
+// In home le guide che si cercano di piu' adesso: non le prime quattro
+// dell'elenco, che lasciavano fuori quella sui botti proprio a fine anno.
+const inHome = [
+  'cane-smarrito-cosa-fare',
+  'ho-perso-il-gatto-come-ritrovarlo',
+  'ho-trovato-un-animale-cosa-fare',
+  'cane-scappato-botti-capodanno-cosa-fare',
+].map((s) => GUIDES.find((g) => g.slug.it === s)).filter(Boolean);
+
+// L'app, per i motori di ricerca. Niente voti: non ne abbiamo, e inventarli
+// e' vietato.
+const app = {
+  '@type': 'MobileApplication',
+  '@id': `${BRAND.siteUrl}/#app`,
+  name: 'Orma',
+  description: t.metaDesc,
+  operatingSystem: 'Android, iOS',
+  applicationCategory: 'LifestyleApplication',
+  inLanguage: LOCALI[lang],
+  url: new URL(urlPagina('home', lang), BRAND.siteUrl).href,
+  image: new URL(BRAND.ogImage, BRAND.siteUrl).href,
+  installUrl: [BRAND.playStoreUrl, BRAND.appStoreUrl],
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  publisher: { '@id': `${BRAND.siteUrl}/#org` },
+};
+const spunta = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+---
+<Layout
+  lang={lang}
+  title={t.title}
+  description={t.metaDesc}
+  active="home"
+  grafo={[app]}
+>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div class="hero__text">
+        <span class="eyebrow">{t.heroEyebrow}</span>
+        <h1 class="grad-text">{t.heroTitle}</h1>
+        <p class="hero__sub">{t.heroSub}</p>
+        {/* I negozi subito: chi arriva da un post su Facebook e' sul telefono
+            e non deve scendere in fondo per scaricare. */}
+        <div class="hero__actions">
+          <StoreButtons lang={lang} android={t.btnAndroid} ios={t.btnIos} variant="light" />
+          <a class="btn btn--ghost" href={urlPagina('howItWorks', lang)}>{t.heroCta2}</a>
+        </div>
+        <p class="hero__proof"><Paw size={18} variant="solid" /> {t.heroProof}</p>
+      </div>
+      <div class="hero__photo">
+        <img src="/animali.webp" srcset="/animali-800.webp 800w, /animali.webp 1280w"
+             sizes="(max-width: 900px) 100vw, 540px" width="1280" height="853"
+             fetchpriority="high" alt={parole.fotoAnimali} />
+      </div>
+    </div>
+  </section>
+
+  <!-- FIDUCIA -->
+  <section class="section section--trust">
+    <div class="wrap">
+      <ul class="trust-row">
+        {t.trust.map((item) => (
+          <li class="trust-item">
+            <svg class="trust-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- ANIMALI -->
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="eyebrow">{parole.perTutti}</span>
+        <h2>{t.animalsTitle}</h2>
+        <p class="section__lead">{t.animalsSub}</p>
+      </div>
+      <ul class="animal-chips">
+        {t.animals.map((a) => (
+          <li class="animal-chip">
+            <SpeciesIcon species={a.key} size={20} />
+            <span>{a.label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- COME FUNZIONA -->
+  <section class="section" id="come-funziona">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="eyebrow">{t.stepsEyebrow}</span>
+        <h2>{t.stepsTitle}</h2>
+      </div>
+      <Steps steps={t.steps} />
+      <p style="margin-top:1.6rem;">
+        <a class="btn btn--ghost" href={urlPagina('howItWorks', lang)}>{t.stepsCta} →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FUNZIONALITÀ -->
+  <section class="section section--tint" id="funzionalita">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="eyebrow">{t.featEyebrow}</span>
+        <h2>{t.featTitle}</h2>
+        <p class="section__lead">{t.featLead}</p>
+      </div>
+      <FeatureGrid feats={t.feats} />
+    </div>
+  </section>
+
+  <!-- GUIDE UTILI (link interni SEO) -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="eyebrow">{parole.guide}</span>
+        <h2>{ui.homeGuidesTitle}</h2>
+        <p class="section__lead">{ui.homeGuidesLead}</p>
+      </div>
+      <ul class="guide-list">
+        {inHome.map((g) => (
+          <li>
+            <a href={urlPagina('guides', lang) + testo(g.slug, lang) + '/'}>
+              <strong>{testo(g, lang).title}</strong>
+              <span>{testo(g, lang).metaDesc}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p style="margin-top:1.4rem;">
+        <a class="btn btn--ghost" href={urlPagina('guides', lang)}>{ui.allGuides} →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ADOZIONI -->
+  <section class="section" id="adozioni">
+    <div class="wrap">
+      <div class="adopt">
+        <div class="adopt__body">
+          <span class="eyebrow">{t.adoptEyebrow}</span>
+          <h2>{t.adoptTitle}</h2>
+          <p class="section__lead">{t.adoptText}</p>
+          <ul class="adopt__points">
+            {t.adoptPoints.map((p) => (
+              <li>
+                <Fragment set:html={spunta} />
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+          <a class="btn btn--primary" href={urlPagina('features', lang) + '#adozioni'}>{t.adoptCta}</a>
+        </div>
+        <div class="adopt__art" aria-hidden="true">
+          <Paw size={150} variant="white" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RICONGIUNTI / LIETI FINI -->
+  <section class="section section--tint" id="ricongiunti">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="eyebrow">{t.reunitedEyebrow}</span>
+        <h2>{t.reunitedTitle}</h2>
+        <p class="section__lead">{t.reunitedText}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PER VETERINARI E STRUTTURE (B2B) -->
+  <section class="section" id="strutture">
+    <div class="wrap">
+      <div class="adopt">
+        <div class="adopt__body">
+          <span class="eyebrow">{t.vetsEyebrow}</span>
+          <h2>{t.vetsTitle}</h2>
+          <p class="section__lead">{t.vetsText}</p>
+          <ul class="adopt__points">
+            {t.vetsPoints.map((p) => (
+              <li>
+                <Fragment set:html={spunta} />
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+          <a class="btn btn--primary" href={`mailto:${BRAND.email}`}>{t.vetsCta}</a>
+        </div>
+        <div class="adopt__art" aria-hidden="true">
+          <Paw size={150} variant="white" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCARICA / CTA -->
+  <section class="section" id="scarica">
+    <div class="wrap">
+      <div class="cta">
+        <h2>{t.downloadTitle}</h2>
+        <p>{t.downloadSub}</p>
+        <StoreButtons lang={lang} android={t.btnAndroid} ios={t.btnIos} variant="dark" />
+      </div>
+    </div>
+  </section>
+</Layout>

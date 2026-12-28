@@ -1,6 +1,7 @@
 ---
 import Paw from './Paw.astro';
 import { ROUTES, UI, BRAND, testo, urlPagina } from '../data/site.js';
+import { PAROLE } from '../data/seo.js';
 
 const { lang = 'it' } = Astro.props;
 const ui = testo(UI, lang);
@@ -27,7 +28,7 @@ const year = 2026;
 
     <div class="footer-bottom">
       <span>{ui.footerTagline}</span>
-      <span>{lang === 'it' ? 'Titolare' : 'Owner'}: {BRAND.owner} · {BRAND.email}</span>
+      <span>{testo(PAROLE, lang).titolare}: {BRAND.owner} · {BRAND.email}</span>
       <span>© {year} Orma · {ui.footerColophon}</span>
     </div>
   </div>

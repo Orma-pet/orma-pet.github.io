@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import StoreButtons from './StoreButtons.astro';
 import Paw from './Paw.astro';
 import { BRAND, PET, HOME, ROUTES, UI, testo, urlPagina } from '../data/site.js';
+import { CONDIVIDI } from '../data/seo.js';
 
 // Landing del QR dei volantini. Il QR punta a https://orma.pet/pet?id=<reportId>.
 // La scheda animale è caricata client-side via RPC Supabase (report_detail).
@@ -13,6 +14,9 @@ const ui = testo(UI, lang);
 
 const homeUrl = urlPagina('home', lang);
 const howUrl = urlPagina('howItWorks', lang);
+// Quello che si vede su Facebook e WhatsApp quando si condivide un annuncio:
+// la pagina si riempie nel browser, e chi fa l'anteprima il browser non lo ha.
+const anteprima = testo(CONDIVIDI, lang);
 
 // Config esposta al client via data-attributi sul main (niente segreti: chiave pubblica).
 // Le frasi dell'annuncio di adozione sono le stesse dell'app, nella lingua
@@ -35,6 +39,8 @@ const cfg = {
 <Layout
   lang={lang}
   title={t.title}
+  description={anteprima.testo}
+  ogTitle={anteprima.titolo}
   active="pet"
   noindex={true}
 >

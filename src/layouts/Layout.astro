@@ -1,7 +1,8 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { UI, BRAND, LANGS_PRONTE, ROUTES, urlPagina } from '../data/site.js';
+import { UI, BRAND, LANGS_PRONTE, ROUTES, urlPagina, testo } from '../data/site.js';
+import { LOCALI, PAROLE } from '../data/seo.js';
 import '../styles/global.css';
 // Font self-hostati (niente richiesta a Google → nessun cookie di terze parti).
 import '@fontsource/nunito/400.css';
@@ -11,10 +12,14 @@ import '@fontsource/nunito/800.css';
 import '@fontsource/nunito/900.css';
 
 // props:
-//  lang: 'it' | 'en' — pilota <html lang>
+//  lang — una delle lingue di LANGS_PRONTE, pilota <html lang>
 //  title, description — meta
 //  active — chiave pagina per evidenziare il menu
-//  noindex — booleano (per /pet)
+//  noindex — booleano (per le pagine che vivono di un parametro: /pet, /t…)
+//  percorsi — {lingua: percorso} quando la stessa pagina ha un indirizzo
+//    diverso in ogni lingua che ROUTES non conosce (le guide)
+//  ogTitle, ogDescription — l'anteprima quando si condivide, se diversa
+//  grafo — altri nodi dei dati strutturati (l'app, l'articolo, le briciole)
 const {
   lang = 'it',
   title,
@@ -24,6 +29,10 @@ const {
   // Pagine che NON hanno una gemella nelle altre lingue: /t (medaglietta),
   // /i (codice invito), /join. Vedi il commento sopra lo script piu' sotto.
   autoLang = true,
+  percorsi = null,
+  ogTitle = title,
+  ogDescription = description,
+  grafo = [],
 } = Astro.props;
 
 const ui = UI[lang];
@@ -34,10 +43,16 @@ const canonical = new URL(Astro.url.pathname, siteUrl).href;
 // hreflang per TUTTE le lingue pubblicate, non solo "l'altra". `active` e'
 // gia' la chiave di ROUTES che ogni pagina passa, quindi l'elenco si costruisce
 // da solo: aggiungere una lingua a LANGS non richiede di toccare le pagine.
+// Le guide passano `percorsi`: con la sola chiave, gli hreflang di un articolo
+// puntavano all'elenco delle guide e Google li scartava tutti.
+const percorso = (code) => percorsi?.[code] ?? urlPagina(active, code);
 const alternative = LANGS_PRONTE.map((l) => ({
   code: l.code,
-  href: new URL(urlPagina(active, l.code), siteUrl).href,
+  href: new URL(percorso(l.code), siteUrl).href,
 }));
+// Chi non parla nessuna delle lingue pubblicate va sull'inglese, come nella
+// mappa del sito.
+const predefinita = alternative.find((a) => a.code === 'en') || alternative[0];
 // Dove mandare chi arriva con il browser in una lingua diversa da questa.
 //
 // Vuoto = non si sposta nessuno. Due casi, e sono ENTRAMBI successi:
@@ -51,13 +66,15 @@ const alternative = LANGS_PRONTE.map((l) => ({
 //     ROUTES una chiave "tag" non c'e' mai stata. Qui la mancanza si nota
 //     invece di trasformarsi in un reindirizzamento sbagliato.
 const perLingua =
-  autoLang && ROUTES[active]
+  autoLang && (percorsi || ROUTES[active])
     ? Object.fromEntries(
-        LANGS_PRONTE.map((l) => [l.code, urlPagina(active, l.code)]),
+        LANGS_PRONTE.map((l) => [l.code, percorso(l.code)]),
       )
     : {};
 const ogImage = new URL(BRAND.ogImage, siteUrl).href;
-const ogLocale = lang === 'it' ? 'it_IT' : 'en_US';
+const locale = LOCALI[lang] || 'en-US';
+const ogLocale = locale.replace('-', '_');
+const ogImageAlt = `Orma: ${testo(PAROLE, lang).fotoAnimali}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -77,9 +94,10 @@ const jsonLd = {
       '@id': `${siteUrl}/#website`,
       name: 'Orma',
       url: siteUrl,
-      inLanguage: lang === 'it' ? 'it-IT' : 'en-US',
+      inLanguage: locale,
       publisher: { '@id': `${siteUrl}/#org` },
     },
+    ...grafo,
   ],
 };
 ---
@@ -218,28 +236,31 @@ const jsonLd = {
     </script>
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     {!noindex && <link rel="canonical" href={canonical} />}
     {!noindex && alternative.map((a) => (
       <link rel="alternate" hreflang={a.code} href={a.href} />
     ))}
-    {!noindex && <link rel="alternate" hreflang="x-default" href={alternative[0].href} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={predefinita.href} />}
 
     {/* Open Graph + Twitter: anteprima quando si condivide il link */}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Orma" />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:title" content={title} />
-    {description && <meta property="og:description" content={description} />}
-    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={ogTitle} />
+    {ogDescription && <meta property="og:description" content={ogDescription} />}
+    {/* Sulle pagine con parametro NIENTE og:url: Facebook segue quell'indirizzo
+        e l'annuncio condiviso (/pet?id=…) diventava /pet/, senza animale. */}
+    {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    {description && <meta name="twitter:description" content={description} />}
+    <meta name="twitter:title" content={ogTitle} />
+    {ogDescription && <meta name="twitter:description" content={ogDescription} />}
     <meta name="twitter:image" content={ogImage} />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

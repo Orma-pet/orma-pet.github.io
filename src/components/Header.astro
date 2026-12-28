@@ -1,6 +1,7 @@
 ---
 import Paw from './Paw.astro';
 import { ROUTES, NAV, UI, testo, urlPagina } from '../data/site.js';
+import { PAROLE } from '../data/seo.js';
 
 // props:
 //  lang: 'it' | 'en'
@@ -10,7 +11,7 @@ const ui = testo(UI, lang);
 const nav = testo(NAV, lang);
 const homeUrl = urlPagina('home', lang);
 
-const menuLabel = lang === 'it' ? 'Apri il menu' : 'Open menu';
+const menuLabel = testo(PAROLE, lang).apriMenu;
 ---
 <header class="site-header">
   <div class="wrap site-header__inner">
@@ -22,7 +23,7 @@ const menuLabel = lang === 'it' ? 'Apri il menu' : 'Open menu';
     <!-- Toggle hamburger (CSS-only, controllato via checkbox nascosta) -->
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
 
-    <nav class="nav" aria-label={lang === 'it' ? 'Navigazione principale' : 'Main navigation'}>
+    <nav class="nav" aria-label={testo(PAROLE, lang).navigazione}>
       <ul class="nav__links">
         {nav.map((item) => (
           <li>

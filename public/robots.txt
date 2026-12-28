@@ -1,12 +1,21 @@
+# Le anteprime dei link condivisi (Facebook, X): devono poter leggere anche le
+# pagine con i parametri, o il link a un annuncio esce senza titolo ne' foto.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: Twitterbot
+Allow: /
+
 User-agent: *
 Allow: /
 # Le pagine che mostrano qualcosa solo con il loro parametro (?id=, ?d=):
-# sono anche noindex e fuori dalla mappa del sito. /pet copre /pet e /pet/;
-# /*/pet/ le versioni con il prefisso di lingua (/en/pet/, /de/pet/...).
-Disallow: /pet
+# sono anche noindex e fuori dalla mappa del sito. Non "Disallow: /pet" da
+# solo: e' un prefisso, e fermerebbe anche /pet-sitting/.
+Disallow: /pet$
+Disallow: /pet?
+Disallow: /pet/
 Disallow: /*/pet/
-# Il buongiorno di Orma (/b/?d=...). Non "Disallow: /b" da solo: e' un
-# prefisso, e fermerebbe anche una futura /bg/ (bulgaro).
+# Il buongiorno di Orma (/b/?d=...). Stessa cosa: "/b" fermerebbe anche una
+# futura /bg/ (bulgaro).
 Disallow: /b$
 Disallow: /b?
 Disallow: /b/

@@ -1,5 +1,6 @@
 ---
 import LegalPage from '../../components/LegalPage.astro';
+import { DESCRIZIONI_LEGALI } from '../../data/seo.js';
 import { LEGAL } from '../../data/legal.js';
 import { ROUTES, LANGS_DINAMICHE, testo, urlPagina } from '../../data/site.js';
 
@@ -12,6 +13,7 @@ const doc = LEGAL.privacy;
 <LegalPage
   lang={lang}
   title={testo(doc.title, lang)}
+  description={testo(DESCRIZIONI_LEGALI, lang).privacy}
   html={testo(doc.html, lang)}
   active="privacy"
   homeUrl={urlPagina('home', lang)}

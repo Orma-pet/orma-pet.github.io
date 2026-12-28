@@ -1,8 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StoreButtons from './StoreButtons.astro';
-import { UI, HOME, ROUTES, testo, urlPagina } from '../data/site.js';
+import { UI, HOME, BRAND, LANGS_PRONTE, testo, urlPagina } from '../data/site.js';
 import { GUIDES } from '../data/guides.js';
+import { percorsoGuida, DATE_GUIDE, LOCALI, PAROLE } from '../data/seo.js';
 
 // Pagina di una singola guida. props: lang, guide (oggetto guida).
 const { lang = 'it', guide } = Astro.props;
@@ -11,6 +12,35 @@ const h = testo(HOME, lang);
 const d = testo(guide, lang);
 const base = urlPagina('guides', lang);
 const others = GUIDES.filter((g) => testo(g.slug, lang) !== testo(guide.slug, lang)).slice(0, 4);
+
+// L'indirizzo di QUESTA guida in ogni lingua: per gli hreflang e per il
+// reindirizzamento di lingua.
+const percorsi = Object.fromEntries(
+  LANGS_PRONTE.map((l) => [l.code, percorsoGuida(guide, l.code)]),
+);
+const assoluto = (p) => new URL(p, BRAND.siteUrl).href;
+const url = assoluto(percorsi[lang]);
+const articolo = {
+  '@type': 'Article',
+  '@id': `${url}#articolo`,
+  headline: d.title,
+  description: d.metaDesc,
+  inLanguage: LOCALI[lang],
+  datePublished: DATE_GUIDE.pubblicata,
+  dateModified: DATE_GUIDE.aggiornata,
+  mainEntityOfPage: url,
+  image: assoluto(BRAND.ogImage),
+  author: { '@id': `${BRAND.siteUrl}/#org` },
+  publisher: { '@id': `${BRAND.siteUrl}/#org` },
+};
+const briciole = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Orma', item: assoluto(urlPagina('home', lang)) },
+    { '@type': 'ListItem', position: 2, name: testo(PAROLE, lang).guide, item: assoluto(base) },
+    { '@type': 'ListItem', position: 3, name: d.title },
+  ],
+};
 
 const faqList = (guide.faq && testo(guide.faq, lang)) || [];
 const faqLd = faqList.length
@@ -27,9 +57,11 @@ const faqLd = faqList.length
 ---
 <Layout
   lang={lang}
-  title={`Orma — ${d.title}`}
+  title={`${d.title} | Orma`}
   description={d.metaDesc}
   active="guides"
+  percorsi={percorsi}
+  grafo={[articolo, briciole]}
 >
   <section class="legal">
     <div class="wrap">
