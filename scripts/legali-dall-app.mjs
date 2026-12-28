@@ -50,14 +50,16 @@ const ATTACCO = 'export const LEGAL = ';
 // MODIFICHE, che da s13 diventa s15; i Termini due in coda. 'moderazione' era
 // gia' la s8 dei Termini (moderazione generale): la nuova s17, sugli annunci di
 // adozione, ha un id suo.
+// Con la 1.3: PET SITTING in entrambi (nell'informativa prima di MODIFICHE).
 const ID_PRIVACY = [
   'titolare', 'dati', 'posizione', 'terzi', 'basi', 'conservazione', 'condivisione',
-  'diritti', 'minori', 'giro', 'fascicolo', 'storie', 'adozioni', 'strutture', 'modifiche',
+  'diritti', 'minori', 'giro', 'fascicolo', 'storie', 'adozioni', 'strutture', 'petsitting',
+  'modifiche',
 ];
 const ID_TERMINI = [
   'servizio', 'account', 'condotta', 'pericoli', 'contenuti-illeciti', 'ricompense',
   'nessuna-garanzia', 'moderazione', 'proprieta', 'responsabilita', 'legge', 'contatti',
-  'eta', 'regole-paese', 'informazioni', 'adozioni', 'moderazione-annunci',
+  'eta', 'regole-paese', 'informazioni', 'adozioni', 'moderazione-annunci', 'petsitting',
 ];
 
 // Le pagine di cancellazione: italiano e inglese hanno i percorsi storici,
