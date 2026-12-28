@@ -219,12 +219,18 @@ const jsonLd = {
           // diversi.
           var nudo = function (u) { return u.replace(/\/+$/, '') || '/'; };
 
-          // navigator.languages e' l'elenco ordinato per preferenza: scorrerlo
-          // tutto evita di mandare in inglese chi ha il sistema in inglese ma
-          // la propria lingua al secondo posto.
+          // navigator.languages e' l'elenco ordinato per preferenza.
           var elenco = navigator.languages || [navigator.language || ''];
-          for (var i = 0; i < elenco.length; i++) {
-            var codice = String(elenco[i]).toLowerCase().split('-')[0];
+          var mie = Array.prototype.map.call(elenco, function (l) {
+            return String(l).toLowerCase().split('-')[0];
+          });
+          // Il telefono in inglese non vuol dire che si voglia leggere in
+          // inglese: se la pagina aperta (per esempio un link italiano preso in
+          // un gruppo) e' gia' in una lingua che la persona ha, si resta.
+          if (mie[0] === 'en' && mie.indexOf(lang) > -1) return;
+
+          for (var i = 0; i < mie.length; i++) {
+            var codice = mie[i];
             if (!perLingua[codice]) continue;      // lingua non pubblicata
             if (codice === lang) return;           // siamo gia' quella giusta
             if (nudo(perLingua[codice]) === nudo(location.pathname)) return;
