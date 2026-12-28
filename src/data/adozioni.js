@@ -32,7 +32,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Canili, rifugi e associazioni",
-        "x": "Pubblicano gratis. Le strutture verificate hanno un segno sull’annuncio e possono indicare un contributo di adozione, da pagare direttamente a loro con ricevuta."
+        "x": "Pubblicano gratis, una volta verificata la struttura. I loro annunci hanno un segno e possono indicare un contributo di adozione, da pagare direttamente a loro con ricevuta."
       },
       {
         "t": "Privati",
@@ -81,7 +81,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Shelters, rescues and charities",
-        "x": "They list for free. Verified organisations carry a badge on the listing and may state an adoption fee, paid directly to them against a receipt."
+        "x": "They list for free, once the organisation is verified. Their listings carry a badge and may state an adoption fee, paid directly to them against a receipt."
       },
       {
         "t": "Private owners",
@@ -130,7 +130,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Útulky a spolky",
-        "x": "Inzerují zdarma. Ověřená zařízení mají u inzerátu označení a mohou uvést adopční poplatek, který se platí přímo jim proti dokladu."
+        "x": "Po ověření zařízení inzerují zdarma. Jejich inzeráty mají označení a mohou uvádět adopční poplatek, který se platí přímo jim proti dokladu."
       },
       {
         "t": "Soukromé osoby",
@@ -179,7 +179,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Internater og foreninger",
-        "x": "De lægger op gratis. Verificerede steder har et mærke på opslaget og kan oplyse et adoptionsgebyr, der betales direkte til dem mod kvittering."
+        "x": "De lægger op gratis, når organisationen er verificeret. Deres opslag har et mærke og kan oplyse et adoptionsgebyr, der betales direkte til dem mod kvittering."
       },
       {
         "t": "Private",
@@ -228,7 +228,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Tierheime und Vereine",
-        "x": "Sie inserieren kostenlos. Verifizierte Einrichtungen haben ein Zeichen an der Anzeige und können eine Schutzgebühr angeben, die direkt bei ihnen gegen Quittung bezahlt wird."
+        "x": "Nach der Verifizierung inserieren sie kostenlos. Ihre Anzeigen tragen ein Zeichen und können eine Schutzgebühr nennen, die direkt bei ihnen gegen Quittung bezahlt wird."
       },
       {
         "t": "Privatpersonen",
@@ -277,7 +277,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Καταφύγια και φιλοζωικές",
-        "x": "Ανεβάζουν δωρεάν. Οι επαληθευμένες δομές έχουν σήμα στην αγγελία και μπορούν να δηλώσουν συνεισφορά υιοθεσίας, που πληρώνεται απευθείας σε αυτές με απόδειξη."
+        "x": "Ανεβάζουν δωρεάν, αφού επαληθευτεί η δομή. Οι αγγελίες τους έχουν σήμα και μπορούν να αναφέρουν συνεισφορά υιοθεσίας, που πληρώνεται απευθείας σε αυτές με απόδειξη."
       },
       {
         "t": "Ιδιώτες",
@@ -326,7 +326,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Protectoras, refugios y asociaciones",
-        "x": "Publican gratis. Las entidades verificadas llevan una marca en el anuncio y pueden indicar un donativo de adopción, que se paga directamente a ellas con recibo."
+        "x": "Publican gratis, una vez verificada la entidad. Sus anuncios llevan una marca y pueden indicar un donativo de adopción, que se paga directamente a ellas con recibo."
       },
       {
         "t": "Particulares",
@@ -375,7 +375,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Refuges et associations",
-        "x": "La publication est gratuite. Les structures vérifiées ont un signe distinctif sur l’annonce et peuvent indiquer des frais d’adoption, à régler directement auprès d’elles contre reçu."
+        "x": "La publication est gratuite, une fois la structure vérifiée. Ses annonces portent un signe distinctif et peuvent indiquer des frais d’adoption, à régler directement auprès d’elle contre reçu."
       },
       {
         "t": "Particuliers",
@@ -424,7 +424,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Skloništa i udruge",
-        "x": "Objavljuju besplatno. Provjerene organizacije imaju oznaku na oglasu i mogu navesti naknadu za udomljavanje, koja se plaća izravno njima uz potvrdu."
+        "x": "Nakon provjere organizacije objavljuju besplatno. Njihovi oglasi imaju oznaku i mogu navesti naknadu za udomljavanje, koja se plaća izravno njima uz potvrdu."
       },
       {
         "t": "Privatne osobe",
@@ -473,7 +473,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Menhelyek és egyesületek",
-        "x": "Ingyen hirdetnek. Az ellenőrzött szervezetek jelölést kapnak a hirdetésen, és megadhatnak örökbefogadási díjat, amelyet közvetlenül nekik kell fizetni, nyugta ellenében."
+        "x": "A szervezet ellenőrzése után ingyen hirdetnek. Hirdetéseik jelölést kapnak, és feltüntethetik az örökbefogadási díjat, amelyet közvetlenül nekik kell fizetni, nyugta ellenében."
       },
       {
         "t": "Magánszemélyek",
@@ -522,7 +522,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Asielen en opvangorganisaties",
-        "x": "Zij plaatsen gratis. Geverifieerde organisaties hebben een kenmerk bij de advertentie en kunnen een adoptiebijdrage vermelden, die je rechtstreeks aan hen betaalt met een bewijs."
+        "x": "Zij plaatsen gratis, zodra de organisatie geverifieerd is. Hun advertenties hebben een kenmerk en kunnen een adoptiebijdrage vermelden, die je rechtstreeks aan hen betaalt met een bewijs."
       },
       {
         "t": "Particulieren",
@@ -571,7 +571,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Schroniska i fundacje",
-        "x": "Publikują za darmo. Zweryfikowane placówki mają oznaczenie przy ogłoszeniu i mogą podać opłatę adopcyjną, płaconą bezpośrednio im za pokwitowaniem."
+        "x": "Po zweryfikowaniu placówki publikują za darmo. Ich ogłoszenia mają oznaczenie i mogą podawać opłatę adopcyjną, płaconą bezpośrednio im za pokwitowaniem."
       },
       {
         "t": "Osoby prywatne",
@@ -620,7 +620,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Canis, abrigos e associações",
-        "x": "Publicam de graça. As instituições verificadas têm um selo no anúncio e podem indicar uma taxa de adoção, paga diretamente a elas com recibo."
+        "x": "Publicam de graça, depois de verificada a instituição. Os anúncios têm um selo e podem indicar uma taxa de adoção, paga diretamente a elas com recibo."
       },
       {
         "t": "Particulares",
@@ -669,7 +669,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Adăposturi și asociații",
-        "x": "Publică gratuit. Structurile verificate au un semn pe anunț și pot indica o contribuție de adopție, plătită direct lor, cu chitanță."
+        "x": "Publică gratuit după verificarea structurii. Anunțurile lor au un semn și pot indica o contribuție de adopție, plătită direct lor, cu chitanță."
       },
       {
         "t": "Persoane fizice",
@@ -718,7 +718,7 @@ export const ADOZIONI = {
     "who": [
       {
         "t": "Djurhem och föreningar",
-        "x": "De lägger upp gratis. Verifierade verksamheter har ett märke på annonsen och kan ange en adoptionsavgift som betalas direkt till dem mot kvitto."
+        "x": "De lägger upp gratis när verksamheten är verifierad. Deras annonser har ett märke och kan ange en adoptionsavgift som betalas direkt till dem mot kvitto."
       },
       {
         "t": "Privatpersoner",
